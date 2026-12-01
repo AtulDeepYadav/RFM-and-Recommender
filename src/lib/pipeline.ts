@@ -142,10 +142,10 @@ export function runPipeline(
   let lastDay = -Infinity;
   for (const t of txns) if (t.day > lastDay) lastDay = t.day;
   const analysisDay = opts.analysisDay ?? lastDay + 1;
-  const customers = time('RFM', () => computeRFM(txns, analysisDay));
-  const ix = time('Index baskets', () => indexTxns(txns));
+  const customers = time('RFM scores', () => computeRFM(txns, analysisDay));
+  const ix = time('Group orders into baskets', () => indexTxns(txns));
   const apriori = time('Apriori', () => runApriori(ix.baskets, ix.products.length, settings));
   const sim = time('Collaborative filtering', () => itemSimilarity(ix.history, ix.products.length));
-  const evaluation = opts.skipEval ? [] : time('Evaluation', () => evaluate(ix, settings));
+  const evaluation = opts.skipEval ? [] : time('Test recommenders', () => evaluate(ix, settings));
   return { txns, health, analysisDay, products: ix.products, customers, apriori, sim, history: ix.history, evaluation, timings };
 }

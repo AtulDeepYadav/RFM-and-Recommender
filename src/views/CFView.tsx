@@ -6,11 +6,12 @@ import { Card, SectionHeader, ExplainButton, SegBadge } from '../components/ui';
 import { useWidth } from '../components/useSize';
 import { CFExplainer } from '../explainers';
 import { useModels, pickDemoCustomer } from '../useRecs';
+import { byCustomerId } from '../lib/util';
 
 export default function CFView() {
   const { segmented, history, result } = useApp();
   const models = useModels();
-  const options = useMemo(() => [...segmented].sort((a, b) => b.frequency - a.frequency), [segmented]);
+  const options = useMemo(() => [...segmented].sort(byCustomerId), [segmented]);
   const [id, setId] = useState(() => pickDemoCustomer(options, history));
   const [explain, setExplain] = useState(false);
   const [why, setWhy] = useState<number | null>(null);

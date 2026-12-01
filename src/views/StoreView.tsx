@@ -8,7 +8,7 @@ import { StoreExplainer } from '../explainers';
 import { SEGMENTS } from '../lib/rfm';
 import { nextInvoiceId } from '../lib/traffic';
 import type { SegKey, Txn } from '../lib/types';
-import { inr } from '../lib/util';
+import { inr, byCustomerId } from '../lib/util';
 
 const CAT_ICON: Record<string, typeof Milk> = { Bakery: Croissant, Dairy: Milk, 'Snacks & beverages': Cookie, 'Snacks & Beverages': Cookie, Staples: Wheat, 'Fruits & vegetables': Apple, 'Fruits & Vegetables': Apple, 'Personal care': Sparkle, 'Personal Care': Sparkle };
 const CAT_HUE = ['#f59e0b', '#3b82f6', '#ec4899', '#a16207', '#10b981', '#8b5cf6', '#06b6d4', '#ef4444'];
@@ -19,7 +19,7 @@ export default function StoreView() {
   const models = useModels();
   const products = result!.products;
   const cats = useMemo(() => [...new Set(products.map((p) => p.category))], [products]);
-  const options = useMemo(() => [...segmented].sort((a, b) => a.id.localeCompare(b.id)), [segmented]);
+  const options = useMemo(() => [...segmented].sort(byCustomerId), [segmented]);
   const [shopper, setShopper] = useState(() => segmented.find((c) => c.segment === 'atrisk')?.id ?? options[0]?.id ?? NEW_ID);
   const [newCount, setNewCount] = useState(1);
   const [cart, setCart] = useState<Map<number, number>>(new Map());

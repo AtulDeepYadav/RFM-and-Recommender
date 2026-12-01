@@ -1,18 +1,21 @@
 // Top bar: brand, analytics-lifecycle stepper, Manager/Store switch, live traffic, theme.
 import { motion, AnimatePresence } from 'framer-motion';
-import { Moon, Sun, Radio, LayoutDashboard, Store, Activity, IndianRupee, ShoppingCart, ArrowRightLeft } from 'lucide-react';
+import { useState } from 'react';
+import { Moon, Sun, Radio, LayoutDashboard, Store, Activity, IndianRupee, ShoppingCart, ArrowRightLeft, HelpCircle } from 'lucide-react';
+import { LiveExplainer } from '../explainers';
 import { useApp, type TabKey } from '../state';
 import { inr, num } from '../lib/util';
 import { SEGMENTS, SEG_ORDER } from '../lib/rfm';
 
 const STAGES = ['Discovery', 'Data prep', 'Model planning', 'Model building', 'Operationalise'];
 const STAGE_OF: Record<TabKey | 'store', number[]> = {
-  data: [0, 1], matrix: [3], table: [3], actions: [4], apriori: [3], cf: [3], compare: [2], scale: [1], store: [4],
+  data: [0, 1], matrix: [3], table: [3], actions: [4], apriori: [3], cf: [3], compare: [2], store: [4],
 };
 
 export default function Header() {
   const { theme, setTheme, mode, setMode, tab, live, setLiveOn, setLiveSpeed, status, datasetName } = useApp();
   const active = STAGE_OF[mode === 'store' ? 'store' : tab];
+  const [liveHelp, setLiveHelp] = useState(false);
   return (
     <header className="sticky top-0 z-40 px-4 pt-3 sm:px-6">
       <div className="card flex flex-wrap items-center gap-3 px-4 py-2.5 xl:flex-nowrap">
@@ -59,6 +62,7 @@ export default function Header() {
             </span>
             <Radio size={15} /> <span className="hidden sm:inline">{live.on ? 'Live: on' : 'Live traffic'}</span>
           </button>
+          <button className="btn-ghost !px-2" aria-label="What does Live traffic do?" title="What does Live traffic do?" onClick={() => setLiveHelp(true)}><HelpCircle size={16} /></button>
           {live.on && (
             <label className="hidden items-center gap-2 text-xs md:flex">
               <span className="muted">Orders/s</span>
@@ -77,6 +81,7 @@ export default function Header() {
         </div>
       </div>
       <AnimatePresence>{live.on && <LiveStrip />}</AnimatePresence>
+      <LiveExplainer open={liveHelp} onClose={() => setLiveHelp(false)} />
     </header>
   );
 }
@@ -92,7 +97,7 @@ function LiveStrip() {
   return (
     <motion.div initial={{ opacity: 0, y: -6, height: 0 }} animate={{ opacity: 1, y: 0, height: 'auto' }} exit={{ opacity: 0, y: -6, height: 0 }} className="overflow-hidden">
       <div className="card mt-2 flex flex-wrap items-center gap-x-6 gap-y-2 px-4 py-2 text-sm">
-        <span className="flex items-center gap-1.5 font-medium text-rose-500"><Activity size={15} /> Live</span>
+        <span className="flex items-center gap-1.5 font-medium text-rose-500"><Activity size={15} /> Simulated live orders</span>
         <span className="flex items-center gap-1.5"><ShoppingCart size={14} className="muted" /> <b className="tabular-nums">{num(live.orders)}</b> <span className="muted">orders this session</span></span>
         <span className="flex items-center gap-1.5"><IndianRupee size={14} className="muted" /> <b className="tabular-nums">{inr(perMin)}</b> <span className="muted">revenue / min</span></span>
         <span className="flex items-center gap-1.5"><span className="muted">Orders in last 10 s</span> <b className="tabular-nums">{last10s}</b></span>

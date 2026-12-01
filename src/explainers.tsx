@@ -269,3 +269,87 @@ export function StoreExplainer({ open, onClose }: { open: boolean; onClose: () =
     )} />
   );
 }
+
+/* ---------------------------------------------------------------- Live traffic */
+
+const LIVE_ORDERS = [
+  { id: 'C014', items: 'Bread, Milk' },
+  { id: 'C052', items: 'Rice (5kg), Toor Dal' },
+  { id: 'C003', items: 'Pasta, Pasta Sauce' },
+  { id: 'C071', items: 'Chips, Soft Drink' },
+];
+
+export function LiveExplainer({ open, onClose }: { open: boolean; onClose: () => void }) {
+  const steps = [
+    { title: 'The store is open: orders keep arriving', text: <>Real shops never stop selling, so data never stops growing. Big Data calls this <b>velocity</b>. This switch imitates it: a few new orders arrive every second while you watch.</> },
+    { title: 'The orders are simulated, but realistic', text: <>We have no real live feed, so each order is generated from our own data: an existing customer (frequent buyers come back more often) re-buys products they usually buy, and the basket grows along Apriori rules such as Bread → Milk. About 1 in 12 orders is from a brand-new customer.</> },
+    { title: 'Each order updates RFM straight away', text: <>The customer's <b>Recency</b> resets to 1 day, <b>Frequency</b> goes up by one order and <b>Monetary</b> goes up by the order value. Their scores are recalculated on the spot.</> },
+    { title: 'Customers move between segments', text: <>If the new numbers cross the median lines, the customer changes box, e.g. an At Risk customer who comes back becomes a Champion. The dot moves on the RFM Matrix and the move is logged.</> },
+    { title: 'Recommenders retrain every 30 seconds', text: <>Apriori rules and product similarities are recalculated on the bigger data, so recommendations stay fresh. The top bar shows orders, revenue per minute and the segment mix as it shifts.</> },
+  ];
+  const quad = (s: number) => (s >= 3 ? { x: 168, y: 32 } : { x: 40, y: 32 });
+  return (
+    <ExplainPlayer open={open} onClose={onClose} title="What “Live traffic” does" steps={steps} stepMs={6000} visual={(s) => (
+      <div className="grid h-full gap-5 p-6 md:grid-cols-[1.2fr_1fr]">
+        <div className="flex flex-col justify-center gap-2">
+          <div className="label">Incoming orders</div>
+          {LIVE_ORDERS.map((o, i) => (
+            <motion.div key={o.id} initial={{ opacity: 0, x: -40 }} animate={{ opacity: s >= 2 && i > 0 ? 0.35 : 1, x: 0 }} transition={{ ...spring, delay: s === 0 ? i * 0.35 : 0 }}
+              className="flex items-center justify-between rounded-xl px-3 py-2 text-sm" style={{ background: 'var(--card-solid)', border: `1.5px solid ${s >= 1 && i === 0 ? 'var(--accent)' : 'var(--border)'}` }}>
+              <span><b>{o.id}</b> <span className="muted">bought</span> {o.items}</span>
+              {s === 1 && i === 0 && <motion.span initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="chip" style={{ background: 'color-mix(in srgb, var(--accent) 14%, transparent)', color: 'var(--accent)' }}>usual items + rule</motion.span>}
+            </motion.div>
+          ))}
+          {s === 0 && (
+            <motion.div className="muted mt-1 flex items-center gap-2 text-xs" animate={{ opacity: [0.4, 1, 0.4] }} transition={{ repeat: Infinity, duration: 1.6 }}>
+              <span className="h-2 w-2 rounded-full bg-rose-500" /> new orders every second…
+            </motion.div>
+          )}
+        </div>
+        <div className="flex flex-col justify-center gap-3">
+          <AnimatePresence mode="wait">
+            {s <= 2 ? (
+              <motion.div key="rfm" initial={{ opacity: 0, y: 10 }} animate={{ opacity: s >= 2 ? 1 : 0.35, y: 0 }} exit={{ opacity: 0 }} className="rounded-2xl p-4" style={{ background: 'var(--card-solid)', border: '1px solid var(--border)' }}>
+                <div className="label mb-2">C014 · RFM</div>
+                {([['Recency', '140 days', '1 day'], ['Frequency', '7 orders', '8 orders'], ['Monetary', '₹4,620', '₹4,697']] as const).map(([k, a, b]) => (
+                  <div key={k} className="flex items-center justify-between py-1 text-sm">
+                    <span className="muted">{k}</span>
+                    <span className="tabular-nums">
+                      <span style={{ textDecoration: s >= 2 ? 'line-through' : 'none', opacity: s >= 2 ? 0.5 : 1 }}>{a}</span>
+                      {s >= 2 && <motion.b initial={{ opacity: 0, x: -6 }} animate={{ opacity: 1, x: 0 }} className="ml-2" style={{ color: 'var(--accent)' }}>{b}</motion.b>}
+                    </span>
+                  </div>
+                ))}
+              </motion.div>
+            ) : s === 3 ? (
+              <motion.div key="quad" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }}>
+                <svg viewBox="0 0 240 150" className="w-full" role="img" aria-label="Customer moving from At Risk to Champions">
+                  <rect x="0" y="0" width="120" height="75" fill={SEGMENTS.atrisk.tint} /><rect x="120" y="0" width="120" height="75" fill={SEGMENTS.champions.tint} />
+                  <rect x="0" y="75" width="120" height="75" fill={SEGMENTS.lost.tint} /><rect x="120" y="75" width="120" height="75" fill={SEGMENTS.newp.tint} />
+                  <text x="8" y="16" fontSize="10" fill={SEGMENTS.atrisk.color} fontWeight="600">At Risk</text>
+                  <text x="232" y="16" fontSize="10" fill={SEGMENTS.champions.color} fontWeight="600" textAnchor="end">Champions</text>
+                  <text x="8" y="142" fontSize="10" fill={SEGMENTS.lost.color} fontWeight="600">Lost</text>
+                  <text x="232" y="142" fontSize="10" fill={SEGMENTS.newp.color} fontWeight="600" textAnchor="end">New</text>
+                  <motion.circle r="8" initial={{ cx: 40, cy: 40, fill: SEGMENTS.atrisk.color }} animate={{ cx: quad(s).x + 30, cy: quad(s).y + 10, fill: SEGMENTS.champions.color }} transition={{ duration: 1.2, delay: 0.4, ease: 'easeInOut' }} />
+                  <text x="120" y="88" fontSize="9" fill="var(--muted)" textAnchor="middle">C014 comes back → moves box</text>
+                </svg>
+              </motion.div>
+            ) : (
+              <motion.div key="kpi" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0 }} className="space-y-2">
+                {[['Orders this session', '128'], ['Revenue / min', '₹9,380'], ['Models retrained', 'every 30 s']].map(([k, v], i) => (
+                  <motion.div key={k} initial={{ opacity: 0, x: 16 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: i * 0.15 }} className="flex justify-between rounded-xl px-4 py-2.5 text-sm" style={{ background: 'var(--card-solid)', border: '1px solid var(--border)' }}>
+                    <span className="muted">{k}</span><b className="tabular-nums">{v}</b>
+                  </motion.div>
+                ))}
+                <div className="flex h-2 overflow-hidden rounded-full">
+                  {(['champions', 'atrisk', 'newp', 'lost'] as const).map((k, i) => <motion.span key={k} className="h-full" style={{ background: SEGMENTS[k].color }} initial={{ width: '25%' }} animate={{ width: ['38%', '14%', '22%', '26%'][i] }} transition={{ duration: 1.5 }} />)}
+                </div>
+                <div className="muted text-xs">Segment mix shifting as orders arrive (illustration)</div>
+              </motion.div>
+            )}
+          </AnimatePresence>
+        </div>
+      </div>
+    )} />
+  );
+}

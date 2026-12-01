@@ -6,7 +6,9 @@ Load a retailer's purchase data and the app will:
 
 1. **Segment customers with RFM** (Recency, Frequency, Monetary), shown on a 2x2 matrix and in a detailed table.
 2. **Recommend products** two ways: **Apriori** (basic, "bought together") and **item-based collaborative filtering** (modern, "customers like you").
-3. **Show it working live** in a mock store, with a live order stream and a scale test up to 100,000 rows.
+3. **Show it working live** in a mock store, with a simulated live order stream.
+
+**Live app:** https://rfmandrecommender.vercel.app/
 
 Everything runs in the browser. There is no server or database to set up.
 
@@ -25,11 +27,9 @@ npm run dev        # open the printed link, usually http://localhost:5173
 
 Production build: `npm run build` (output in `dist/`), preview it with `npm run preview`.
 
-## Put it online (free)
+## Hosting
 
-**GitHub Pages:** in this repo go to *Settings → Pages → Source* and pick **GitHub Actions**. Every push to `main` then builds and publishes the app (workflow in `.github/workflows/deploy.yml`).
-
-**Vercel:** import the repo; framework preset *Vite*, build command `npm run build`, output folder `dist`.
+Deployed on Vercel from `main` (framework preset *Vite*, build command `npm run build`, output folder `dist`). Every push to `main` redeploys.
 
 ## Data format
 
@@ -60,8 +60,7 @@ Column names can differ: after upload the app suggests a match for each column, 
 | **Apriori** | Invoices are baskets. Frequent itemsets up to size 3, then rules A → B with support, confidence, lift, conviction. Drives "Did you forget?". |
 | **Collaborative filtering** | Customer × product matrix (log-scaled purchase counts), item-item cosine similarity, score = weighted sum over the customer's products. Cold start = popular items. Drives "Recommended for you". |
 | **Evaluation** | Hold out each customer's last order, recommend 5 products not bought before, measure Hit rate@5, Precision@5, Recall@5 and Coverage vs. a popularity baseline. |
-| **Live traffic** | Synthetic orders shaped by the real data (repeat purchases + Apriori rules) stream in; RFM updates and segment moves are logged. |
-| **Scale test** | Generates 1k / 10k / 100k-row datasets and times each pipeline stage in a Web Worker. |
+| **Live traffic** | Shows *velocity* (data that keeps arriving). Simulated orders built from the real data (customers re-buy their usual products, frequent buyers more often; baskets grow along Apriori rules; ~1 in 12 orders from a new customer) stream in. Each order updates that customer's RFM at once, segment moves are logged, and the recommenders retrain every 30 seconds. The ? button next to the switch explains it step by step. |
 
 ## Tech
 
@@ -70,7 +69,7 @@ React + TypeScript + Vite, Tailwind CSS, Three.js (background), D3 (charts), Fra
 ```
 src/
   lib/          analytics engines (no UI): clean, rfm, apriori, cf, pipeline, worker, sampleData, traffic
-  views/        one file per screen (Data, Matrix, Table, Actions, Apriori, CF, Compare, Scale, Store)
+  views/        one file per screen (Data, Matrix, Table, Actions, Apriori, CF, Compare, Store)
   components/   header, 3D background, cursor effects, explainer player, shared UI
   explainers.tsx  step-by-step animated explanations
   state.tsx     app state, live traffic loop
@@ -83,4 +82,4 @@ scripts/check.ts  runs the pipeline on the sample data and hand-checks RFM for 3
 2. **RFM Matrix:** click *Explain*, point out where most customers sit, click the At Risk box to open the table (1.5 min).
 3. **Apriori → Collaborative filtering → Compare:** one useful rule vs. one obvious rule; the offline test results (1 min).
 4. **Store:** pick an At Risk customer, add two items, watch "Did you forget?", check out and watch them change segment (1.25 min).
-5. **Live traffic + Scale test:** close on the Big Data story (30 s).
+5. **Live traffic:** switch it on, show the counters and segment mix moving, and a dot changing box on the RFM Matrix (30 s).

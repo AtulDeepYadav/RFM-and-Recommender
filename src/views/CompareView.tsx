@@ -5,7 +5,7 @@ import { useApp } from '../state';
 import { Card, SectionHeader, SegBadge, Tip } from '../components/ui';
 import { useModels, pickDemoCustomer } from '../useRecs';
 import type { EvalRow } from '../lib/types';
-import { pct, num } from '../lib/util';
+import { pct, num, byCustomerId } from '../lib/util';
 
 const METHODS = [
   { key: 'Popularity', icon: Flame, color: '#94a3b8', how: 'Most-bought products overall. The baseline any method should beat.' },
@@ -16,7 +16,7 @@ const METHODS = [
 export default function CompareView() {
   const { segmented, result, history } = useApp();
   const models = useModels();
-  const options = useMemo(() => [...segmented].sort((a, b) => b.frequency - a.frequency), [segmented]);
+  const options = useMemo(() => [...segmented].sort(byCustomerId), [segmented]);
   const [id, setId] = useState(() => pickDemoCustomer(options, history));
   const c = segmented.find((x) => x.id === id) ?? options[0];
   const lists = c ? [models.popular(c.id, 5), models.apriori(c.id, 5), models.cf(c.id, 5)] : [[], [], []];

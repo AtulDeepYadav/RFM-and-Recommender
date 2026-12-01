@@ -22,7 +22,7 @@ export default function TableView() {
   const { segmented, tableFilter, setTableFilter, selectedCustomer, setSelectedCustomer } = useApp();
   const [q, setQ] = useState('');
   const [tier, setTier] = useState<'all' | 'high' | 'std'>('all');
-  const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 }>({ key: 'monetary', dir: -1 });
+  const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 }>({ key: 'id', dir: 1 });
   const [page, setPage] = useState(0);
   useEffect(() => setPage(0), [q, tier, tableFilter, sort]);
 
@@ -49,7 +49,7 @@ export default function TableView() {
       .filter((c) => !s || c.id.toLowerCase().includes(s) || (c.name ?? '').toLowerCase().includes(s) || (c.city ?? '').toLowerCase().includes(s))
       .sort((a, b) => {
         const va = a[sort.key], vb = b[sort.key];
-        return (typeof va === 'string' ? va.localeCompare(vb as string) : (va as number) - (vb as number)) * sort.dir;
+        return (typeof va === 'string' ? va.localeCompare(vb as string, undefined, { numeric: true, sensitivity: 'base' }) : (va as number) - (vb as number)) * sort.dir;
       });
   }, [segmented, tableFilter, tier, q, sort]);
   const pages = Math.max(1, Math.ceil(rows.length / PAGE));
@@ -57,7 +57,7 @@ export default function TableView() {
 
   const Th = ({ k, children, tip }: { k: SortKey; children: string; tip?: string }) => (
     <th>
-      <button className="inline-flex items-center gap-1 uppercase" onClick={() => setSort({ key: k, dir: sort.key === k ? (-sort.dir as 1 | -1) : -1 })}>
+      <button className="inline-flex items-center gap-1 uppercase" onClick={() => setSort({ key: k, dir: sort.key === k ? (-sort.dir as 1 | -1) : k === 'id' ? 1 : -1 })}>
         {tip ? <Tip text={tip}>{children}</Tip> : children}
         {sort.key === k && (sort.dir === 1 ? <ArrowUp size={12} /> : <ArrowDown size={12} />)}
       </button>

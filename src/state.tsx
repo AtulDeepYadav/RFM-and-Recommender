@@ -10,7 +10,7 @@ import { makeLiveOrder } from './lib/traffic';
 import { mulberry32 } from './lib/util';
 
 export type Mode = 'manager' | 'store';
-export type TabKey = 'data' | 'matrix' | 'table' | 'actions' | 'apriori' | 'cf' | 'compare' | 'scale';
+export type TabKey = 'data' | 'matrix' | 'table' | 'actions' | 'apriori' | 'cf' | 'compare';
 export type Theme = 'light' | 'dark';
 
 export interface MoveEvent { id: string; name?: string; from: SegKey | null; to: SegKey; at: number; source: 'live' | 'store' }
@@ -182,6 +182,14 @@ export function AppProvider({ children }: { children: ReactNode }) {
     const refresh = window.setInterval(() => refreshModels(), 30000);
     return () => { window.clearInterval(id); window.clearInterval(refresh); };
   }, [live.on, live.speed, status, addOrder, refreshModels]);
+
+  // open with the sample data already loaded, so the demo never starts on an empty screen
+  const booted = useRef(false);
+  useEffect(() => {
+    if (booted.current) return;
+    booted.current = true;
+    loadSample();
+  }, [loadSample]);
 
   const setLiveOn = useCallback((on: boolean) => setLive((l) => ({ ...l, on, startedAt: on && !l.startedAt ? Date.now() : l.startedAt })), []);
   const setLiveSpeed = useCallback((n: number) => setLive((l) => ({ ...l, speed: n })), []);

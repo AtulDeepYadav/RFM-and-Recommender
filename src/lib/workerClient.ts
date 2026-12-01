@@ -2,15 +2,6 @@
 import type { WorkerRequest } from './worker';
 import type { PipelineResult } from './types';
 
-export interface ScaleResult {
-  rows: number;
-  customers: number;
-  invoices: number;
-  generateMs: number;
-  timings: Record<string, number>;
-  rules: number;
-}
-
 type Pending = { resolve: (v: any) => void; reject: (e: Error) => void; onProgress?: (s: string) => void };
 
 let worker: Worker | null = null;
@@ -21,13 +12,13 @@ function getWorker() {
   if (worker) return worker;
   worker = new Worker(new URL('./worker.ts', import.meta.url), { type: 'module' });
   worker.onmessage = (e) => {
-    const { id, result, scale, error, progress } = e.data;
+    const { id, result, error, progress } = e.data;
     const p = pending.get(id);
     if (!p) return;
     if (progress) { p.onProgress?.(progress); return; }
     pending.delete(id);
     if (error) p.reject(new Error(error));
-    else p.resolve(result ?? scale);
+    else p.resolve(result);
   };
   return worker;
 }
@@ -47,6 +38,4 @@ export const workerApi = {
     call<PipelineResult>({ type: 'clean+run', ...req }, onProgress),
   run: (req: Omit<Extract<WorkerRequest, { type: 'run' }>, 'id' | 'type'>, onProgress?: (s: string) => void) =>
     call<PipelineResult>({ type: 'run', ...req }, onProgress),
-  scale: (rows: number, settings: Extract<WorkerRequest, { type: 'scale' }>['settings'], onProgress?: (s: string) => void) =>
-    call<ScaleResult>({ type: 'scale', rows, settings }, onProgress),
 };

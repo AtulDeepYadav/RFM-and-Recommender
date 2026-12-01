@@ -94,3 +94,7 @@ export function downloadCSV(filename: string, rows: (string | number)[][]) {
 }
 
 export const clamp = (v: number, lo: number, hi: number) => Math.max(lo, Math.min(hi, v));
+
+/** Customer-number order: C2 before C10, then names alphabetically. */
+export const byCustomerId = (a: { id: string }, b: { id: string }) =>
+  a.id.localeCompare(b.id, undefined, { numeric: true, sensitivity: 'base' });

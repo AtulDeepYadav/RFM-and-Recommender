@@ -6,7 +6,7 @@ import { useApp } from '../state';
 import { Card, SectionHeader, Stat, ExplainButton, SegBadge, ScorePill, fadeUp } from '../components/ui';
 import { FIELDS, autoMap, mappingComplete, type Field } from '../lib/clean';
 import { TEMPLATE_HEADER, generateSample } from '../lib/sampleData';
-import { dayToLabel, downloadCSV, inr, num } from '../lib/util';
+import { dayToLabel, downloadCSV, inr, num, byCustomerId } from '../lib/util';
 import { RFMExplainer } from '../explainers';
 
 export default function DataView() {
@@ -40,7 +40,7 @@ export default function DataView() {
   return (
     <div className="space-y-5">
       <SectionHeader title="Data" subtitle="Load purchase data, check its quality, and see how raw rows turn into RFM numbers." />
-      <div className="grid gap-5 lg:grid-cols-[1.1fr_1fr]">
+      <div className="grid items-start gap-5 lg:grid-cols-[1.1fr_1fr]">
         <Card>
           <div className="mb-4 flex items-center justify-between">
             <h3 className="font-semibold">Load data</h3>
@@ -69,7 +69,7 @@ export default function DataView() {
           {status === 'loading' && (
             <div className="mt-4 flex items-center gap-2 text-sm" style={{ color: 'var(--accent)' }}>
               <motion.span className="h-4 w-4 rounded-full border-2 border-current border-t-transparent" animate={{ rotate: 360 }} transition={{ repeat: Infinity, duration: 0.8, ease: 'linear' }} />
-              Processing in background thread… {progress}
+              Processing data… {progress}
             </div>
           )}
           {(error || parseError) && <div className="mt-4 flex items-center gap-2 text-sm text-rose-500"><AlertCircle size={16} /> {error || parseError}</div>}
@@ -155,7 +155,7 @@ function Health() {
           {txns.length > h.rowsKept && <p className="muted mt-3 text-xs">+ {num(txns.length - h.rowsKept)} rows added this session from live traffic and store checkouts.</p>}
         </Card>
         <Card>
-          <h3 className="mb-3 flex items-center gap-2 font-semibold"><Timer size={18} style={{ color: 'var(--accent)' }} /> Pipeline run time</h3>
+          <h3 className="mb-3 flex items-center gap-2 font-semibold"><Timer size={18} style={{ color: 'var(--accent)' }} /> Processing steps and time</h3>
           <div className="space-y-2.5">
             {Object.entries(result!.timings).map(([k, v]) => (
               <div key={k} className="text-sm">
@@ -166,7 +166,7 @@ function Health() {
               </div>
             ))}
           </div>
-          <p className="muted mt-3 text-xs">Runs in a background browser thread (Web Worker), so the page stays smooth. See the Scale test tab for 100,000 rows.</p>
+          <p className="muted mt-3 text-xs">All steps run inside the browser, in the background, so the page stays smooth while data is processed.</p>
         </Card>
       </div>
     </motion.div>
@@ -175,8 +175,9 @@ function Health() {
 
 function RawToRFM() {
   const { segmented, txns, result } = useApp();
-  const sorted = useMemo(() => [...segmented].sort((a, b) => b.monetary - a.monetary), [segmented]);
-  const [id, setId] = useState(() => sorted[0]?.id ?? '');
+  const sorted = useMemo(() => [...segmented].sort(byCustomerId), [segmented]);
+  // start the walkthrough on the top spender: a clear Champions example
+  const [id, setId] = useState(() => [...segmented].sort((a, b) => b.monetary - a.monetary)[0]?.id ?? '');
   const [open, setOpen] = useState(false);
   const c = segmented.find((x) => x.id === id) ?? sorted[0];
   if (!c) return null;
