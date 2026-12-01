@@ -137,8 +137,8 @@ export default function Background3D() {
         const p = pulses[k];
         const age = (t - p.born) / 1400;
         if (age >= 1) { scene.remove(p.mesh); (p.mesh.material as THREE.Material).dispose(); pulses.splice(k, 1); continue; }
-        p.mesh.scale.setScalar(1 + age * 9);
-        (p.mesh.material as THREE.MeshBasicMaterial).opacity = 0.7 * (1 - age);
+        p.mesh.scale.setScalar(1 + age * 4.5);
+        (p.mesh.material as THREE.MeshBasicMaterial).opacity = 0.45 * (1 - age);
         p.mesh.lookAt(camera.position);
       }
 

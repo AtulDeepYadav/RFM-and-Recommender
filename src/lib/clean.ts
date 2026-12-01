@@ -20,7 +20,7 @@ const SYNONYMS: Record<Field, string[]> = {
   customer_id: ['customer_id', 'customerid', 'custid', 'cust_id', 'customer', 'customer no', 'customer number', 'client_id', 'user_id', 'userid'],
   customer_name: ['customer_name', 'name', 'customername', 'client_name'],
   city: ['city', 'location', 'town', 'region'],
-  invoice_id: ['invoice_id', 'invoiceno', 'invoice', 'invoice_no', 'order_id', 'orderid', 'bill_no', 'transaction_id', 'txn_id', 'receipt'],
+  invoice_id: ['invoice_id', 'invoiceno', 'invoice', 'invoice_no', 'invoice number', 'order_id', 'orderid', 'orderno', 'order_no', 'order number', 'order', 'bill_no', 'billno', 'bill number', 'transaction_id', 'txn_id', 'receipt', 'receipt_no'],
   invoice_date: ['invoice_date', 'invoicedate', 'date', 'order_date', 'orderdate', 'purchase_date', 'txn_date', 'transaction_date'],
   product: ['product', 'product_name', 'item', 'item_name', 'description', 'sku', 'stockcode'],
   category: ['category', 'product_category', 'department', 'aisle'],

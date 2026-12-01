@@ -6,7 +6,9 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "check": "tsx scripts/check.ts",
+    "make-sample": "tsx scripts/make-sample.ts"
   },
   "repository": {
     "type": "git",

@@ -8,6 +8,7 @@ let newCustomer = 1;
 export function makeLiveOrder(
   rnd: () => number,
   customerIds: string[],
+  weights: number[],
   history: Record<string, Record<number, number>>,
   products: ProductInfo[],
   rules: Rule[],
@@ -15,7 +16,15 @@ export function makeLiveOrder(
   info: Record<string, { name?: string; city?: string }>,
 ): Txn[] {
   const isNew = rnd() < 0.08 || !customerIds.length;
-  const cid = isNew ? `NEW-${String(newCustomer++).padStart(3, '0')}` : customerIds[Math.floor(rnd() * customerIds.length)];
+  // frequent buyers come back more often than lapsed ones
+  let cid: string;
+  if (isNew) cid = `NEW-${String(newCustomer++).padStart(3, '0')}`;
+  else {
+    const total = weights.reduce((a, b) => a + b, 0);
+    let x = rnd() * total, k = 0;
+    while (k < weights.length - 1 && (x -= weights[k]) > 0) k++;
+    cid = customerIds[k];
+  }
   const owned = Object.entries(history[cid] ?? {}).sort((a, b) => b[1] - a[1]).map(([p]) => Number(p));
   const basket = new Set<number>();
   const seeds = 1 + Math.floor(rnd() * 2);

@@ -1,0 +1,2231 @@
+customer_id,customer_name,city,invoice_id,invoice_date,product,category,quantity,unit_price
+C001,Riya Mehta,Hyderabad,INV-10001,2026-10-22,Eggs (12),Dairy,1,83
+C001,Riya Mehta,Hyderabad,INV-10001,2026-10-22,Sugar,Staples,2,51
+C001,Riya Mehta,Hyderabad,INV-10001,2026-10-22,Cake Slice,Bakery,2,57
+C001,Riya Mehta,Hyderabad,INV-10002,2026-11-05,Soft Drink,Snacks & Beverages,1,48
+C001,Riya Mehta,Hyderabad,INV-10002,2026-11-05,Cake Slice,Bakery,2,58
+C002,Ishaan Joshi,Hyderabad,INV-10003,2025-12-17,Bread,Bakery,3,43
+C002,Ishaan Joshi,Hyderabad,INV-10003,2025-12-17,Milk,Dairy,2,30
+C002,Ishaan Joshi,Hyderabad,INV-10003,2025-12-17,Cheese,Dairy,3,124
+C002,Ishaan Joshi,Hyderabad,INV-10004,2026-01-11,Eggs (12),Dairy,2,79
+C002,Ishaan Joshi,Hyderabad,INV-10004,2026-01-11,Bread,Bakery,2,43
+C002,Ishaan Joshi,Hyderabad,INV-10004,2026-01-11,Butter,Dairy,2,59
+C002,Ishaan Joshi,Hyderabad,INV-10005,2026-01-30,Namkeen,Snacks & Beverages,2,56
+C002,Ishaan Joshi,Hyderabad,INV-10005,2026-01-30,Pasta,Staples,2,96
+C002,Ishaan Joshi,Hyderabad,INV-10005,2026-01-30,Pasta Sauce,Staples,2,152
+C002,Ishaan Joshi,Hyderabad,INV-10005,2026-01-30,Cheese,Dairy,2,115
+C002,Ishaan Joshi,Hyderabad,INV-10006,2026-02-18,Greek Yogurt,Dairy,3,68
+C002,Ishaan Joshi,Hyderabad,INV-10006,2026-02-18,Oats,Staples,2,167
+C002,Ishaan Joshi,Hyderabad,INV-10006,2026-02-18,Banana,Fruits & Vegetables,3,51
+C002,Ishaan Joshi,Hyderabad,INV-10007,2026-03-07,Chips,Snacks & Beverages,3,32
+C002,Ishaan Joshi,Hyderabad,INV-10007,2026-03-07,Apple,Fruits & Vegetables,2,159
+C002,Ishaan Joshi,Hyderabad,INV-10007,2026-03-07,Milk,Dairy,3,30
+C002,Ishaan Joshi,Hyderabad,INV-10008,2026-03-31,Cheese,Dairy,2,125
+C002,Ishaan Joshi,Hyderabad,INV-10008,2026-03-31,Soap,Personal Care,2,49
+C002,Ishaan Joshi,Hyderabad,INV-10008,2026-03-31,Tomato,Fruits & Vegetables,3,38
+C002,Ishaan Joshi,Hyderabad,INV-10008,2026-03-31,Brown Bread,Bakery,2,56
+C002,Ishaan Joshi,Hyderabad,INV-10008,2026-03-31,Butter,Dairy,3,61
+C002,Ishaan Joshi,Hyderabad,INV-10009,2026-04-28,Chips,Snacks & Beverages,2,31
+C002,Ishaan Joshi,Hyderabad,INV-10009,2026-04-28,Pasta,Staples,2,102
+C002,Ishaan Joshi,Hyderabad,INV-10009,2026-04-28,Cheese,Dairy,2,127
+C002,Ishaan Joshi,Hyderabad,INV-10009,2026-04-28,Onion,Fruits & Vegetables,2,40
+C002,Ishaan Joshi,Hyderabad,INV-10009,2026-04-28,Tomato,Fruits & Vegetables,3,37
+C002,Ishaan Joshi,Hyderabad,INV-10009,2026-04-28,Potato,Fruits & Vegetables,2,28
+C002,Ishaan Joshi,Hyderabad,INV-10010,2026-05-16,Brown Bread,Bakery,2,57
+C002,Ishaan Joshi,Hyderabad,INV-10010,2026-05-16,Chocolate,Snacks & Beverages,3,84
+C002,Ishaan Joshi,Hyderabad,INV-10011,2026-06-12,Cooking Oil,Staples,3,189
+C002,Ishaan Joshi,Hyderabad,INV-10011,2026-06-12,Chocolate,Snacks & Beverages,2,79
+C002,Ishaan Joshi,Hyderabad,INV-10012,2026-07-01,Milk,Dairy,3,30
+C002,Ishaan Joshi,Hyderabad,INV-10012,2026-07-01,Bread,Bakery,2,48
+C002,Ishaan Joshi,Hyderabad,INV-10012,2026-07-01,Butter,Dairy,2,57
+C002,Ishaan Joshi,Hyderabad,INV-10012,2026-07-01,Tea,Snacks & Beverages,3,140
+C002,Ishaan Joshi,Hyderabad,INV-10013,2026-07-17,Brown Bread,Bakery,2,55
+C002,Ishaan Joshi,Hyderabad,INV-10013,2026-07-17,Curd,Dairy,3,33
+C002,Ishaan Joshi,Hyderabad,INV-10013,2026-07-17,Fruit Juice,Snacks & Beverages,2,103
+C002,Ishaan Joshi,Hyderabad,INV-10013,2026-07-17,Conditioner,Personal Care,3,196
+C002,Ishaan Joshi,Hyderabad,INV-10013,2026-07-17,Banana,Fruits & Vegetables,3,46
+C002,Ishaan Joshi,Hyderabad,INV-10014,2026-08-04,Cooking Oil,Staples,3,183
+C002,Ishaan Joshi,Hyderabad,INV-10014,2026-08-04,Soap,Personal Care,2,45
+C002,Ishaan Joshi,Hyderabad,INV-10014,2026-08-04,Soft Drink,Snacks & Beverages,2,48
+C002,Ishaan Joshi,Hyderabad,INV-10014,2026-08-04,Cheese,Dairy,3,128
+C002,Ishaan Joshi,Hyderabad,INV-10015,2026-08-29,Banana,Fruits & Vegetables,2,52
+C002,Ishaan Joshi,Hyderabad,INV-10015,2026-08-29,Sugar,Staples,3,47
+C002,Ishaan Joshi,Hyderabad,INV-10015,2026-08-29,Pasta,Staples,3,97
+C002,Ishaan Joshi,Hyderabad,INV-10015,2026-08-29,Pasta Sauce,Staples,2,154
+C002,Ishaan Joshi,Hyderabad,INV-10016,2026-09-26,Tomato,Fruits & Vegetables,2,37
+C002,Ishaan Joshi,Hyderabad,INV-10016,2026-09-26,Namkeen,Snacks & Beverages,2,58
+C002,Ishaan Joshi,Hyderabad,INV-10016,2026-09-26,Coffee,Snacks & Beverages,3,227
+C002,Ishaan Joshi,Hyderabad,INV-10017,2026-10-12,Shampoo,Personal Care,2,202
+C002,Ishaan Joshi,Hyderabad,INV-10017,2026-10-12,Conditioner,Personal Care,2,212
+C002,Ishaan Joshi,Hyderabad,INV-10017,2026-10-12,Oats,Staples,3,179
+C002,Ishaan Joshi,Hyderabad,INV-10017,2026-10-12,Greek Yogurt,Dairy,2,65
+C002,Ishaan Joshi,Hyderabad,INV-10018,2026-11-03,Pasta,Staples,2,98
+C002,Ishaan Joshi,Hyderabad,INV-10018,2026-11-03,Pasta Sauce,Staples,2,140
+C002,Ishaan Joshi,Hyderabad,INV-10018,2026-11-03,Coffee,Snacks & Beverages,2,204
+C002,Ishaan Joshi,Hyderabad,INV-10018,2026-11-03,Butter,Dairy,2,56
+C002,Ishaan Joshi,Hyderabad,INV-10018,2026-11-03,Bread,Bakery,2,46
+C002,Ishaan Joshi,Hyderabad,INV-10019,2026-11-21,Atta (5kg),Staples,3,264
+C002,Ishaan Joshi,Hyderabad,INV-10019,2026-11-21,Potato,Fruits & Vegetables,2,28
+C002,Ishaan Joshi,Hyderabad,INV-10019,2026-11-21,Tomato,Fruits & Vegetables,2,38
+C002,Ishaan Joshi,Hyderabad,INV-10019,2026-11-21,Eggs (12),Dairy,2,87
+C002,Ishaan Joshi,Hyderabad,INV-10019,2026-11-21,Pasta Sauce,Staples,3,160
+C003,Vivaan Sharma,Mumbai,INV-10020,2026-02-03,Potato,Fruits & Vegetables,2,30
+C003,Vivaan Sharma,Mumbai,INV-10020,2026-02-03,Tomato,Fruits & Vegetables,2,37
+C003,Vivaan Sharma,Mumbai,INV-10020,2026-02-03,Atta (5kg),Staples,3,246
+C003,Vivaan Sharma,Mumbai,INV-10021,2026-03-07,Chocolate,Snacks & Beverages,2,78
+C003,Vivaan Sharma,Mumbai,INV-10021,2026-03-07,Atta (5kg),Staples,3,257
+C003,Vivaan Sharma,Mumbai,INV-10021,2026-03-07,Rice (5kg),Staples,2,365
+C003,Vivaan Sharma,Mumbai,INV-10021,2026-03-07,Toor Dal,Staples,2,160
+C003,Vivaan Sharma,Mumbai,INV-10021,2026-03-07,Brown Bread,Bakery,3,51
+C003,Vivaan Sharma,Mumbai,INV-10022,2026-04-02,Spinach,Fruits & Vegetables,3,23
+C003,Vivaan Sharma,Mumbai,INV-10022,2026-04-02,Sugar,Staples,3,49
+C003,Vivaan Sharma,Mumbai,INV-10023,2026-04-26,Atta (5kg),Staples,2,239
+C003,Vivaan Sharma,Mumbai,INV-10023,2026-04-26,Rice (5kg),Staples,3,392
+C003,Vivaan Sharma,Mumbai,INV-10023,2026-04-26,Toor Dal,Staples,2,152
+C003,Vivaan Sharma,Mumbai,INV-10024,2026-05-17,Avocado,Fruits & Vegetables,2,125
+C003,Vivaan Sharma,Mumbai,INV-10024,2026-05-17,Pasta Sauce,Staples,3,141
+C003,Vivaan Sharma,Mumbai,INV-10024,2026-05-17,Brown Bread,Bakery,3,57
+C003,Vivaan Sharma,Mumbai,INV-10024,2026-05-17,Toor Dal,Staples,2,162
+C003,Vivaan Sharma,Mumbai,INV-10025,2026-06-17,Toor Dal,Staples,3,168
+C003,Vivaan Sharma,Mumbai,INV-10025,2026-06-17,Buns,Bakery,3,38
+C003,Vivaan Sharma,Mumbai,INV-10025,2026-06-17,Pasta Sauce,Staples,3,140
+C003,Vivaan Sharma,Mumbai,INV-10025,2026-06-17,Soap,Personal Care,3,49
+C003,Vivaan Sharma,Mumbai,INV-10025,2026-06-17,Shampoo,Personal Care,3,176
+C003,Vivaan Sharma,Mumbai,INV-10026,2026-07-10,Oats,Staples,3,167
+C003,Vivaan Sharma,Mumbai,INV-10026,2026-07-10,Banana,Fruits & Vegetables,2,47
+C003,Vivaan Sharma,Mumbai,INV-10026,2026-07-10,Greek Yogurt,Dairy,2,67
+C003,Vivaan Sharma,Mumbai,INV-10026,2026-07-10,Sugar,Staples,2,49
+C003,Vivaan Sharma,Mumbai,INV-10026,2026-07-10,Butter,Dairy,2,57
+C004,Manav Patel,Hyderabad,INV-10027,2026-04-29,Biscuits,Snacks & Beverages,3,32
+C004,Manav Patel,Hyderabad,INV-10027,2026-04-29,Cheese,Dairy,3,122
+C005,Varun Das,Bengaluru,INV-10028,2026-10-23,Curd,Dairy,2,35
+C005,Varun Das,Bengaluru,INV-10028,2026-10-23,Pasta Sauce,Staples,2,152
+C005,Varun Das,Bengaluru,INV-10028,2026-10-23,Pasta,Staples,2,97
+C005,Varun Das,Bengaluru,INV-10028,2026-10-23,Cheese,Dairy,1,122
+C005,Varun Das,Bengaluru,INV-10029,2026-11-11,Bread,Bakery,2,46
+C005,Varun Das,Bengaluru,INV-10029,2026-11-11,Milk,Dairy,1,31
+C005,Varun Das,Bengaluru,INV-10029,2026-11-11,Butter,Dairy,2,54
+C006,Sneha Gupta,Kolkata,INV-10030,2026-02-03,Namkeen,Snacks & Beverages,2,55
+C006,Sneha Gupta,Kolkata,INV-10030,2026-02-03,Tea,Snacks & Beverages,3,140
+C006,Sneha Gupta,Kolkata,INV-10030,2026-02-03,Milk,Dairy,2,33
+C006,Sneha Gupta,Kolkata,INV-10031,2026-02-26,Toothpaste,Personal Care,2,93
+C006,Sneha Gupta,Kolkata,INV-10031,2026-02-26,Chocolate,Snacks & Beverages,2,86
+C006,Sneha Gupta,Kolkata,INV-10031,2026-02-26,Cheese,Dairy,2,124
+C006,Sneha Gupta,Kolkata,INV-10031,2026-02-26,Pasta,Staples,2,94
+C006,Sneha Gupta,Kolkata,INV-10031,2026-02-26,Pasta Sauce,Staples,2,146
+C006,Sneha Gupta,Kolkata,INV-10032,2026-03-24,Instant Noodles,Snacks & Beverages,2,30
+C006,Sneha Gupta,Kolkata,INV-10032,2026-03-24,Soft Drink,Snacks & Beverages,2,42
+C006,Sneha Gupta,Kolkata,INV-10032,2026-03-24,Namkeen,Snacks & Beverages,2,57
+C006,Sneha Gupta,Kolkata,INV-10033,2026-04-16,Tea,Snacks & Beverages,3,139
+C006,Sneha Gupta,Kolkata,INV-10033,2026-04-16,Biscuits,Snacks & Beverages,2,35
+C006,Sneha Gupta,Kolkata,INV-10033,2026-04-16,Milk,Dairy,2,30
+C006,Sneha Gupta,Kolkata,INV-10034,2026-05-06,Namkeen,Snacks & Beverages,2,53
+C006,Sneha Gupta,Kolkata,INV-10034,2026-05-06,Spinach,Fruits & Vegetables,3,23
+C006,Sneha Gupta,Kolkata,INV-10035,2026-05-23,Fruit Juice,Snacks & Beverages,3,116
+C006,Sneha Gupta,Kolkata,INV-10035,2026-05-23,Rice (5kg),Staples,3,405
+C006,Sneha Gupta,Kolkata,INV-10035,2026-05-23,Toor Dal,Staples,2,171
+C006,Sneha Gupta,Kolkata,INV-10035,2026-05-23,Instant Noodles,Snacks & Beverages,3,27
+C006,Sneha Gupta,Kolkata,INV-10035,2026-05-23,Soft Drink,Snacks & Beverages,3,42
+C006,Sneha Gupta,Kolkata,INV-10036,2026-06-06,Biscuits,Snacks & Beverages,3,33
+C006,Sneha Gupta,Kolkata,INV-10036,2026-06-06,Fruit Juice,Snacks & Beverages,2,102
+C006,Sneha Gupta,Kolkata,INV-10036,2026-06-06,Instant Noodles,Snacks & Beverages,2,29
+C006,Sneha Gupta,Kolkata,INV-10036,2026-06-06,Soft Drink,Snacks & Beverages,2,42
+C006,Sneha Gupta,Kolkata,INV-10036,2026-06-06,Pasta Sauce,Staples,3,160
+C006,Sneha Gupta,Kolkata,INV-10037,2026-06-25,Potato,Fruits & Vegetables,3,31
+C006,Sneha Gupta,Kolkata,INV-10037,2026-06-25,Onion,Fruits & Vegetables,2,38
+C006,Sneha Gupta,Kolkata,INV-10037,2026-06-25,Tomato,Fruits & Vegetables,2,36
+C006,Sneha Gupta,Kolkata,INV-10037,2026-06-25,Instant Noodles,Snacks & Beverages,2,26
+C006,Sneha Gupta,Kolkata,INV-10037,2026-06-25,Biscuits,Snacks & Beverages,3,37
+C006,Sneha Gupta,Kolkata,INV-10038,2026-07-12,Tea,Snacks & Beverages,3,138
+C006,Sneha Gupta,Kolkata,INV-10038,2026-07-12,Biscuits,Snacks & Beverages,2,36
+C006,Sneha Gupta,Kolkata,INV-10038,2026-07-12,Milk,Dairy,2,30
+C006,Sneha Gupta,Kolkata,INV-10039,2026-08-05,Tea,Snacks & Beverages,3,151
+C006,Sneha Gupta,Kolkata,INV-10039,2026-08-05,Milk,Dairy,2,34
+C006,Sneha Gupta,Kolkata,INV-10039,2026-08-05,Cheese,Dairy,2,119
+C006,Sneha Gupta,Kolkata,INV-10039,2026-08-05,Namkeen,Snacks & Beverages,2,59
+C006,Sneha Gupta,Kolkata,INV-10040,2026-09-02,Chocolate,Snacks & Beverages,3,83
+C006,Sneha Gupta,Kolkata,INV-10040,2026-09-02,Soft Drink,Snacks & Beverages,2,44
+C006,Sneha Gupta,Kolkata,INV-10041,2026-10-01,Potato,Fruits & Vegetables,3,31
+C006,Sneha Gupta,Kolkata,INV-10041,2026-10-01,Soft Drink,Snacks & Beverages,2,43
+C006,Sneha Gupta,Kolkata,INV-10041,2026-10-01,Instant Noodles,Snacks & Beverages,3,27
+C006,Sneha Gupta,Kolkata,INV-10042,2026-10-16,Cake Slice,Bakery,3,61
+C006,Sneha Gupta,Kolkata,INV-10042,2026-10-16,Instant Noodles,Snacks & Beverages,2,30
+C006,Sneha Gupta,Kolkata,INV-10042,2026-10-16,Soft Drink,Snacks & Beverages,2,44
+C006,Sneha Gupta,Kolkata,INV-10042,2026-10-16,Cooking Oil,Staples,3,187
+C006,Sneha Gupta,Kolkata,INV-10042,2026-10-16,Biscuits,Snacks & Beverages,2,35
+C006,Sneha Gupta,Kolkata,INV-10043,2026-11-04,Namkeen,Snacks & Beverages,2,55
+C006,Sneha Gupta,Kolkata,INV-10043,2026-11-04,Tea,Snacks & Beverages,3,138
+C006,Sneha Gupta,Kolkata,INV-10043,2026-11-04,Biscuits,Snacks & Beverages,2,37
+C006,Sneha Gupta,Kolkata,INV-10043,2026-11-04,Sugar,Staples,3,46
+C006,Sneha Gupta,Kolkata,INV-10044,2026-11-19,Bread,Bakery,2,48
+C006,Sneha Gupta,Kolkata,INV-10044,2026-11-19,Butter,Dairy,2,61
+C006,Sneha Gupta,Kolkata,INV-10044,2026-11-19,Curd,Dairy,2,34
+C006,Sneha Gupta,Kolkata,INV-10044,2026-11-19,Shampoo,Personal Care,2,200
+C007,Rohan Verma,Kolkata,INV-10045,2026-01-31,Spinach,Fruits & Vegetables,2,24
+C007,Rohan Verma,Kolkata,INV-10045,2026-01-31,Toor Dal,Staples,1,162
+C008,Siddharth Reddy,Bengaluru,INV-10046,2026-11-09,Toor Dal,Staples,1,153
+C008,Siddharth Reddy,Bengaluru,INV-10046,2026-11-09,Rice (5kg),Staples,1,398
+C008,Siddharth Reddy,Bengaluru,INV-10046,2026-11-09,Biscuits,Snacks & Beverages,1,33
+C008,Siddharth Reddy,Bengaluru,INV-10046,2026-11-09,Conditioner,Personal Care,3,203
+C009,Karan Pandey,Hyderabad,INV-10047,2026-03-23,Potato,Fruits & Vegetables,3,31
+C009,Karan Pandey,Hyderabad,INV-10047,2026-03-23,Milk,Dairy,2,31
+C009,Karan Pandey,Hyderabad,INV-10047,2026-03-23,Instant Noodles,Snacks & Beverages,3,26
+C009,Karan Pandey,Hyderabad,INV-10047,2026-03-23,Soft Drink,Snacks & Beverages,3,46
+C010,Kavya Verma,Lucknow,INV-10048,2026-02-15,Cheese,Dairy,4,119
+C010,Kavya Verma,Lucknow,INV-10048,2026-02-15,Atta (5kg),Staples,4,245
+C010,Kavya Verma,Lucknow,INV-10048,2026-02-15,Greek Yogurt,Dairy,4,70
+C010,Kavya Verma,Lucknow,INV-10048,2026-02-15,Paneer,Dairy,2,88
+C010,Kavya Verma,Lucknow,INV-10048,2026-02-15,Curd,Dairy,2,34
+C010,Kavya Verma,Lucknow,INV-10049,2026-03-07,Paneer,Dairy,4,85
+C010,Kavya Verma,Lucknow,INV-10049,2026-03-07,Brown Bread,Bakery,2,58
+C010,Kavya Verma,Lucknow,INV-10049,2026-03-07,Onion,Fruits & Vegetables,4,38
+C010,Kavya Verma,Lucknow,INV-10049,2026-03-07,Tomato,Fruits & Vegetables,4,36
+C010,Kavya Verma,Lucknow,INV-10049,2026-03-07,Potato,Fruits & Vegetables,4,30
+C010,Kavya Verma,Lucknow,INV-10050,2026-04-02,Toor Dal,Staples,4,164
+C010,Kavya Verma,Lucknow,INV-10050,2026-04-02,Namkeen,Snacks & Beverages,2,52
+C010,Kavya Verma,Lucknow,INV-10050,2026-04-02,Sugar,Staples,4,46
+C010,Kavya Verma,Lucknow,INV-10050,2026-04-02,Shampoo,Personal Care,4,179
+C010,Kavya Verma,Lucknow,INV-10051,2026-05-01,Toor Dal,Staples,4,166
+C010,Kavya Verma,Lucknow,INV-10051,2026-05-01,Rice (5kg),Staples,2,350
+C010,Kavya Verma,Lucknow,INV-10051,2026-05-01,Eggs (12),Dairy,2,84
+C010,Kavya Verma,Lucknow,INV-10051,2026-05-01,Toothpaste,Personal Care,4,101
+C010,Kavya Verma,Lucknow,INV-10052,2026-05-19,Buns,Bakery,2,42
+C010,Kavya Verma,Lucknow,INV-10052,2026-05-19,Eggs (12),Dairy,4,85
+C010,Kavya Verma,Lucknow,INV-10053,2026-06-03,Greek Yogurt,Dairy,4,71
+C010,Kavya Verma,Lucknow,INV-10053,2026-06-03,Rice (5kg),Staples,4,386
+C010,Kavya Verma,Lucknow,INV-10053,2026-06-03,Potato,Fruits & Vegetables,2,32
+C010,Kavya Verma,Lucknow,INV-10053,2026-06-03,Onion,Fruits & Vegetables,2,41
+C010,Kavya Verma,Lucknow,INV-10053,2026-06-03,Tomato,Fruits & Vegetables,2,37
+C010,Kavya Verma,Lucknow,INV-10054,2026-06-22,Brown Bread,Bakery,2,51
+C010,Kavya Verma,Lucknow,INV-10054,2026-06-22,Apple,Fruits & Vegetables,2,149
+C010,Kavya Verma,Lucknow,INV-10055,2026-07-11,Fruit Juice,Snacks & Beverages,2,111
+C010,Kavya Verma,Lucknow,INV-10055,2026-07-11,Banana,Fruits & Vegetables,4,47
+C010,Kavya Verma,Lucknow,INV-10055,2026-07-11,Rice (5kg),Staples,2,359
+C010,Kavya Verma,Lucknow,INV-10055,2026-07-11,Toor Dal,Staples,2,149
+C010,Kavya Verma,Lucknow,INV-10056,2026-07-26,Oats,Staples,4,169
+C010,Kavya Verma,Lucknow,INV-10056,2026-07-26,Banana,Fruits & Vegetables,2,47
+C010,Kavya Verma,Lucknow,INV-10056,2026-07-26,Greek Yogurt,Dairy,2,69
+C010,Kavya Verma,Lucknow,INV-10057,2026-08-24,Buns,Bakery,2,39
+C010,Kavya Verma,Lucknow,INV-10057,2026-08-24,Soap,Personal Care,4,44
+C010,Kavya Verma,Lucknow,INV-10057,2026-08-24,Toothpaste,Personal Care,2,89
+C010,Kavya Verma,Lucknow,INV-10058,2026-09-20,Cheese,Dairy,4,117
+C010,Kavya Verma,Lucknow,INV-10058,2026-09-20,Pasta,Staples,2,93
+C010,Kavya Verma,Lucknow,INV-10058,2026-09-20,Pasta Sauce,Staples,4,148
+C010,Kavya Verma,Lucknow,INV-10058,2026-09-20,Shampoo,Personal Care,2,186
+C010,Kavya Verma,Lucknow,INV-10059,2026-10-12,Banana,Fruits & Vegetables,4,52
+C010,Kavya Verma,Lucknow,INV-10059,2026-10-12,Oats,Staples,4,178
+C010,Kavya Verma,Lucknow,INV-10059,2026-10-12,Atta (5kg),Staples,2,260
+C010,Kavya Verma,Lucknow,INV-10059,2026-10-12,Rice (5kg),Staples,4,408
+C010,Kavya Verma,Lucknow,INV-10059,2026-10-12,Spinach,Fruits & Vegetables,2,26
+C010,Kavya Verma,Lucknow,INV-10060,2026-11-04,Fruit Juice,Snacks & Beverages,2,111
+C010,Kavya Verma,Lucknow,INV-10060,2026-11-04,Avocado,Fruits & Vegetables,4,129
+C011,Ishaan Rao,Pune,INV-10061,2026-01-11,Paneer,Dairy,1,87
+C011,Ishaan Rao,Pune,INV-10061,2026-01-11,Onion,Fruits & Vegetables,3,43
+C011,Ishaan Rao,Pune,INV-10061,2026-01-11,Potato,Fruits & Vegetables,1,28
+C011,Ishaan Rao,Pune,INV-10061,2026-01-11,Namkeen,Snacks & Beverages,1,54
+C011,Ishaan Rao,Pune,INV-10062,2026-01-27,Curd,Dairy,1,36
+C011,Ishaan Rao,Pune,INV-10062,2026-01-27,Conditioner,Personal Care,1,200
+C011,Ishaan Rao,Pune,INV-10063,2026-02-24,Oats,Staples,1,186
+C011,Ishaan Rao,Pune,INV-10063,2026-02-24,Greek Yogurt,Dairy,3,69
+C011,Ishaan Rao,Pune,INV-10063,2026-02-24,Onion,Fruits & Vegetables,3,42
+C011,Ishaan Rao,Pune,INV-10063,2026-02-24,Tomato,Fruits & Vegetables,3,34
+C011,Ishaan Rao,Pune,INV-10063,2026-02-24,Potato,Fruits & Vegetables,1,29
+C011,Ishaan Rao,Pune,INV-10064,2026-03-12,Namkeen,Snacks & Beverages,1,55
+C011,Ishaan Rao,Pune,INV-10064,2026-03-12,Oats,Staples,1,186
+C011,Ishaan Rao,Pune,INV-10064,2026-03-12,Banana,Fruits & Vegetables,3,47
+C011,Ishaan Rao,Pune,INV-10064,2026-03-12,Pasta Sauce,Staples,3,159
+C011,Ishaan Rao,Pune,INV-10064,2026-03-12,Brown Bread,Bakery,1,56
+C011,Ishaan Rao,Pune,INV-10065,2026-04-07,Cooking Oil,Staples,3,181
+C011,Ishaan Rao,Pune,INV-10065,2026-04-07,Cheese,Dairy,1,112
+C011,Ishaan Rao,Pune,INV-10065,2026-04-07,Cookies,Bakery,3,96
+C011,Ishaan Rao,Pune,INV-10065,2026-04-07,Potato,Fruits & Vegetables,3,30
+C011,Ishaan Rao,Pune,INV-10066,2026-04-23,Fruit Juice,Snacks & Beverages,1,110
+C011,Ishaan Rao,Pune,INV-10066,2026-04-23,Cheese,Dairy,3,128
+C011,Ishaan Rao,Pune,INV-10066,2026-04-23,Brown Bread,Bakery,3,52
+C011,Ishaan Rao,Pune,INV-10066,2026-04-23,Tea,Snacks & Beverages,1,148
+C011,Ishaan Rao,Pune,INV-10067,2026-05-23,Paneer,Dairy,3,97
+C011,Ishaan Rao,Pune,INV-10067,2026-05-23,Spinach,Fruits & Vegetables,3,23
+C011,Ishaan Rao,Pune,INV-10067,2026-05-23,Cooking Oil,Staples,1,197
+C011,Ishaan Rao,Pune,INV-10067,2026-05-23,Cake Slice,Bakery,3,61
+C011,Ishaan Rao,Pune,INV-10068,2026-06-14,Milk,Dairy,3,34
+C011,Ishaan Rao,Pune,INV-10068,2026-06-14,Butter,Dairy,1,60
+C011,Ishaan Rao,Pune,INV-10068,2026-06-14,Bread,Bakery,1,46
+C011,Ishaan Rao,Pune,INV-10068,2026-06-14,Tea,Snacks & Beverages,1,137
+C011,Ishaan Rao,Pune,INV-10068,2026-06-14,Biscuits,Snacks & Beverages,1,36
+C011,Ishaan Rao,Pune,INV-10069,2026-07-06,Sugar,Staples,3,50
+C011,Ishaan Rao,Pune,INV-10069,2026-07-06,Butter,Dairy,1,56
+C011,Ishaan Rao,Pune,INV-10070,2026-07-21,Oats,Staples,1,186
+C011,Ishaan Rao,Pune,INV-10070,2026-07-21,Greek Yogurt,Dairy,1,71
+C011,Ishaan Rao,Pune,INV-10070,2026-07-21,Toor Dal,Staples,1,158
+C011,Ishaan Rao,Pune,INV-10070,2026-07-21,Soap,Personal Care,3,42
+C011,Ishaan Rao,Pune,INV-10071,2026-08-09,Eggs (12),Dairy,3,78
+C011,Ishaan Rao,Pune,INV-10071,2026-08-09,Banana,Fruits & Vegetables,3,48
+C011,Ishaan Rao,Pune,INV-10071,2026-08-09,Greek Yogurt,Dairy,1,72
+C011,Ishaan Rao,Pune,INV-10071,2026-08-09,Apple,Fruits & Vegetables,1,170
+C011,Ishaan Rao,Pune,INV-10071,2026-08-09,Spinach,Fruits & Vegetables,3,24
+C011,Ishaan Rao,Pune,INV-10072,2026-09-01,Sugar,Staples,1,45
+C011,Ishaan Rao,Pune,INV-10072,2026-09-01,Greek Yogurt,Dairy,3,66
+C011,Ishaan Rao,Pune,INV-10072,2026-09-01,Oats,Staples,3,187
+C011,Ishaan Rao,Pune,INV-10073,2026-09-22,Buns,Bakery,3,38
+C011,Ishaan Rao,Pune,INV-10073,2026-09-22,Oats,Staples,3,188
+C011,Ishaan Rao,Pune,INV-10073,2026-09-22,Banana,Fruits & Vegetables,1,46
+C011,Ishaan Rao,Pune,INV-10074,2026-10-13,Pasta Sauce,Staples,1,157
+C011,Ishaan Rao,Pune,INV-10074,2026-10-13,Pasta,Staples,1,96
+C011,Ishaan Rao,Pune,INV-10074,2026-10-13,Toor Dal,Staples,3,171
+C011,Ishaan Rao,Pune,INV-10075,2026-11-06,Spinach,Fruits & Vegetables,3,27
+C011,Ishaan Rao,Pune,INV-10075,2026-11-06,Brown Bread,Bakery,1,54
+C012,Rahul Iyer,Pune,INV-10076,2025-12-30,Paneer,Dairy,2,95
+C012,Rahul Iyer,Pune,INV-10076,2025-12-30,Brown Bread,Bakery,2,53
+C012,Rahul Iyer,Pune,INV-10076,2025-12-30,Pasta Sauce,Staples,2,139
+C012,Rahul Iyer,Pune,INV-10076,2025-12-30,Cheese,Dairy,2,111
+C012,Rahul Iyer,Pune,INV-10076,2025-12-30,Butter,Dairy,1,63
+C012,Rahul Iyer,Pune,INV-10077,2026-01-26,Avocado,Fruits & Vegetables,1,115
+C012,Rahul Iyer,Pune,INV-10077,2026-01-26,Tomato,Fruits & Vegetables,2,35
+C012,Rahul Iyer,Pune,INV-10077,2026-01-26,Cheese,Dairy,2,114
+C012,Rahul Iyer,Pune,INV-10077,2026-01-26,Pasta,Staples,1,99
+C012,Rahul Iyer,Pune,INV-10077,2026-01-26,Pasta Sauce,Staples,1,158
+C012,Rahul Iyer,Pune,INV-10078,2026-02-21,Fruit Juice,Snacks & Beverages,2,113
+C012,Rahul Iyer,Pune,INV-10078,2026-02-21,Cookies,Bakery,1,90
+C012,Rahul Iyer,Pune,INV-10078,2026-02-21,Butter,Dairy,1,61
+C012,Rahul Iyer,Pune,INV-10078,2026-02-21,Milk,Dairy,1,34
+C012,Rahul Iyer,Pune,INV-10079,2026-03-09,Avocado,Fruits & Vegetables,2,119
+C012,Rahul Iyer,Pune,INV-10079,2026-03-09,Cheese,Dairy,1,113
+C012,Rahul Iyer,Pune,INV-10079,2026-03-09,Coffee,Snacks & Beverages,1,237
+C012,Rahul Iyer,Pune,INV-10079,2026-03-09,Cooking Oil,Staples,1,185
+C012,Rahul Iyer,Pune,INV-10079,2026-03-09,Instant Noodles,Snacks & Beverages,1,27
+C012,Rahul Iyer,Pune,INV-10079,2026-03-09,Soft Drink,Snacks & Beverages,2,46
+C012,Rahul Iyer,Pune,INV-10080,2026-03-24,Milk,Dairy,1,31
+C012,Rahul Iyer,Pune,INV-10080,2026-03-24,Soft Drink,Snacks & Beverages,1,45
+C012,Rahul Iyer,Pune,INV-10080,2026-03-24,Curd,Dairy,1,36
+C012,Rahul Iyer,Pune,INV-10080,2026-03-24,Cookies,Bakery,1,86
+C012,Rahul Iyer,Pune,INV-10081,2026-04-11,Paneer,Dairy,2,87
+C012,Rahul Iyer,Pune,INV-10081,2026-04-11,Namkeen,Snacks & Beverages,1,59
+C012,Rahul Iyer,Pune,INV-10081,2026-04-11,Cheese,Dairy,1,114
+C012,Rahul Iyer,Pune,INV-10082,2026-05-03,Cooking Oil,Staples,2,182
+C012,Rahul Iyer,Pune,INV-10082,2026-05-03,Instant Noodles,Snacks & Beverages,2,30
+C012,Rahul Iyer,Pune,INV-10082,2026-05-03,Soft Drink,Snacks & Beverages,1,44
+C012,Rahul Iyer,Pune,INV-10082,2026-05-03,Toor Dal,Staples,2,154
+C012,Rahul Iyer,Pune,INV-10082,2026-05-03,Spinach,Fruits & Vegetables,2,24
+C012,Rahul Iyer,Pune,INV-10083,2026-05-18,Tea,Snacks & Beverages,1,132
+C012,Rahul Iyer,Pune,INV-10083,2026-05-18,Milk,Dairy,1,30
+C012,Rahul Iyer,Pune,INV-10083,2026-05-18,Onion,Fruits & Vegetables,2,40
+C012,Rahul Iyer,Pune,INV-10083,2026-05-18,Tomato,Fruits & Vegetables,1,34
+C012,Rahul Iyer,Pune,INV-10083,2026-05-18,Biscuits,Snacks & Beverages,2,36
+C012,Rahul Iyer,Pune,INV-10084,2026-06-11,Pasta,Staples,1,89
+C012,Rahul Iyer,Pune,INV-10084,2026-06-11,Pasta Sauce,Staples,1,144
+C012,Rahul Iyer,Pune,INV-10084,2026-06-11,Cheese,Dairy,1,125
+C012,Rahul Iyer,Pune,INV-10085,2026-06-26,Avocado,Fruits & Vegetables,2,115
+C012,Rahul Iyer,Pune,INV-10085,2026-06-26,Rice (5kg),Staples,1,374
+C012,Rahul Iyer,Pune,INV-10085,2026-06-26,Toor Dal,Staples,1,166
+C012,Rahul Iyer,Pune,INV-10085,2026-06-26,Fruit Juice,Snacks & Beverages,1,118
+C012,Rahul Iyer,Pune,INV-10086,2026-07-11,Milk,Dairy,1,30
+C012,Rahul Iyer,Pune,INV-10086,2026-07-11,Tea,Snacks & Beverages,2,148
+C012,Rahul Iyer,Pune,INV-10086,2026-07-11,Instant Noodles,Snacks & Beverages,1,29
+C012,Rahul Iyer,Pune,INV-10086,2026-07-11,Conditioner,Personal Care,2,207
+C012,Rahul Iyer,Pune,INV-10087,2026-08-06,Chips,Snacks & Beverages,1,30
+C012,Rahul Iyer,Pune,INV-10087,2026-08-06,Soft Drink,Snacks & Beverages,1,48
+C012,Rahul Iyer,Pune,INV-10087,2026-08-06,Conditioner,Personal Care,1,206
+C012,Rahul Iyer,Pune,INV-10087,2026-08-06,Pasta Sauce,Staples,1,143
+C012,Rahul Iyer,Pune,INV-10087,2026-08-06,Pasta,Staples,2,99
+C013,Rahul Nair,Hyderabad,INV-10088,2026-10-16,Soft Drink,Snacks & Beverages,1,44
+C013,Rahul Nair,Hyderabad,INV-10088,2026-10-16,Atta (5kg),Staples,3,266
+C013,Rahul Nair,Hyderabad,INV-10089,2026-11-07,Oats,Staples,1,178
+C013,Rahul Nair,Hyderabad,INV-10089,2026-11-07,Banana,Fruits & Vegetables,3,48
+C013,Rahul Nair,Hyderabad,INV-10089,2026-11-07,Greek Yogurt,Dairy,1,75
+C013,Rahul Nair,Hyderabad,INV-10089,2026-11-07,Potato,Fruits & Vegetables,3,28
+C013,Rahul Nair,Hyderabad,INV-10089,2026-11-07,Rice (5kg),Staples,3,388
+C013,Rahul Nair,Hyderabad,INV-10089,2026-11-07,Toor Dal,Staples,3,165
+C014,Harsh Mehta,Mumbai,INV-10090,2026-02-04,Bread,Bakery,3,46
+C014,Harsh Mehta,Mumbai,INV-10090,2026-02-04,Butter,Dairy,1,55
+C014,Harsh Mehta,Mumbai,INV-10090,2026-02-04,Pasta Sauce,Staples,1,145
+C014,Harsh Mehta,Mumbai,INV-10090,2026-02-04,Pasta,Staples,3,90
+C014,Harsh Mehta,Mumbai,INV-10090,2026-02-04,Cheese,Dairy,1,116
+C014,Harsh Mehta,Mumbai,INV-10091,2026-03-04,Apple,Fruits & Vegetables,3,162
+C014,Harsh Mehta,Mumbai,INV-10091,2026-03-04,Avocado,Fruits & Vegetables,1,115
+C014,Harsh Mehta,Mumbai,INV-10091,2026-03-04,Sugar,Staples,1,46
+C014,Harsh Mehta,Mumbai,INV-10092,2026-03-31,Pasta Sauce,Staples,3,149
+C014,Harsh Mehta,Mumbai,INV-10092,2026-03-31,Sugar,Staples,1,48
+C014,Harsh Mehta,Mumbai,INV-10092,2026-03-31,Shampoo,Personal Care,3,191
+C014,Harsh Mehta,Mumbai,INV-10092,2026-03-31,Conditioner,Personal Care,1,200
+C014,Harsh Mehta,Mumbai,INV-10093,2026-04-29,Soap,Personal Care,3,47
+C014,Harsh Mehta,Mumbai,INV-10093,2026-04-29,Tomato,Fruits & Vegetables,3,35
+C014,Harsh Mehta,Mumbai,INV-10093,2026-04-29,Onion,Fruits & Vegetables,3,42
+C014,Harsh Mehta,Mumbai,INV-10094,2026-05-18,Toor Dal,Staples,3,171
+C014,Harsh Mehta,Mumbai,INV-10094,2026-05-18,Spinach,Fruits & Vegetables,3,23
+C014,Harsh Mehta,Mumbai,INV-10094,2026-05-18,Oats,Staples,3,174
+C014,Harsh Mehta,Mumbai,INV-10094,2026-05-18,Banana,Fruits & Vegetables,1,52
+C014,Harsh Mehta,Mumbai,INV-10095,2026-06-11,Oats,Staples,3,181
+C014,Harsh Mehta,Mumbai,INV-10095,2026-06-11,Banana,Fruits & Vegetables,1,49
+C014,Harsh Mehta,Mumbai,INV-10095,2026-06-11,Biscuits,Snacks & Beverages,1,35
+C014,Harsh Mehta,Mumbai,INV-10096,2026-06-26,Oats,Staples,3,173
+C014,Harsh Mehta,Mumbai,INV-10096,2026-06-26,Sugar,Staples,1,50
+C014,Harsh Mehta,Mumbai,INV-10096,2026-06-26,Pasta Sauce,Staples,3,140
+C014,Harsh Mehta,Mumbai,INV-10096,2026-06-26,Milk,Dairy,3,30
+C014,Harsh Mehta,Mumbai,INV-10097,2026-07-21,Toor Dal,Staples,1,156
+C014,Harsh Mehta,Mumbai,INV-10097,2026-07-21,Banana,Fruits & Vegetables,3,47
+C014,Harsh Mehta,Mumbai,INV-10097,2026-07-21,Coffee,Snacks & Beverages,1,217
+C014,Harsh Mehta,Mumbai,INV-10097,2026-07-21,Tomato,Fruits & Vegetables,3,34
+C014,Harsh Mehta,Mumbai,INV-10097,2026-07-21,Potato,Fruits & Vegetables,3,28
+C014,Harsh Mehta,Mumbai,INV-10098,2026-08-11,Cookies,Bakery,3,91
+C014,Harsh Mehta,Mumbai,INV-10098,2026-08-11,Avocado,Fruits & Vegetables,3,124
+C014,Harsh Mehta,Mumbai,INV-10098,2026-08-11,Cake Slice,Bakery,1,61
+C014,Harsh Mehta,Mumbai,INV-10098,2026-08-11,Tea,Snacks & Beverages,3,148
+C014,Harsh Mehta,Mumbai,INV-10098,2026-08-11,Milk,Dairy,1,31
+C014,Harsh Mehta,Mumbai,INV-10099,2026-09-05,Toothpaste,Personal Care,1,102
+C014,Harsh Mehta,Mumbai,INV-10099,2026-09-05,Avocado,Fruits & Vegetables,3,111
+C014,Harsh Mehta,Mumbai,INV-10099,2026-09-05,Buns,Bakery,3,41
+C014,Harsh Mehta,Mumbai,INV-10100,2026-09-21,Oats,Staples,1,168
+C014,Harsh Mehta,Mumbai,INV-10100,2026-09-21,Banana,Fruits & Vegetables,1,52
+C014,Harsh Mehta,Mumbai,INV-10100,2026-09-21,Cooking Oil,Staples,3,201
+C014,Harsh Mehta,Mumbai,INV-10100,2026-09-21,Milk,Dairy,1,33
+C014,Harsh Mehta,Mumbai,INV-10100,2026-09-21,Butter,Dairy,1,62
+C014,Harsh Mehta,Mumbai,INV-10101,2026-10-07,Coffee,Snacks & Beverages,3,205
+C014,Harsh Mehta,Mumbai,INV-10101,2026-10-07,Curd,Dairy,1,38
+C014,Harsh Mehta,Mumbai,INV-10102,2026-10-30,Chocolate,Snacks & Beverages,1,82
+C014,Harsh Mehta,Mumbai,INV-10102,2026-10-30,Spinach,Fruits & Vegetables,3,25
+C014,Harsh Mehta,Mumbai,INV-10102,2026-10-30,Paneer,Dairy,1,89
+C014,Harsh Mehta,Mumbai,INV-10102,2026-10-30,Cake Slice,Bakery,3,58
+C015,Siddharth Singh,Pune,INV-10103,2026-03-25,Atta (5kg),Staples,2,280
+C015,Siddharth Singh,Pune,INV-10103,2026-03-25,Tomato,Fruits & Vegetables,2,37
+C015,Siddharth Singh,Pune,INV-10103,2026-03-25,Milk,Dairy,1,30
+C015,Siddharth Singh,Pune,INV-10104,2026-04-12,Coffee,Snacks & Beverages,2,215
+C015,Siddharth Singh,Pune,INV-10104,2026-04-12,Butter,Dairy,1,59
+C015,Siddharth Singh,Pune,INV-10104,2026-04-12,Cookies,Bakery,1,84
+C015,Siddharth Singh,Pune,INV-10104,2026-04-12,Oats,Staples,1,180
+C015,Siddharth Singh,Pune,INV-10104,2026-04-12,Greek Yogurt,Dairy,1,67
+C015,Siddharth Singh,Pune,INV-10105,2026-05-11,Butter,Dairy,2,60
+C015,Siddharth Singh,Pune,INV-10105,2026-05-11,Toor Dal,Staples,2,157
+C015,Siddharth Singh,Pune,INV-10105,2026-05-11,Rice (5kg),Staples,1,364
+C015,Siddharth Singh,Pune,INV-10105,2026-05-11,Cake Slice,Bakery,2,64
+C015,Siddharth Singh,Pune,INV-10106,2026-05-27,Chocolate,Snacks & Beverages,1,83
+C015,Siddharth Singh,Pune,INV-10106,2026-05-27,Sugar,Staples,1,48
+C015,Siddharth Singh,Pune,INV-10107,2026-06-18,Onion,Fruits & Vegetables,1,40
+C015,Siddharth Singh,Pune,INV-10107,2026-06-18,Potato,Fruits & Vegetables,1,32
+C015,Siddharth Singh,Pune,INV-10107,2026-06-18,Tomato,Fruits & Vegetables,2,36
+C015,Siddharth Singh,Pune,INV-10108,2026-07-18,Tomato,Fruits & Vegetables,2,37
+C015,Siddharth Singh,Pune,INV-10108,2026-07-18,Onion,Fruits & Vegetables,1,38
+C015,Siddharth Singh,Pune,INV-10108,2026-07-18,Potato,Fruits & Vegetables,1,32
+C015,Siddharth Singh,Pune,INV-10109,2026-08-06,Bread,Bakery,2,43
+C015,Siddharth Singh,Pune,INV-10109,2026-08-06,Butter,Dairy,1,57
+C015,Siddharth Singh,Pune,INV-10109,2026-08-06,Banana,Fruits & Vegetables,1,47
+C015,Siddharth Singh,Pune,INV-10110,2026-08-29,Rice (5kg),Staples,2,402
+C015,Siddharth Singh,Pune,INV-10110,2026-08-29,Toor Dal,Staples,1,156
+C015,Siddharth Singh,Pune,INV-10110,2026-08-29,Spinach,Fruits & Vegetables,2,24
+C015,Siddharth Singh,Pune,INV-10110,2026-08-29,Soft Drink,Snacks & Beverages,2,42
+C015,Siddharth Singh,Pune,INV-10110,2026-08-29,Eggs (12),Dairy,1,91
+C015,Siddharth Singh,Pune,INV-10111,2026-09-16,Curd,Dairy,1,36
+C015,Siddharth Singh,Pune,INV-10111,2026-09-16,Soft Drink,Snacks & Beverages,2,47
+C015,Siddharth Singh,Pune,INV-10111,2026-09-16,Pasta Sauce,Staples,2,138
+C015,Siddharth Singh,Pune,INV-10112,2026-10-13,Eggs (12),Dairy,2,90
+C015,Siddharth Singh,Pune,INV-10112,2026-10-13,Banana,Fruits & Vegetables,2,50
+C015,Siddharth Singh,Pune,INV-10112,2026-10-13,Oats,Staples,1,180
+C015,Siddharth Singh,Pune,INV-10112,2026-10-13,Greek Yogurt,Dairy,1,74
+C015,Siddharth Singh,Pune,INV-10113,2026-11-03,Cooking Oil,Staples,1,182
+C015,Siddharth Singh,Pune,INV-10113,2026-11-03,Onion,Fruits & Vegetables,1,41
+C015,Siddharth Singh,Pune,INV-10113,2026-11-03,Tomato,Fruits & Vegetables,1,38
+C015,Siddharth Singh,Pune,INV-10114,2026-11-18,Soap,Personal Care,1,42
+C015,Siddharth Singh,Pune,INV-10114,2026-11-18,Greek Yogurt,Dairy,1,66
+C015,Siddharth Singh,Pune,INV-10114,2026-11-18,Tomato,Fruits & Vegetables,2,35
+C016,Aditi Mishra,Lucknow,INV-10115,2026-10-13,Eggs (12),Dairy,2,90
+C016,Aditi Mishra,Lucknow,INV-10115,2026-10-13,Spinach,Fruits & Vegetables,1,23
+C016,Aditi Mishra,Lucknow,INV-10115,2026-10-13,Soap,Personal Care,2,44
+C016,Aditi Mishra,Lucknow,INV-10115,2026-10-13,Tomato,Fruits & Vegetables,1,38
+C016,Aditi Mishra,Lucknow,INV-10115,2026-10-13,Onion,Fruits & Vegetables,2,42
+C016,Aditi Mishra,Lucknow,INV-10115,2026-10-13,Potato,Fruits & Vegetables,2,32
+C016,Aditi Mishra,Lucknow,INV-10116,2026-11-04,Onion,Fruits & Vegetables,2,41
+C016,Aditi Mishra,Lucknow,INV-10116,2026-11-04,Potato,Fruits & Vegetables,1,28
+C016,Aditi Mishra,Lucknow,INV-10117,2026-11-26,Chips,Snacks & Beverages,2,32
+C016,Aditi Mishra,Lucknow,INV-10117,2026-11-26,Soft Drink,Snacks & Beverages,2,43
+C017,Aditya Das,Lucknow,INV-10118,2026-01-24,Chocolate,Snacks & Beverages,4,86
+C017,Aditya Das,Lucknow,INV-10118,2026-01-24,Cooking Oil,Staples,2,185
+C017,Aditya Das,Lucknow,INV-10118,2026-01-24,Pasta Sauce,Staples,4,146
+C017,Aditya Das,Lucknow,INV-10118,2026-01-24,Cheese,Dairy,2,123
+C017,Aditya Das,Lucknow,INV-10118,2026-01-24,Shampoo,Personal Care,2,190
+C017,Aditya Das,Lucknow,INV-10118,2026-01-24,Conditioner,Personal Care,2,206
+C017,Aditya Das,Lucknow,INV-10119,2026-02-20,Greek Yogurt,Dairy,2,68
+C017,Aditya Das,Lucknow,INV-10119,2026-02-20,Oats,Staples,4,193
+C017,Aditya Das,Lucknow,INV-10119,2026-02-20,Banana,Fruits & Vegetables,4,49
+C017,Aditya Das,Lucknow,INV-10119,2026-02-20,Buns,Bakery,4,38
+C017,Aditya Das,Lucknow,INV-10120,2026-03-18,Spinach,Fruits & Vegetables,2,26
+C017,Aditya Das,Lucknow,INV-10120,2026-03-18,Eggs (12),Dairy,4,77
+C017,Aditya Das,Lucknow,INV-10120,2026-03-18,Soft Drink,Snacks & Beverages,4,42
+C017,Aditya Das,Lucknow,INV-10120,2026-03-18,Rice (5kg),Staples,4,387
+C017,Aditya Das,Lucknow,INV-10120,2026-03-18,Cheese,Dairy,2,119
+C017,Aditya Das,Lucknow,INV-10121,2026-04-11,Eggs (12),Dairy,4,81
+C017,Aditya Das,Lucknow,INV-10121,2026-04-11,Milk,Dairy,2,31
+C017,Aditya Das,Lucknow,INV-10121,2026-04-11,Potato,Fruits & Vegetables,2,30
+C017,Aditya Das,Lucknow,INV-10122,2026-05-04,Onion,Fruits & Vegetables,2,43
+C017,Aditya Das,Lucknow,INV-10122,2026-05-04,Potato,Fruits & Vegetables,4,31
+C017,Aditya Das,Lucknow,INV-10122,2026-05-04,Eggs (12),Dairy,4,90
+C017,Aditya Das,Lucknow,INV-10122,2026-05-04,Paneer,Dairy,2,89
+C017,Aditya Das,Lucknow,INV-10123,2026-05-26,Pasta,Staples,4,89
+C017,Aditya Das,Lucknow,INV-10123,2026-05-26,Pasta Sauce,Staples,4,145
+C017,Aditya Das,Lucknow,INV-10123,2026-05-26,Cheese,Dairy,2,117
+C017,Aditya Das,Lucknow,INV-10123,2026-05-26,Oats,Staples,2,168
+C017,Aditya Das,Lucknow,INV-10123,2026-05-26,Buns,Bakery,4,40
+C017,Aditya Das,Lucknow,INV-10124,2026-06-17,Pasta,Staples,4,97
+C017,Aditya Das,Lucknow,INV-10124,2026-06-17,Pasta Sauce,Staples,2,149
+C017,Aditya Das,Lucknow,INV-10124,2026-06-17,Banana,Fruits & Vegetables,4,49
+C017,Aditya Das,Lucknow,INV-10124,2026-06-17,Rice (5kg),Staples,4,366
+C017,Aditya Das,Lucknow,INV-10124,2026-06-17,Cooking Oil,Staples,4,199
+C017,Aditya Das,Lucknow,INV-10125,2026-07-11,Biscuits,Snacks & Beverages,4,33
+C017,Aditya Das,Lucknow,INV-10125,2026-07-11,Instant Noodles,Snacks & Beverages,2,30
+C017,Aditya Das,Lucknow,INV-10125,2026-07-11,Soft Drink,Snacks & Beverages,2,45
+C017,Aditya Das,Lucknow,INV-10125,2026-07-11,Coffee,Snacks & Beverages,2,219
+C017,Aditya Das,Lucknow,INV-10126,2026-08-05,Oats,Staples,2,185
+C017,Aditya Das,Lucknow,INV-10126,2026-08-05,Conditioner,Personal Care,4,202
+C017,Aditya Das,Lucknow,INV-10127,2026-08-28,Greek Yogurt,Dairy,2,73
+C017,Aditya Das,Lucknow,INV-10127,2026-08-28,Potato,Fruits & Vegetables,4,28
+C017,Aditya Das,Lucknow,INV-10127,2026-08-28,Onion,Fruits & Vegetables,2,41
+C017,Aditya Das,Lucknow,INV-10128,2026-09-19,Rice (5kg),Staples,2,388
+C017,Aditya Das,Lucknow,INV-10128,2026-09-19,Toor Dal,Staples,2,152
+C017,Aditya Das,Lucknow,INV-10128,2026-09-19,Butter,Dairy,4,58
+C017,Aditya Das,Lucknow,INV-10128,2026-09-19,Oats,Staples,2,177
+C017,Aditya Das,Lucknow,INV-10128,2026-09-19,Banana,Fruits & Vegetables,2,48
+C017,Aditya Das,Lucknow,INV-10128,2026-09-19,Greek Yogurt,Dairy,4,65
+C017,Aditya Das,Lucknow,INV-10129,2026-10-04,Banana,Fruits & Vegetables,4,54
+C017,Aditya Das,Lucknow,INV-10129,2026-10-04,Conditioner,Personal Care,4,217
+C017,Aditya Das,Lucknow,INV-10129,2026-10-04,Potato,Fruits & Vegetables,2,28
+C017,Aditya Das,Lucknow,INV-10129,2026-10-04,Soap,Personal Care,2,43
+C017,Aditya Das,Lucknow,INV-10130,2026-10-28,Potato,Fruits & Vegetables,2,32
+C017,Aditya Das,Lucknow,INV-10130,2026-10-28,Avocado,Fruits & Vegetables,2,123
+C017,Aditya Das,Lucknow,INV-10130,2026-10-28,Oats,Staples,4,177
+C017,Aditya Das,Lucknow,INV-10130,2026-10-28,Banana,Fruits & Vegetables,4,49
+C017,Aditya Das,Lucknow,INV-10130,2026-10-28,Eggs (12),Dairy,4,82
+C017,Aditya Das,Lucknow,INV-10131,2026-11-13,Cooking Oil,Staples,4,183
+C017,Aditya Das,Lucknow,INV-10131,2026-11-13,Namkeen,Snacks & Beverages,2,58
+C017,Aditya Das,Lucknow,INV-10131,2026-11-13,Curd,Dairy,4,37
+C017,Aditya Das,Lucknow,INV-10131,2026-11-13,Toor Dal,Staples,4,151
+C018,Priya Yadav,Bengaluru,INV-10132,2026-11-02,Soft Drink,Snacks & Beverages,1,44
+C018,Priya Yadav,Bengaluru,INV-10132,2026-11-02,Fruit Juice,Snacks & Beverages,1,113
+C018,Priya Yadav,Bengaluru,INV-10132,2026-11-02,Curd,Dairy,1,37
+C018,Priya Yadav,Bengaluru,INV-10133,2026-11-26,Biscuits,Snacks & Beverages,1,37
+C018,Priya Yadav,Bengaluru,INV-10133,2026-11-26,Curd,Dairy,1,37
+C018,Priya Yadav,Bengaluru,INV-10133,2026-11-26,Buns,Bakery,1,40
+C019,Kavya Yadav,Hyderabad,INV-10134,2026-01-24,Tomato,Fruits & Vegetables,2,34
+C019,Kavya Yadav,Hyderabad,INV-10134,2026-01-24,Eggs (12),Dairy,2,88
+C019,Kavya Yadav,Hyderabad,INV-10134,2026-01-24,Avocado,Fruits & Vegetables,4,119
+C019,Kavya Yadav,Hyderabad,INV-10135,2026-02-08,Paneer,Dairy,2,92
+C019,Kavya Yadav,Hyderabad,INV-10135,2026-02-08,Tomato,Fruits & Vegetables,4,35
+C019,Kavya Yadav,Hyderabad,INV-10135,2026-02-08,Apple,Fruits & Vegetables,4,157
+C019,Kavya Yadav,Hyderabad,INV-10135,2026-02-08,Eggs (12),Dairy,2,83
+C019,Kavya Yadav,Hyderabad,INV-10135,2026-02-08,Onion,Fruits & Vegetables,4,43
+C019,Kavya Yadav,Hyderabad,INV-10135,2026-02-08,Potato,Fruits & Vegetables,2,30
+C019,Kavya Yadav,Hyderabad,INV-10136,2026-03-02,Tomato,Fruits & Vegetables,2,37
+C019,Kavya Yadav,Hyderabad,INV-10136,2026-03-02,Paneer,Dairy,2,84
+C019,Kavya Yadav,Hyderabad,INV-10137,2026-03-17,Avocado,Fruits & Vegetables,2,116
+C019,Kavya Yadav,Hyderabad,INV-10137,2026-03-17,Milk,Dairy,2,30
+C019,Kavya Yadav,Hyderabad,INV-10137,2026-03-17,Bread,Bakery,2,46
+C019,Kavya Yadav,Hyderabad,INV-10137,2026-03-17,Instant Noodles,Snacks & Beverages,2,30
+C019,Kavya Yadav,Hyderabad,INV-10137,2026-03-17,Pasta Sauce,Staples,2,153
+C019,Kavya Yadav,Hyderabad,INV-10138,2026-04-15,Onion,Fruits & Vegetables,4,41
+C019,Kavya Yadav,Hyderabad,INV-10138,2026-04-15,Tomato,Fruits & Vegetables,4,34
+C019,Kavya Yadav,Hyderabad,INV-10138,2026-04-15,Pasta,Staples,4,96
+C019,Kavya Yadav,Hyderabad,INV-10138,2026-04-15,Pasta Sauce,Staples,2,157
+C019,Kavya Yadav,Hyderabad,INV-10138,2026-04-15,Cheese,Dairy,4,118
+C019,Kavya Yadav,Hyderabad,INV-10139,2026-05-01,Potato,Fruits & Vegetables,4,32
+C019,Kavya Yadav,Hyderabad,INV-10139,2026-05-01,Atta (5kg),Staples,2,270
+C019,Kavya Yadav,Hyderabad,INV-10139,2026-05-01,Apple,Fruits & Vegetables,4,171
+C019,Kavya Yadav,Hyderabad,INV-10139,2026-05-01,Avocado,Fruits & Vegetables,2,125
+C019,Kavya Yadav,Hyderabad,INV-10139,2026-05-01,Banana,Fruits & Vegetables,4,47
+C019,Kavya Yadav,Hyderabad,INV-10140,2026-05-22,Paneer,Dairy,4,91
+C019,Kavya Yadav,Hyderabad,INV-10140,2026-05-22,Curd,Dairy,4,36
+C019,Kavya Yadav,Hyderabad,INV-10140,2026-05-22,Avocado,Fruits & Vegetables,2,124
+C019,Kavya Yadav,Hyderabad,INV-10141,2026-06-07,Avocado,Fruits & Vegetables,2,123
+C019,Kavya Yadav,Hyderabad,INV-10141,2026-06-07,Butter,Dairy,2,56
+C019,Kavya Yadav,Hyderabad,INV-10141,2026-06-07,Milk,Dairy,4,31
+C019,Kavya Yadav,Hyderabad,INV-10142,2026-07-05,Tomato,Fruits & Vegetables,4,36
+C019,Kavya Yadav,Hyderabad,INV-10142,2026-07-05,Biscuits,Snacks & Beverages,2,35
+C019,Kavya Yadav,Hyderabad,INV-10142,2026-07-05,Milk,Dairy,2,30
+C019,Kavya Yadav,Hyderabad,INV-10143,2026-08-03,Curd,Dairy,2,35
+C019,Kavya Yadav,Hyderabad,INV-10143,2026-08-03,Avocado,Fruits & Vegetables,4,120
+C019,Kavya Yadav,Hyderabad,INV-10144,2026-08-21,Toor Dal,Staples,4,148
+C019,Kavya Yadav,Hyderabad,INV-10144,2026-08-21,Biscuits,Snacks & Beverages,2,34
+C019,Kavya Yadav,Hyderabad,INV-10144,2026-08-21,Sugar,Staples,4,47
+C019,Kavya Yadav,Hyderabad,INV-10144,2026-08-21,Rice (5kg),Staples,2,376
+C019,Kavya Yadav,Hyderabad,INV-10145,2026-09-05,Tomato,Fruits & Vegetables,4,35
+C019,Kavya Yadav,Hyderabad,INV-10145,2026-09-05,Milk,Dairy,2,33
+C019,Kavya Yadav,Hyderabad,INV-10145,2026-09-05,Butter,Dairy,2,62
+C019,Kavya Yadav,Hyderabad,INV-10146,2026-09-29,Avocado,Fruits & Vegetables,4,118
+C019,Kavya Yadav,Hyderabad,INV-10146,2026-09-29,Paneer,Dairy,4,93
+C019,Kavya Yadav,Hyderabad,INV-10147,2026-10-14,Tomato,Fruits & Vegetables,2,33
+C019,Kavya Yadav,Hyderabad,INV-10147,2026-10-14,Eggs (12),Dairy,4,88
+C019,Kavya Yadav,Hyderabad,INV-10147,2026-10-14,Curd,Dairy,2,37
+C019,Kavya Yadav,Hyderabad,INV-10148,2026-11-11,Spinach,Fruits & Vegetables,4,24
+C019,Kavya Yadav,Hyderabad,INV-10148,2026-11-11,Conditioner,Personal Care,4,194
+C019,Kavya Yadav,Hyderabad,INV-10148,2026-11-11,Shampoo,Personal Care,2,199
+C020,Vikram Yadav,Jaipur,INV-10149,2026-01-16,Atta (5kg),Staples,2,244
+C020,Vikram Yadav,Jaipur,INV-10149,2026-01-16,Banana,Fruits & Vegetables,1,53
+C020,Vikram Yadav,Jaipur,INV-10149,2026-01-16,Potato,Fruits & Vegetables,1,29
+C020,Vikram Yadav,Jaipur,INV-10149,2026-01-16,Butter,Dairy,2,61
+C020,Vikram Yadav,Jaipur,INV-10149,2026-01-16,Bread,Bakery,1,47
+C020,Vikram Yadav,Jaipur,INV-10150,2026-02-08,Conditioner,Personal Care,2,197
+C020,Vikram Yadav,Jaipur,INV-10150,2026-02-08,Shampoo,Personal Care,1,185
+C020,Vikram Yadav,Jaipur,INV-10150,2026-02-08,Pasta,Staples,1,98
+C020,Vikram Yadav,Jaipur,INV-10150,2026-02-08,Pasta Sauce,Staples,1,143
+C020,Vikram Yadav,Jaipur,INV-10150,2026-02-08,Cheese,Dairy,2,128
+C020,Vikram Yadav,Jaipur,INV-10151,2026-03-12,Tomato,Fruits & Vegetables,1,35
+C020,Vikram Yadav,Jaipur,INV-10151,2026-03-12,Onion,Fruits & Vegetables,1,40
+C020,Vikram Yadav,Jaipur,INV-10151,2026-03-12,Banana,Fruits & Vegetables,1,50
+C020,Vikram Yadav,Jaipur,INV-10151,2026-03-12,Spinach,Fruits & Vegetables,1,25
+C020,Vikram Yadav,Jaipur,INV-10152,2026-04-03,Biscuits,Snacks & Beverages,2,36
+C020,Vikram Yadav,Jaipur,INV-10152,2026-04-03,Tea,Snacks & Beverages,1,150
+C020,Vikram Yadav,Jaipur,INV-10152,2026-04-03,Milk,Dairy,2,34
+C020,Vikram Yadav,Jaipur,INV-10152,2026-04-03,Rice (5kg),Staples,1,403
+C020,Vikram Yadav,Jaipur,INV-10152,2026-04-03,Toor Dal,Staples,2,159
+C020,Vikram Yadav,Jaipur,INV-10153,2026-04-30,Conditioner,Personal Care,2,212
+C020,Vikram Yadav,Jaipur,INV-10153,2026-04-30,Tea,Snacks & Beverages,2,146
+C020,Vikram Yadav,Jaipur,INV-10153,2026-04-30,Milk,Dairy,1,34
+C020,Vikram Yadav,Jaipur,INV-10154,2026-05-15,Potato,Fruits & Vegetables,2,31
+C020,Vikram Yadav,Jaipur,INV-10154,2026-05-15,Rice (5kg),Staples,2,386
+C020,Vikram Yadav,Jaipur,INV-10154,2026-05-15,Toor Dal,Staples,2,159
+C020,Vikram Yadav,Jaipur,INV-10155,2026-06-02,Chips,Snacks & Beverages,2,30
+C020,Vikram Yadav,Jaipur,INV-10155,2026-06-02,Soft Drink,Snacks & Beverages,2,47
+C020,Vikram Yadav,Jaipur,INV-10156,2026-07-02,Greek Yogurt,Dairy,1,72
+C020,Vikram Yadav,Jaipur,INV-10156,2026-07-02,Oats,Staples,2,191
+C020,Vikram Yadav,Jaipur,INV-10156,2026-07-02,Banana,Fruits & Vegetables,1,51
+C020,Vikram Yadav,Jaipur,INV-10156,2026-07-02,Rice (5kg),Staples,1,379
+C021,Shreya Gupta,Bengaluru,INV-10157,2026-10-04,Pasta,Staples,1,100
+C021,Shreya Gupta,Bengaluru,INV-10157,2026-10-04,Pasta Sauce,Staples,1,145
+C021,Shreya Gupta,Bengaluru,INV-10157,2026-10-04,Cheese,Dairy,1,116
+C021,Shreya Gupta,Bengaluru,INV-10158,2026-10-28,Apple,Fruits & Vegetables,3,164
+C021,Shreya Gupta,Bengaluru,INV-10158,2026-10-28,Brown Bread,Bakery,1,59
+C021,Shreya Gupta,Bengaluru,INV-10158,2026-10-28,Cookies,Bakery,3,86
+C021,Shreya Gupta,Bengaluru,INV-10158,2026-10-28,Onion,Fruits & Vegetables,3,39
+C021,Shreya Gupta,Bengaluru,INV-10158,2026-10-28,Tomato,Fruits & Vegetables,1,35
+C021,Shreya Gupta,Bengaluru,INV-10159,2026-11-09,Pasta,Staples,1,92
+C021,Shreya Gupta,Bengaluru,INV-10159,2026-11-09,Pasta Sauce,Staples,3,155
+C021,Shreya Gupta,Bengaluru,INV-10159,2026-11-09,Namkeen,Snacks & Beverages,3,59
+C021,Shreya Gupta,Bengaluru,INV-10159,2026-11-09,Chips,Snacks & Beverages,1,32
+C021,Shreya Gupta,Bengaluru,INV-10159,2026-11-09,Soft Drink,Snacks & Beverages,1,47
+C022,Saanvi Mehta,Delhi,INV-10160,2026-04-14,Instant Noodles,Snacks & Beverages,3,30
+C022,Saanvi Mehta,Delhi,INV-10160,2026-04-14,Soft Drink,Snacks & Beverages,1,43
+C023,Diya Reddy,Pune,INV-10161,2025-12-10,Onion,Fruits & Vegetables,2,38
+C023,Diya Reddy,Pune,INV-10161,2025-12-10,Potato,Fruits & Vegetables,1,31
+C023,Diya Reddy,Pune,INV-10161,2025-12-10,Cheese,Dairy,2,121
+C023,Diya Reddy,Pune,INV-10161,2025-12-10,Apple,Fruits & Vegetables,1,163
+C023,Diya Reddy,Pune,INV-10161,2025-12-10,Pasta Sauce,Staples,2,142
+C023,Diya Reddy,Pune,INV-10162,2025-12-29,Tea,Snacks & Beverages,1,140
+C023,Diya Reddy,Pune,INV-10162,2025-12-29,Milk,Dairy,2,33
+C023,Diya Reddy,Pune,INV-10162,2025-12-29,Apple,Fruits & Vegetables,1,172
+C023,Diya Reddy,Pune,INV-10163,2026-01-28,Butter,Dairy,1,53
+C023,Diya Reddy,Pune,INV-10163,2026-01-28,Apple,Fruits & Vegetables,1,169
+C023,Diya Reddy,Pune,INV-10163,2026-01-28,Paneer,Dairy,2,85
+C023,Diya Reddy,Pune,INV-10163,2026-01-28,Toor Dal,Staples,1,164
+C023,Diya Reddy,Pune,INV-10163,2026-01-28,Curd,Dairy,2,33
+C023,Diya Reddy,Pune,INV-10164,2026-03-01,Eggs (12),Dairy,2,90
+C023,Diya Reddy,Pune,INV-10164,2026-03-01,Pasta,Staples,1,103
+C023,Diya Reddy,Pune,INV-10164,2026-03-01,Pasta Sauce,Staples,1,162
+C023,Diya Reddy,Pune,INV-10164,2026-03-01,Cheese,Dairy,2,112
+C023,Diya Reddy,Pune,INV-10165,2026-03-28,Eggs (12),Dairy,2,91
+C023,Diya Reddy,Pune,INV-10165,2026-03-28,Cooking Oil,Staples,1,202
+C023,Diya Reddy,Pune,INV-10165,2026-03-28,Avocado,Fruits & Vegetables,1,116
+C023,Diya Reddy,Pune,INV-10165,2026-03-28,Greek Yogurt,Dairy,1,75
+C023,Diya Reddy,Pune,INV-10165,2026-03-28,Apple,Fruits & Vegetables,1,156
+C023,Diya Reddy,Pune,INV-10166,2026-04-20,Sugar,Staples,1,52
+C023,Diya Reddy,Pune,INV-10166,2026-04-20,Tomato,Fruits & Vegetables,2,38
+C023,Diya Reddy,Pune,INV-10167,2026-05-13,Tomato,Fruits & Vegetables,2,34
+C023,Diya Reddy,Pune,INV-10167,2026-05-13,Eggs (12),Dairy,2,86
+C023,Diya Reddy,Pune,INV-10167,2026-05-13,Potato,Fruits & Vegetables,1,30
+C023,Diya Reddy,Pune,INV-10167,2026-05-13,Banana,Fruits & Vegetables,2,46
+C023,Diya Reddy,Pune,INV-10168,2026-06-10,Curd,Dairy,1,36
+C023,Diya Reddy,Pune,INV-10168,2026-06-10,Onion,Fruits & Vegetables,2,39
+C023,Diya Reddy,Pune,INV-10168,2026-06-10,Tomato,Fruits & Vegetables,2,34
+C023,Diya Reddy,Pune,INV-10168,2026-06-10,Spinach,Fruits & Vegetables,1,24
+C023,Diya Reddy,Pune,INV-10169,2026-07-06,Curd,Dairy,1,34
+C023,Diya Reddy,Pune,INV-10169,2026-07-06,Oats,Staples,1,177
+C023,Diya Reddy,Pune,INV-10169,2026-07-06,Cheese,Dairy,1,118
+C024,Karan Joshi,Bengaluru,INV-10170,2026-03-09,Brown Bread,Bakery,1,58
+C024,Karan Joshi,Bengaluru,INV-10170,2026-03-09,Onion,Fruits & Vegetables,1,39
+C024,Karan Joshi,Bengaluru,INV-10170,2026-03-09,Tomato,Fruits & Vegetables,2,35
+C024,Karan Joshi,Bengaluru,INV-10170,2026-03-09,Potato,Fruits & Vegetables,1,28
+C025,Karan Yadav,Delhi,INV-10171,2025-12-22,Namkeen,Snacks & Beverages,3,54
+C025,Karan Yadav,Delhi,INV-10171,2025-12-22,Potato,Fruits & Vegetables,3,31
+C025,Karan Yadav,Delhi,INV-10172,2026-01-11,Biscuits,Snacks & Beverages,3,34
+C025,Karan Yadav,Delhi,INV-10172,2026-01-11,Chips,Snacks & Beverages,2,28
+C025,Karan Yadav,Delhi,INV-10172,2026-01-11,Soft Drink,Snacks & Beverages,2,42
+C025,Karan Yadav,Delhi,INV-10172,2026-01-11,Atta (5kg),Staples,3,257
+C025,Karan Yadav,Delhi,INV-10173,2026-01-29,Banana,Fruits & Vegetables,3,53
+C025,Karan Yadav,Delhi,INV-10173,2026-01-29,Oats,Staples,2,182
+C025,Karan Yadav,Delhi,INV-10173,2026-01-29,Greek Yogurt,Dairy,2,67
+C025,Karan Yadav,Delhi,INV-10173,2026-01-29,Paneer,Dairy,3,86
+C025,Karan Yadav,Delhi,INV-10173,2026-01-29,Atta (5kg),Staples,3,280
+C025,Karan Yadav,Delhi,INV-10174,2026-02-22,Instant Noodles,Snacks & Beverages,3,27
+C025,Karan Yadav,Delhi,INV-10174,2026-02-22,Atta (5kg),Staples,2,250
+C025,Karan Yadav,Delhi,INV-10175,2026-03-08,Tea,Snacks & Beverages,2,135
+C025,Karan Yadav,Delhi,INV-10175,2026-03-08,Toor Dal,Staples,3,153
+C025,Karan Yadav,Delhi,INV-10176,2026-03-29,Conditioner,Personal Care,3,202
+C025,Karan Yadav,Delhi,INV-10176,2026-03-29,Fruit Juice,Snacks & Beverages,2,105
+C025,Karan Yadav,Delhi,INV-10177,2026-04-14,Banana,Fruits & Vegetables,3,47
+C025,Karan Yadav,Delhi,INV-10177,2026-04-14,Oats,Staples,2,167
+C025,Karan Yadav,Delhi,INV-10177,2026-04-14,Greek Yogurt,Dairy,2,71
+C026,Priya Mehta,Hyderabad,INV-10178,2025-12-28,Rice (5kg),Staples,2,395
+C026,Priya Mehta,Hyderabad,INV-10178,2025-12-28,Toor Dal,Staples,1,150
+C026,Priya Mehta,Hyderabad,INV-10178,2025-12-28,Apple,Fruits & Vegetables,2,153
+C026,Priya Mehta,Hyderabad,INV-10178,2025-12-28,Greek Yogurt,Dairy,2,68
+C026,Priya Mehta,Hyderabad,INV-10179,2026-01-26,Banana,Fruits & Vegetables,1,53
+C026,Priya Mehta,Hyderabad,INV-10179,2026-01-26,Tomato,Fruits & Vegetables,2,35
+C026,Priya Mehta,Hyderabad,INV-10179,2026-01-26,Pasta Sauce,Staples,2,139
+C026,Priya Mehta,Hyderabad,INV-10179,2026-01-26,Apple,Fruits & Vegetables,1,171
+C026,Priya Mehta,Hyderabad,INV-10179,2026-01-26,Butter,Dairy,1,62
+C026,Priya Mehta,Hyderabad,INV-10180,2026-02-17,Paneer,Dairy,2,89
+C026,Priya Mehta,Hyderabad,INV-10180,2026-02-17,Cookies,Bakery,1,89
+C026,Priya Mehta,Hyderabad,INV-10180,2026-02-17,Pasta Sauce,Staples,2,155
+C026,Priya Mehta,Hyderabad,INV-10180,2026-02-17,Avocado,Fruits & Vegetables,2,114
+C026,Priya Mehta,Hyderabad,INV-10180,2026-02-17,Oats,Staples,2,184
+C026,Priya Mehta,Hyderabad,INV-10180,2026-02-17,Greek Yogurt,Dairy,2,65
+C026,Priya Mehta,Hyderabad,INV-10181,2026-03-17,Toor Dal,Staples,1,149
+C026,Priya Mehta,Hyderabad,INV-10181,2026-03-17,Pasta Sauce,Staples,1,156
+C026,Priya Mehta,Hyderabad,INV-10181,2026-03-17,Cheese,Dairy,2,118
+C026,Priya Mehta,Hyderabad,INV-10181,2026-03-17,Conditioner,Personal Care,1,209
+C026,Priya Mehta,Hyderabad,INV-10182,2026-04-04,Tomato,Fruits & Vegetables,2,34
+C026,Priya Mehta,Hyderabad,INV-10182,2026-04-04,Pasta Sauce,Staples,1,144
+C026,Priya Mehta,Hyderabad,INV-10183,2026-04-25,Cooking Oil,Staples,2,203
+C026,Priya Mehta,Hyderabad,INV-10183,2026-04-25,Cookies,Bakery,1,86
+C026,Priya Mehta,Hyderabad,INV-10184,2026-05-09,Banana,Fruits & Vegetables,1,53
+C026,Priya Mehta,Hyderabad,INV-10184,2026-05-09,Avocado,Fruits & Vegetables,2,118
+C026,Priya Mehta,Hyderabad,INV-10184,2026-05-09,Oats,Staples,1,188
+C026,Priya Mehta,Hyderabad,INV-10185,2026-06-07,Cheese,Dairy,2,126
+C026,Priya Mehta,Hyderabad,INV-10185,2026-06-07,Butter,Dairy,2,55
+C026,Priya Mehta,Hyderabad,INV-10185,2026-06-07,Bread,Bakery,1,48
+C026,Priya Mehta,Hyderabad,INV-10185,2026-06-07,Milk,Dairy,1,33
+C026,Priya Mehta,Hyderabad,INV-10186,2026-07-01,Pasta Sauce,Staples,2,146
+C026,Priya Mehta,Hyderabad,INV-10186,2026-07-01,Apple,Fruits & Vegetables,1,172
+C026,Priya Mehta,Hyderabad,INV-10187,2026-07-20,Tomato,Fruits & Vegetables,1,38
+C026,Priya Mehta,Hyderabad,INV-10187,2026-07-20,Soap,Personal Care,2,47
+C026,Priya Mehta,Hyderabad,INV-10188,2026-08-16,Cake Slice,Bakery,1,58
+C026,Priya Mehta,Hyderabad,INV-10188,2026-08-16,Onion,Fruits & Vegetables,2,39
+C026,Priya Mehta,Hyderabad,INV-10188,2026-08-16,Tomato,Fruits & Vegetables,2,36
+C026,Priya Mehta,Hyderabad,INV-10189,2026-09-10,Banana,Fruits & Vegetables,2,47
+C026,Priya Mehta,Hyderabad,INV-10189,2026-09-10,Sugar,Staples,1,50
+C026,Priya Mehta,Hyderabad,INV-10189,2026-09-10,Spinach,Fruits & Vegetables,1,24
+C026,Priya Mehta,Hyderabad,INV-10190,2026-10-01,Potato,Fruits & Vegetables,1,28
+C026,Priya Mehta,Hyderabad,INV-10190,2026-10-01,Toor Dal,Staples,1,160
+C026,Priya Mehta,Hyderabad,INV-10190,2026-10-01,Brown Bread,Bakery,1,53
+C026,Priya Mehta,Hyderabad,INV-10190,2026-10-01,Conditioner,Personal Care,1,221
+C026,Priya Mehta,Hyderabad,INV-10190,2026-10-01,Shampoo,Personal Care,1,204
+C026,Priya Mehta,Hyderabad,INV-10191,2026-10-24,Apple,Fruits & Vegetables,1,169
+C026,Priya Mehta,Hyderabad,INV-10191,2026-10-24,Soap,Personal Care,2,46
+C026,Priya Mehta,Hyderabad,INV-10191,2026-10-24,Curd,Dairy,1,35
+C026,Priya Mehta,Hyderabad,INV-10191,2026-10-24,Onion,Fruits & Vegetables,2,41
+C026,Priya Mehta,Hyderabad,INV-10191,2026-10-24,Tomato,Fruits & Vegetables,1,36
+C026,Priya Mehta,Hyderabad,INV-10191,2026-10-24,Potato,Fruits & Vegetables,1,29
+C026,Priya Mehta,Hyderabad,INV-10192,2026-11-15,Spinach,Fruits & Vegetables,1,26
+C026,Priya Mehta,Hyderabad,INV-10192,2026-11-15,Paneer,Dairy,1,88
+C026,Priya Mehta,Hyderabad,INV-10192,2026-11-15,Potato,Fruits & Vegetables,2,31
+C027,Meera Das,Mumbai,INV-10193,2026-01-16,Paneer,Dairy,1,90
+C027,Meera Das,Mumbai,INV-10193,2026-01-16,Pasta,Staples,1,95
+C027,Meera Das,Mumbai,INV-10193,2026-01-16,Pasta Sauce,Staples,1,147
+C027,Meera Das,Mumbai,INV-10193,2026-01-16,Eggs (12),Dairy,1,87
+C027,Meera Das,Mumbai,INV-10193,2026-01-16,Instant Noodles,Snacks & Beverages,1,28
+C027,Meera Das,Mumbai,INV-10194,2026-02-10,Sugar,Staples,1,49
+C027,Meera Das,Mumbai,INV-10194,2026-02-10,Potato,Fruits & Vegetables,1,28
+C027,Meera Das,Mumbai,INV-10194,2026-02-10,Soft Drink,Snacks & Beverages,1,44
+C027,Meera Das,Mumbai,INV-10195,2026-03-03,Chips,Snacks & Beverages,1,31
+C027,Meera Das,Mumbai,INV-10195,2026-03-03,Soft Drink,Snacks & Beverages,1,43
+C027,Meera Das,Mumbai,INV-10195,2026-03-03,Onion,Fruits & Vegetables,1,38
+C027,Meera Das,Mumbai,INV-10195,2026-03-03,Tomato,Fruits & Vegetables,1,36
+C027,Meera Das,Mumbai,INV-10195,2026-03-03,Potato,Fruits & Vegetables,1,29
+C027,Meera Das,Mumbai,INV-10196,2026-03-24,Curd,Dairy,1,37
+C027,Meera Das,Mumbai,INV-10196,2026-03-24,Tea,Snacks & Beverages,1,131
+C027,Meera Das,Mumbai,INV-10196,2026-03-24,Milk,Dairy,1,30
+C027,Meera Das,Mumbai,INV-10196,2026-03-24,Biscuits,Snacks & Beverages,1,37
+C027,Meera Das,Mumbai,INV-10196,2026-03-24,Soft Drink,Snacks & Beverages,1,48
+C027,Meera Das,Mumbai,INV-10197,2026-04-23,Cooking Oil,Staples,1,189
+C027,Meera Das,Mumbai,INV-10197,2026-04-23,Oats,Staples,1,191
+C027,Meera Das,Mumbai,INV-10197,2026-04-23,Banana,Fruits & Vegetables,1,50
+C027,Meera Das,Mumbai,INV-10197,2026-04-23,Greek Yogurt,Dairy,1,71
+C027,Meera Das,Mumbai,INV-10198,2026-05-08,Banana,Fruits & Vegetables,1,50
+C027,Meera Das,Mumbai,INV-10198,2026-05-08,Bread,Bakery,1,44
+C027,Meera Das,Mumbai,INV-10198,2026-05-08,Milk,Dairy,1,34
+C027,Meera Das,Mumbai,INV-10198,2026-05-08,Butter,Dairy,1,56
+C027,Meera Das,Mumbai,INV-10199,2026-05-28,Bread,Bakery,1,45
+C027,Meera Das,Mumbai,INV-10199,2026-05-28,Rice (5kg),Staples,1,403
+C027,Meera Das,Mumbai,INV-10199,2026-05-28,Toor Dal,Staples,1,170
+C027,Meera Das,Mumbai,INV-10199,2026-05-28,Oats,Staples,1,168
+C027,Meera Das,Mumbai,INV-10199,2026-05-28,Soft Drink,Snacks & Beverages,1,44
+C027,Meera Das,Mumbai,INV-10200,2026-06-12,Curd,Dairy,1,36
+C027,Meera Das,Mumbai,INV-10200,2026-06-12,Soap,Personal Care,1,46
+C027,Meera Das,Mumbai,INV-10200,2026-06-12,Tea,Snacks & Beverages,1,144
+C027,Meera Das,Mumbai,INV-10200,2026-06-12,Biscuits,Snacks & Beverages,1,33
+C027,Meera Das,Mumbai,INV-10200,2026-06-12,Milk,Dairy,1,34
+C027,Meera Das,Mumbai,INV-10201,2026-06-30,Soap,Personal Care,1,47
+C027,Meera Das,Mumbai,INV-10201,2026-06-30,Cookies,Bakery,1,96
+C027,Meera Das,Mumbai,INV-10201,2026-06-30,Sugar,Staples,1,46
+C027,Meera Das,Mumbai,INV-10202,2026-07-19,Fruit Juice,Snacks & Beverages,1,108
+C027,Meera Das,Mumbai,INV-10202,2026-07-19,Cake Slice,Bakery,1,57
+C027,Meera Das,Mumbai,INV-10202,2026-07-19,Cookies,Bakery,1,89
+C027,Meera Das,Mumbai,INV-10202,2026-07-19,Buns,Bakery,1,41
+C027,Meera Das,Mumbai,INV-10202,2026-07-19,Potato,Fruits & Vegetables,1,29
+C027,Meera Das,Mumbai,INV-10203,2026-08-05,Avocado,Fruits & Vegetables,1,119
+C027,Meera Das,Mumbai,INV-10203,2026-08-05,Toothpaste,Personal Care,1,94
+C027,Meera Das,Mumbai,INV-10203,2026-08-05,Tea,Snacks & Beverages,1,139
+C027,Meera Das,Mumbai,INV-10203,2026-08-05,Biscuits,Snacks & Beverages,1,36
+C027,Meera Das,Mumbai,INV-10203,2026-08-05,Milk,Dairy,1,33
+C028,Shreya Khan,Delhi,INV-10204,2025-12-29,Eggs (12),Dairy,1,87
+C028,Shreya Khan,Delhi,INV-10204,2025-12-29,Biscuits,Snacks & Beverages,1,35
+C028,Shreya Khan,Delhi,INV-10205,2026-01-15,Oats,Staples,2,176
+C028,Shreya Khan,Delhi,INV-10205,2026-01-15,Greek Yogurt,Dairy,1,72
+C028,Shreya Khan,Delhi,INV-10205,2026-01-15,Rice (5kg),Staples,1,352
+C028,Shreya Khan,Delhi,INV-10205,2026-01-15,Toor Dal,Staples,1,161
+C028,Shreya Khan,Delhi,INV-10206,2026-01-29,Toor Dal,Staples,2,172
+C028,Shreya Khan,Delhi,INV-10206,2026-01-29,Instant Noodles,Snacks & Beverages,2,29
+C028,Shreya Khan,Delhi,INV-10207,2026-02-20,Brown Bread,Bakery,2,58
+C028,Shreya Khan,Delhi,INV-10207,2026-02-20,Tea,Snacks & Beverages,2,141
+C028,Shreya Khan,Delhi,INV-10208,2026-03-17,Bread,Bakery,2,45
+C028,Shreya Khan,Delhi,INV-10208,2026-03-17,Milk,Dairy,1,34
+C028,Shreya Khan,Delhi,INV-10208,2026-03-17,Butter,Dairy,1,55
+C028,Shreya Khan,Delhi,INV-10208,2026-03-17,Soap,Personal Care,2,46
+C028,Shreya Khan,Delhi,INV-10209,2026-04-15,Cheese,Dairy,2,112
+C028,Shreya Khan,Delhi,INV-10209,2026-04-15,Bread,Bakery,1,42
+C028,Shreya Khan,Delhi,INV-10209,2026-04-15,Milk,Dairy,2,31
+C028,Shreya Khan,Delhi,INV-10209,2026-04-15,Butter,Dairy,1,54
+C028,Shreya Khan,Delhi,INV-10210,2026-04-30,Pasta Sauce,Staples,1,138
+C028,Shreya Khan,Delhi,INV-10210,2026-04-30,Chips,Snacks & Beverages,1,30
+C028,Shreya Khan,Delhi,INV-10210,2026-04-30,Cake Slice,Bakery,1,58
+C028,Shreya Khan,Delhi,INV-10210,2026-04-30,Shampoo,Personal Care,2,185
+C028,Shreya Khan,Delhi,INV-10210,2026-04-30,Biscuits,Snacks & Beverages,2,36
+C028,Shreya Khan,Delhi,INV-10211,2026-05-22,Namkeen,Snacks & Beverages,1,51
+C028,Shreya Khan,Delhi,INV-10211,2026-05-22,Fruit Juice,Snacks & Beverages,2,113
+C028,Shreya Khan,Delhi,INV-10212,2026-06-11,Tomato,Fruits & Vegetables,2,37
+C028,Shreya Khan,Delhi,INV-10212,2026-06-11,Brown Bread,Bakery,1,59
+C028,Shreya Khan,Delhi,INV-10213,2026-06-26,Buns,Bakery,2,39
+C028,Shreya Khan,Delhi,INV-10213,2026-06-26,Pasta Sauce,Staples,2,155
+C028,Shreya Khan,Delhi,INV-10213,2026-06-26,Pasta,Staples,2,89
+C028,Shreya Khan,Delhi,INV-10214,2026-07-13,Chips,Snacks & Beverages,2,29
+C028,Shreya Khan,Delhi,INV-10214,2026-07-13,Soft Drink,Snacks & Beverages,1,48
+C028,Shreya Khan,Delhi,INV-10214,2026-07-13,Spinach,Fruits & Vegetables,1,26
+C028,Shreya Khan,Delhi,INV-10214,2026-07-13,Pasta Sauce,Staples,1,142
+C028,Shreya Khan,Delhi,INV-10214,2026-07-13,Toor Dal,Staples,2,162
+C028,Shreya Khan,Delhi,INV-10215,2026-07-28,Chips,Snacks & Beverages,1,29
+C028,Shreya Khan,Delhi,INV-10215,2026-07-28,Soft Drink,Snacks & Beverages,1,42
+C028,Shreya Khan,Delhi,INV-10216,2026-08-14,Tea,Snacks & Beverages,1,134
+C028,Shreya Khan,Delhi,INV-10216,2026-08-14,Milk,Dairy,1,31
+C028,Shreya Khan,Delhi,INV-10216,2026-08-14,Chips,Snacks & Beverages,1,32
+C028,Shreya Khan,Delhi,INV-10216,2026-08-14,Coffee,Snacks & Beverages,1,203
+C028,Shreya Khan,Delhi,INV-10217,2026-09-12,Onion,Fruits & Vegetables,2,43
+C028,Shreya Khan,Delhi,INV-10217,2026-09-12,Tomato,Fruits & Vegetables,1,35
+C028,Shreya Khan,Delhi,INV-10217,2026-09-12,Potato,Fruits & Vegetables,1,29
+C028,Shreya Khan,Delhi,INV-10218,2026-10-11,Buns,Bakery,1,41
+C028,Shreya Khan,Delhi,INV-10218,2026-10-11,Avocado,Fruits & Vegetables,2,129
+C028,Shreya Khan,Delhi,INV-10218,2026-10-11,Brown Bread,Bakery,1,53
+C028,Shreya Khan,Delhi,INV-10219,2026-10-31,Milk,Dairy,2,30
+C028,Shreya Khan,Delhi,INV-10219,2026-10-31,Pasta Sauce,Staples,1,157
+C028,Shreya Khan,Delhi,INV-10220,2026-11-17,Chocolate,Snacks & Beverages,1,80
+C028,Shreya Khan,Delhi,INV-10220,2026-11-17,Pasta,Staples,2,90
+C028,Shreya Khan,Delhi,INV-10220,2026-11-17,Pasta Sauce,Staples,1,139
+C028,Shreya Khan,Delhi,INV-10220,2026-11-17,Cheese,Dairy,1,111
+C029,Shreya Joshi,Jaipur,INV-10221,2026-03-18,Curd,Dairy,1,37
+C029,Shreya Joshi,Jaipur,INV-10221,2026-03-18,Toothpaste,Personal Care,2,94
+C030,Tanvi Reddy,Jaipur,INV-10222,2026-03-13,Tomato,Fruits & Vegetables,2,37
+C030,Tanvi Reddy,Jaipur,INV-10222,2026-03-13,Potato,Fruits & Vegetables,2,28
+C030,Tanvi Reddy,Jaipur,INV-10222,2026-03-13,Atta (5kg),Staples,3,266
+C030,Tanvi Reddy,Jaipur,INV-10222,2026-03-13,Onion,Fruits & Vegetables,3,41
+C031,Aman Joshi,Hyderabad,INV-10223,2025-12-22,Curd,Dairy,1,32
+C031,Aman Joshi,Hyderabad,INV-10223,2025-12-22,Pasta,Staples,1,91
+C031,Aman Joshi,Hyderabad,INV-10223,2025-12-22,Biscuits,Snacks & Beverages,1,33
+C031,Aman Joshi,Hyderabad,INV-10223,2025-12-22,Greek Yogurt,Dairy,1,73
+C031,Aman Joshi,Hyderabad,INV-10223,2025-12-22,Eggs (12),Dairy,1,87
+C031,Aman Joshi,Hyderabad,INV-10224,2026-03-20,Toor Dal,Staples,2,149
+C031,Aman Joshi,Hyderabad,INV-10224,2026-03-20,Buns,Bakery,2,37
+C031,Aman Joshi,Hyderabad,INV-10224,2026-03-20,Soap,Personal Care,1,43
+C031,Aman Joshi,Hyderabad,INV-10224,2026-03-20,Cooking Oil,Staples,2,178
+C031,Aman Joshi,Hyderabad,INV-10224,2026-03-20,Apple,Fruits & Vegetables,2,152
+C032,Varun Sharma,Delhi,INV-10225,2026-04-25,Chocolate,Snacks & Beverages,1,79
+C032,Varun Sharma,Delhi,INV-10225,2026-04-25,Toothpaste,Personal Care,1,95
+C032,Varun Sharma,Delhi,INV-10225,2026-04-25,Eggs (12),Dairy,1,89
+C032,Varun Sharma,Delhi,INV-10225,2026-04-25,Cheese,Dairy,1,123
+C033,Pooja Khan,Lucknow,INV-10226,2026-01-28,Banana,Fruits & Vegetables,2,53
+C033,Pooja Khan,Lucknow,INV-10226,2026-01-28,Greek Yogurt,Dairy,2,69
+C033,Pooja Khan,Lucknow,INV-10226,2026-01-28,Buns,Bakery,4,42
+C033,Pooja Khan,Lucknow,INV-10226,2026-01-28,Toor Dal,Staples,2,162
+C033,Pooja Khan,Lucknow,INV-10227,2026-02-11,Potato,Fruits & Vegetables,2,29
+C033,Pooja Khan,Lucknow,INV-10227,2026-02-11,Pasta,Staples,2,101
+C033,Pooja Khan,Lucknow,INV-10227,2026-02-11,Pasta Sauce,Staples,2,154
+C033,Pooja Khan,Lucknow,INV-10227,2026-02-11,Eggs (12),Dairy,4,90
+C033,Pooja Khan,Lucknow,INV-10227,2026-02-11,Curd,Dairy,4,37
+C033,Pooja Khan,Lucknow,INV-10228,2026-03-02,Apple,Fruits & Vegetables,4,165
+C033,Pooja Khan,Lucknow,INV-10228,2026-03-02,Milk,Dairy,4,34
+C033,Pooja Khan,Lucknow,INV-10229,2026-03-22,Oats,Staples,4,168
+C033,Pooja Khan,Lucknow,INV-10229,2026-03-22,Potato,Fruits & Vegetables,2,29
+C033,Pooja Khan,Lucknow,INV-10230,2026-04-11,Cooking Oil,Staples,4,194
+C033,Pooja Khan,Lucknow,INV-10230,2026-04-11,Pasta,Staples,2,100
+C033,Pooja Khan,Lucknow,INV-10230,2026-04-11,Pasta Sauce,Staples,2,153
+C033,Pooja Khan,Lucknow,INV-10230,2026-04-11,Atta (5kg),Staples,2,255
+C033,Pooja Khan,Lucknow,INV-10231,2026-05-04,Tomato,Fruits & Vegetables,4,35
+C033,Pooja Khan,Lucknow,INV-10231,2026-05-04,Curd,Dairy,4,38
+C033,Pooja Khan,Lucknow,INV-10232,2026-05-19,Bread,Bakery,2,44
+C033,Pooja Khan,Lucknow,INV-10232,2026-05-19,Milk,Dairy,2,31
+C033,Pooja Khan,Lucknow,INV-10232,2026-05-19,Butter,Dairy,4,59
+C033,Pooja Khan,Lucknow,INV-10233,2026-06-09,Tomato,Fruits & Vegetables,2,36
+C033,Pooja Khan,Lucknow,INV-10233,2026-06-09,Toor Dal,Staples,4,167
+C033,Pooja Khan,Lucknow,INV-10233,2026-06-09,Potato,Fruits & Vegetables,4,30
+C033,Pooja Khan,Lucknow,INV-10233,2026-06-09,Onion,Fruits & Vegetables,4,40
+C033,Pooja Khan,Lucknow,INV-10234,2026-07-08,Banana,Fruits & Vegetables,2,48
+C033,Pooja Khan,Lucknow,INV-10234,2026-07-08,Potato,Fruits & Vegetables,4,31
+C033,Pooja Khan,Lucknow,INV-10234,2026-07-08,Oats,Staples,2,166
+C033,Pooja Khan,Lucknow,INV-10235,2026-07-29,Curd,Dairy,2,37
+C033,Pooja Khan,Lucknow,INV-10235,2026-07-29,Cake Slice,Bakery,4,63
+C033,Pooja Khan,Lucknow,INV-10236,2026-08-23,Atta (5kg),Staples,2,241
+C033,Pooja Khan,Lucknow,INV-10236,2026-08-23,Apple,Fruits & Vegetables,2,166
+C033,Pooja Khan,Lucknow,INV-10236,2026-08-23,Bread,Bakery,4,46
+C033,Pooja Khan,Lucknow,INV-10236,2026-08-23,Milk,Dairy,2,35
+C033,Pooja Khan,Lucknow,INV-10236,2026-08-23,Butter,Dairy,2,56
+C033,Pooja Khan,Lucknow,INV-10237,2026-09-06,Pasta,Staples,4,102
+C033,Pooja Khan,Lucknow,INV-10237,2026-09-06,Pasta Sauce,Staples,2,145
+C033,Pooja Khan,Lucknow,INV-10237,2026-09-06,Cheese,Dairy,4,129
+C033,Pooja Khan,Lucknow,INV-10238,2026-10-03,Pasta,Staples,2,101
+C033,Pooja Khan,Lucknow,INV-10238,2026-10-03,Pasta Sauce,Staples,2,142
+C033,Pooja Khan,Lucknow,INV-10238,2026-10-03,Cheese,Dairy,2,123
+C033,Pooja Khan,Lucknow,INV-10239,2026-10-21,Cooking Oil,Staples,4,178
+C033,Pooja Khan,Lucknow,INV-10239,2026-10-21,Tea,Snacks & Beverages,4,148
+C033,Pooja Khan,Lucknow,INV-10239,2026-10-21,Milk,Dairy,2,30
+C033,Pooja Khan,Lucknow,INV-10240,2026-11-12,Eggs (12),Dairy,2,87
+C033,Pooja Khan,Lucknow,INV-10240,2026-11-12,Tomato,Fruits & Vegetables,4,37
+C033,Pooja Khan,Lucknow,INV-10240,2026-11-12,Milk,Dairy,2,32
+C033,Pooja Khan,Lucknow,INV-10240,2026-11-12,Bread,Bakery,2,42
+C033,Pooja Khan,Lucknow,INV-10240,2026-11-12,Butter,Dairy,2,53
+C033,Pooja Khan,Lucknow,INV-10240,2026-11-12,Tea,Snacks & Beverages,2,139
+C034,Rohan Iyer,Kolkata,INV-10241,2026-10-24,Toor Dal,Staples,2,159
+C034,Rohan Iyer,Kolkata,INV-10241,2026-10-24,Rice (5kg),Staples,2,397
+C034,Rohan Iyer,Kolkata,INV-10241,2026-10-24,Pasta Sauce,Staples,1,139
+C034,Rohan Iyer,Kolkata,INV-10241,2026-10-24,Paneer,Dairy,1,92
+C034,Rohan Iyer,Kolkata,INV-10242,2026-11-06,Greek Yogurt,Dairy,2,72
+C034,Rohan Iyer,Kolkata,INV-10242,2026-11-06,Oats,Staples,2,169
+C034,Rohan Iyer,Kolkata,INV-10242,2026-11-06,Banana,Fruits & Vegetables,1,48
+C035,Varun Mehta,Kolkata,INV-10243,2025-12-12,Sugar,Staples,1,51
+C035,Varun Mehta,Kolkata,INV-10243,2025-12-12,Banana,Fruits & Vegetables,2,52
+C035,Varun Mehta,Kolkata,INV-10243,2025-12-12,Milk,Dairy,2,32
+C035,Varun Mehta,Kolkata,INV-10244,2026-01-11,Bread,Bakery,2,44
+C035,Varun Mehta,Kolkata,INV-10244,2026-01-11,Milk,Dairy,1,33
+C035,Varun Mehta,Kolkata,INV-10244,2026-01-11,Butter,Dairy,1,60
+C035,Varun Mehta,Kolkata,INV-10245,2026-02-11,Banana,Fruits & Vegetables,2,51
+C035,Varun Mehta,Kolkata,INV-10245,2026-02-11,Potato,Fruits & Vegetables,1,28
+C035,Varun Mehta,Kolkata,INV-10245,2026-02-11,Onion,Fruits & Vegetables,1,43
+C035,Varun Mehta,Kolkata,INV-10245,2026-02-11,Tomato,Fruits & Vegetables,1,36
+C035,Varun Mehta,Kolkata,INV-10246,2026-03-04,Spinach,Fruits & Vegetables,2,24
+C035,Varun Mehta,Kolkata,INV-10246,2026-03-04,Cheese,Dairy,2,112
+C035,Varun Mehta,Kolkata,INV-10247,2026-04-01,Eggs (12),Dairy,1,87
+C035,Varun Mehta,Kolkata,INV-10247,2026-04-01,Conditioner,Personal Care,1,217
+C035,Varun Mehta,Kolkata,INV-10248,2026-05-02,Cheese,Dairy,2,129
+C035,Varun Mehta,Kolkata,INV-10248,2026-05-02,Apple,Fruits & Vegetables,2,156
+C035,Varun Mehta,Kolkata,INV-10248,2026-05-02,Greek Yogurt,Dairy,2,71
+C035,Varun Mehta,Kolkata,INV-10248,2026-05-02,Banana,Fruits & Vegetables,2,48
+C035,Varun Mehta,Kolkata,INV-10249,2026-05-20,Banana,Fruits & Vegetables,1,48
+C035,Varun Mehta,Kolkata,INV-10249,2026-05-20,Onion,Fruits & Vegetables,2,41
+C035,Varun Mehta,Kolkata,INV-10249,2026-05-20,Tomato,Fruits & Vegetables,1,36
+C035,Varun Mehta,Kolkata,INV-10249,2026-05-20,Pasta Sauce,Staples,2,147
+C035,Varun Mehta,Kolkata,INV-10249,2026-05-20,Atta (5kg),Staples,2,247
+C035,Varun Mehta,Kolkata,INV-10250,2026-06-11,Coffee,Snacks & Beverages,2,223
+C035,Varun Mehta,Kolkata,INV-10250,2026-06-11,Spinach,Fruits & Vegetables,1,24
+C035,Varun Mehta,Kolkata,INV-10250,2026-06-11,Banana,Fruits & Vegetables,1,53
+C035,Varun Mehta,Kolkata,INV-10250,2026-06-11,Oats,Staples,1,179
+C035,Varun Mehta,Kolkata,INV-10250,2026-06-11,Greek Yogurt,Dairy,1,70
+C035,Varun Mehta,Kolkata,INV-10251,2026-07-09,Milk,Dairy,1,30
+C035,Varun Mehta,Kolkata,INV-10251,2026-07-09,Bread,Bakery,1,47
+C035,Varun Mehta,Kolkata,INV-10251,2026-07-09,Banana,Fruits & Vegetables,1,52
+C035,Varun Mehta,Kolkata,INV-10252,2026-07-24,Apple,Fruits & Vegetables,2,155
+C035,Varun Mehta,Kolkata,INV-10252,2026-07-24,Cheese,Dairy,1,128
+C035,Varun Mehta,Kolkata,INV-10252,2026-07-24,Paneer,Dairy,2,91
+C036,Ishaan Singh,Jaipur,INV-10253,2026-10-11,Greek Yogurt,Dairy,2,74
+C036,Ishaan Singh,Jaipur,INV-10253,2026-10-11,Coffee,Snacks & Beverages,1,204
+C036,Ishaan Singh,Jaipur,INV-10254,2026-11-02,Buns,Bakery,2,39
+C036,Ishaan Singh,Jaipur,INV-10254,2026-11-02,Milk,Dairy,1,34
+C036,Ishaan Singh,Jaipur,INV-10254,2026-11-02,Tea,Snacks & Beverages,1,130
+C037,Pooja Rao,Pune,INV-10255,2026-11-14,Cooking Oil,Staples,2,198
+C037,Pooja Rao,Pune,INV-10255,2026-11-14,Onion,Fruits & Vegetables,1,40
+C037,Pooja Rao,Pune,INV-10255,2026-11-14,Tomato,Fruits & Vegetables,1,37
+C037,Pooja Rao,Pune,INV-10255,2026-11-14,Potato,Fruits & Vegetables,1,28
+C037,Pooja Rao,Pune,INV-10255,2026-11-14,Buns,Bakery,2,40
+C038,Varun Rao,Mumbai,INV-10256,2026-11-12,Bread,Bakery,2,44
+C038,Varun Rao,Mumbai,INV-10256,2026-11-12,Milk,Dairy,1,32
+C038,Varun Rao,Mumbai,INV-10256,2026-11-12,Butter,Dairy,1,55
+C039,Ishaan Iyer,Pune,INV-10257,2026-10-18,Soft Drink,Snacks & Beverages,2,44
+C039,Ishaan Iyer,Pune,INV-10257,2026-10-18,Shampoo,Personal Care,1,186
+C039,Ishaan Iyer,Pune,INV-10257,2026-10-18,Butter,Dairy,1,55
+C039,Ishaan Iyer,Pune,INV-10257,2026-10-18,Bread,Bakery,1,49
+C039,Ishaan Iyer,Pune,INV-10257,2026-10-18,Milk,Dairy,1,33
+C039,Ishaan Iyer,Pune,INV-10258,2026-11-03,Coffee,Snacks & Beverages,2,221
+C039,Ishaan Iyer,Pune,INV-10258,2026-11-03,Instant Noodles,Snacks & Beverages,1,26
+C039,Ishaan Iyer,Pune,INV-10258,2026-11-03,Soft Drink,Snacks & Beverages,1,42
+C040,Diya Verma,Jaipur,INV-10259,2026-02-26,Onion,Fruits & Vegetables,1,40
+C040,Diya Verma,Jaipur,INV-10259,2026-02-26,Potato,Fruits & Vegetables,1,28
+C040,Diya Verma,Jaipur,INV-10259,2026-02-26,Sugar,Staples,2,47
+C040,Diya Verma,Jaipur,INV-10259,2026-02-26,Oats,Staples,1,186
+C040,Diya Verma,Jaipur,INV-10259,2026-02-26,Banana,Fruits & Vegetables,1,48
+C040,Diya Verma,Jaipur,INV-10260,2026-03-17,Atta (5kg),Staples,2,276
+C040,Diya Verma,Jaipur,INV-10260,2026-03-17,Namkeen,Snacks & Beverages,1,51
+C040,Diya Verma,Jaipur,INV-10260,2026-03-17,Bread,Bakery,1,42
+C040,Diya Verma,Jaipur,INV-10260,2026-03-17,Butter,Dairy,1,58
+C040,Diya Verma,Jaipur,INV-10260,2026-03-17,Cookies,Bakery,2,96
+C040,Diya Verma,Jaipur,INV-10261,2026-04-07,Biscuits,Snacks & Beverages,1,34
+C040,Diya Verma,Jaipur,INV-10261,2026-04-07,Onion,Fruits & Vegetables,1,39
+C040,Diya Verma,Jaipur,INV-10261,2026-04-07,Tomato,Fruits & Vegetables,1,37
+C040,Diya Verma,Jaipur,INV-10261,2026-04-07,Potato,Fruits & Vegetables,1,28
+C040,Diya Verma,Jaipur,INV-10262,2026-05-01,Toothpaste,Personal Care,2,98
+C040,Diya Verma,Jaipur,INV-10262,2026-05-01,Tea,Snacks & Beverages,2,146
+C040,Diya Verma,Jaipur,INV-10262,2026-05-01,Biscuits,Snacks & Beverages,1,34
+C040,Diya Verma,Jaipur,INV-10262,2026-05-01,Milk,Dairy,1,32
+C040,Diya Verma,Jaipur,INV-10263,2026-05-23,Biscuits,Snacks & Beverages,1,37
+C040,Diya Verma,Jaipur,INV-10263,2026-05-23,Tea,Snacks & Beverages,2,131
+C040,Diya Verma,Jaipur,INV-10263,2026-05-23,Onion,Fruits & Vegetables,2,41
+C040,Diya Verma,Jaipur,INV-10263,2026-05-23,Potato,Fruits & Vegetables,1,29
+C040,Diya Verma,Jaipur,INV-10263,2026-05-23,Butter,Dairy,2,54
+C040,Diya Verma,Jaipur,INV-10264,2026-06-19,Toor Dal,Staples,1,153
+C040,Diya Verma,Jaipur,INV-10264,2026-06-19,Milk,Dairy,1,33
+C040,Diya Verma,Jaipur,INV-10264,2026-06-19,Brown Bread,Bakery,1,55
+C040,Diya Verma,Jaipur,INV-10264,2026-06-19,Pasta,Staples,1,91
+C040,Diya Verma,Jaipur,INV-10264,2026-06-19,Pasta Sauce,Staples,1,139
+C041,Saanvi Reddy,Pune,INV-10265,2026-06-12,Toor Dal,Staples,2,151
+C041,Saanvi Reddy,Pune,INV-10265,2026-06-12,Onion,Fruits & Vegetables,2,38
+C041,Saanvi Reddy,Pune,INV-10265,2026-06-12,Tomato,Fruits & Vegetables,1,35
+C041,Saanvi Reddy,Pune,INV-10265,2026-06-12,Potato,Fruits & Vegetables,1,28
+C042,Manav Kapoor,Jaipur,INV-10266,2026-03-11,Greek Yogurt,Dairy,3,65
+C042,Manav Kapoor,Jaipur,INV-10266,2026-03-11,Oats,Staples,2,172
+C042,Manav Kapoor,Jaipur,INV-10266,2026-03-11,Banana,Fruits & Vegetables,2,52
+C043,Rohan Mehta,Bengaluru,INV-10267,2026-01-23,Chips,Snacks & Beverages,2,32
+C043,Rohan Mehta,Bengaluru,INV-10267,2026-01-23,Cake Slice,Bakery,2,60
+C043,Rohan Mehta,Bengaluru,INV-10267,2026-01-23,Pasta,Staples,3,93
+C043,Rohan Mehta,Bengaluru,INV-10267,2026-01-23,Cheese,Dairy,2,128
+C044,Vivaan Rao,Hyderabad,INV-10268,2026-10-07,Curd,Dairy,2,35
+C044,Vivaan Rao,Hyderabad,INV-10268,2026-10-07,Eggs (12),Dairy,2,87
+C044,Vivaan Rao,Hyderabad,INV-10268,2026-10-07,Biscuits,Snacks & Beverages,1,34
+C044,Vivaan Rao,Hyderabad,INV-10269,2026-10-21,Milk,Dairy,1,30
+C044,Vivaan Rao,Hyderabad,INV-10269,2026-10-21,Onion,Fruits & Vegetables,2,41
+C044,Vivaan Rao,Hyderabad,INV-10269,2026-10-21,Tomato,Fruits & Vegetables,1,34
+C044,Vivaan Rao,Hyderabad,INV-10269,2026-10-21,Potato,Fruits & Vegetables,1,30
+C044,Vivaan Rao,Hyderabad,INV-10269,2026-10-21,Toor Dal,Staples,1,149
+C044,Vivaan Rao,Hyderabad,INV-10269,2026-10-21,Rice (5kg),Staples,1,408
+C044,Vivaan Rao,Hyderabad,INV-10270,2026-11-04,Banana,Fruits & Vegetables,2,54
+C044,Vivaan Rao,Hyderabad,INV-10270,2026-11-04,Eggs (12),Dairy,1,89
+C044,Vivaan Rao,Hyderabad,INV-10270,2026-11-04,Biscuits,Snacks & Beverages,1,33
+C044,Vivaan Rao,Hyderabad,INV-10270,2026-11-04,Milk,Dairy,1,34
+C044,Vivaan Rao,Hyderabad,INV-10270,2026-11-04,Onion,Fruits & Vegetables,1,39
+C044,Vivaan Rao,Hyderabad,INV-10270,2026-11-04,Tomato,Fruits & Vegetables,1,34
+C045,Riya Sharma,Hyderabad,INV-10271,2026-02-08,Avocado,Fruits & Vegetables,3,120
+C045,Riya Sharma,Hyderabad,INV-10271,2026-02-08,Potato,Fruits & Vegetables,3,31
+C045,Riya Sharma,Hyderabad,INV-10271,2026-02-08,Onion,Fruits & Vegetables,3,43
+C045,Riya Sharma,Hyderabad,INV-10271,2026-02-08,Conditioner,Personal Care,3,225
+C045,Riya Sharma,Hyderabad,INV-10272,2026-03-02,Apple,Fruits & Vegetables,2,148
+C045,Riya Sharma,Hyderabad,INV-10272,2026-03-02,Avocado,Fruits & Vegetables,3,118
+C045,Riya Sharma,Hyderabad,INV-10272,2026-03-02,Oats,Staples,3,189
+C045,Riya Sharma,Hyderabad,INV-10272,2026-03-02,Banana,Fruits & Vegetables,2,48
+C045,Riya Sharma,Hyderabad,INV-10272,2026-03-02,Greek Yogurt,Dairy,3,66
+C045,Riya Sharma,Hyderabad,INV-10273,2026-03-28,Potato,Fruits & Vegetables,2,30
+C045,Riya Sharma,Hyderabad,INV-10273,2026-03-28,Curd,Dairy,3,36
+C045,Riya Sharma,Hyderabad,INV-10274,2026-04-13,Fruit Juice,Snacks & Beverages,2,116
+C045,Riya Sharma,Hyderabad,INV-10274,2026-04-13,Onion,Fruits & Vegetables,2,40
+C045,Riya Sharma,Hyderabad,INV-10274,2026-04-13,Toothpaste,Personal Care,2,95
+C045,Riya Sharma,Hyderabad,INV-10274,2026-04-13,Avocado,Fruits & Vegetables,3,115
+C045,Riya Sharma,Hyderabad,INV-10274,2026-04-13,Atta (5kg),Staples,2,254
+C045,Riya Sharma,Hyderabad,INV-10275,2026-04-30,Potato,Fruits & Vegetables,3,30
+C045,Riya Sharma,Hyderabad,INV-10275,2026-04-30,Spinach,Fruits & Vegetables,2,25
+C045,Riya Sharma,Hyderabad,INV-10275,2026-04-30,Toothpaste,Personal Care,3,99
+C045,Riya Sharma,Hyderabad,INV-10276,2026-05-26,Apple,Fruits & Vegetables,3,156
+C045,Riya Sharma,Hyderabad,INV-10276,2026-05-26,Cheese,Dairy,2,113
+C045,Riya Sharma,Hyderabad,INV-10276,2026-05-26,Toor Dal,Staples,2,148
+C045,Riya Sharma,Hyderabad,INV-10276,2026-05-26,Eggs (12),Dairy,3,79
+C045,Riya Sharma,Hyderabad,INV-10277,2026-06-14,Curd,Dairy,3,37
+C045,Riya Sharma,Hyderabad,INV-10277,2026-06-14,Eggs (12),Dairy,2,90
+C045,Riya Sharma,Hyderabad,INV-10277,2026-06-14,Toor Dal,Staples,3,155
+C045,Riya Sharma,Hyderabad,INV-10277,2026-06-14,Rice (5kg),Staples,3,360
+C045,Riya Sharma,Hyderabad,INV-10277,2026-06-14,Potato,Fruits & Vegetables,2,28
+C045,Riya Sharma,Hyderabad,INV-10278,2026-07-14,Paneer,Dairy,2,86
+C045,Riya Sharma,Hyderabad,INV-10278,2026-07-14,Greek Yogurt,Dairy,2,66
+C045,Riya Sharma,Hyderabad,INV-10279,2026-08-03,Pasta Sauce,Staples,2,152
+C045,Riya Sharma,Hyderabad,INV-10279,2026-08-03,Paneer,Dairy,2,89
+C045,Riya Sharma,Hyderabad,INV-10279,2026-08-03,Cheese,Dairy,3,123
+C045,Riya Sharma,Hyderabad,INV-10279,2026-08-03,Spinach,Fruits & Vegetables,3,24
+C045,Riya Sharma,Hyderabad,INV-10280,2026-08-22,Tomato,Fruits & Vegetables,3,37
+C045,Riya Sharma,Hyderabad,INV-10280,2026-08-22,Apple,Fruits & Vegetables,3,157
+C045,Riya Sharma,Hyderabad,INV-10280,2026-08-22,Spinach,Fruits & Vegetables,3,25
+C045,Riya Sharma,Hyderabad,INV-10280,2026-08-22,Banana,Fruits & Vegetables,2,48
+C045,Riya Sharma,Hyderabad,INV-10280,2026-08-22,Greek Yogurt,Dairy,3,67
+C045,Riya Sharma,Hyderabad,INV-10281,2026-09-11,Banana,Fruits & Vegetables,3,48
+C045,Riya Sharma,Hyderabad,INV-10281,2026-09-11,Toor Dal,Staples,3,163
+C045,Riya Sharma,Hyderabad,INV-10282,2026-10-02,Paneer,Dairy,3,91
+C045,Riya Sharma,Hyderabad,INV-10282,2026-10-02,Instant Noodles,Snacks & Beverages,3,27
+C045,Riya Sharma,Hyderabad,INV-10283,2026-10-27,Chips,Snacks & Beverages,2,28
+C045,Riya Sharma,Hyderabad,INV-10283,2026-10-27,Soft Drink,Snacks & Beverages,2,45
+C045,Riya Sharma,Hyderabad,INV-10283,2026-10-27,Onion,Fruits & Vegetables,2,41
+C045,Riya Sharma,Hyderabad,INV-10283,2026-10-27,Tomato,Fruits & Vegetables,2,36
+C045,Riya Sharma,Hyderabad,INV-10283,2026-10-27,Potato,Fruits & Vegetables,2,28
+C045,Riya Sharma,Hyderabad,INV-10284,2026-11-21,Spinach,Fruits & Vegetables,2,24
+C045,Riya Sharma,Hyderabad,INV-10284,2026-11-21,Milk,Dairy,3,31
+C045,Riya Sharma,Hyderabad,INV-10284,2026-11-21,Bread,Bakery,2,45
+C045,Riya Sharma,Hyderabad,INV-10284,2026-11-21,Butter,Dairy,2,61
+C046,Vikram Patel,Delhi,INV-10285,2026-01-31,Tea,Snacks & Beverages,3,131
+C046,Vikram Patel,Delhi,INV-10285,2026-01-31,Milk,Dairy,1,33
+C046,Vikram Patel,Delhi,INV-10285,2026-01-31,Instant Noodles,Snacks & Beverages,3,26
+C046,Vikram Patel,Delhi,INV-10285,2026-01-31,Cake Slice,Bakery,1,64
+C047,Ananya Pandey,Mumbai,INV-10286,2026-10-19,Toor Dal,Staples,2,161
+C047,Ananya Pandey,Mumbai,INV-10286,2026-10-19,Rice (5kg),Staples,1,369
+C047,Ananya Pandey,Mumbai,INV-10286,2026-10-19,Soft Drink,Snacks & Beverages,2,46
+C047,Ananya Pandey,Mumbai,INV-10287,2026-11-04,Paneer,Dairy,2,90
+C047,Ananya Pandey,Mumbai,INV-10287,2026-11-04,Cheese,Dairy,1,115
+C047,Ananya Pandey,Mumbai,INV-10287,2026-11-04,Pasta Sauce,Staples,1,141
+C047,Ananya Pandey,Mumbai,INV-10287,2026-11-04,Avocado,Fruits & Vegetables,1,115
+C047,Ananya Pandey,Mumbai,INV-10287,2026-11-04,Toothpaste,Personal Care,2,91
+C048,Nikhil Verma,Lucknow,INV-10288,2026-03-01,Chips,Snacks & Beverages,2,31
+C048,Nikhil Verma,Lucknow,INV-10288,2026-03-01,Soft Drink,Snacks & Beverages,2,43
+C048,Nikhil Verma,Lucknow,INV-10289,2026-03-19,Potato,Fruits & Vegetables,2,29
+C048,Nikhil Verma,Lucknow,INV-10289,2026-03-19,Cake Slice,Bakery,3,63
+C048,Nikhil Verma,Lucknow,INV-10289,2026-03-19,Chocolate,Snacks & Beverages,3,74
+C048,Nikhil Verma,Lucknow,INV-10290,2026-04-12,Chips,Snacks & Beverages,2,31
+C048,Nikhil Verma,Lucknow,INV-10290,2026-04-12,Tea,Snacks & Beverages,2,147
+C048,Nikhil Verma,Lucknow,INV-10290,2026-04-12,Biscuits,Snacks & Beverages,2,34
+C048,Nikhil Verma,Lucknow,INV-10290,2026-04-12,Milk,Dairy,3,31
+C048,Nikhil Verma,Lucknow,INV-10290,2026-04-12,Conditioner,Personal Care,2,223
+C048,Nikhil Verma,Lucknow,INV-10290,2026-04-12,Shampoo,Personal Care,2,177
+C048,Nikhil Verma,Lucknow,INV-10291,2026-05-03,Biscuits,Snacks & Beverages,3,35
+C048,Nikhil Verma,Lucknow,INV-10291,2026-05-03,Tea,Snacks & Beverages,2,138
+C048,Nikhil Verma,Lucknow,INV-10291,2026-05-03,Milk,Dairy,2,31
+C048,Nikhil Verma,Lucknow,INV-10291,2026-05-03,Chips,Snacks & Beverages,3,30
+C048,Nikhil Verma,Lucknow,INV-10291,2026-05-03,Soft Drink,Snacks & Beverages,3,45
+C048,Nikhil Verma,Lucknow,INV-10292,2026-05-25,Tea,Snacks & Beverages,2,143
+C048,Nikhil Verma,Lucknow,INV-10292,2026-05-25,Biscuits,Snacks & Beverages,2,37
+C048,Nikhil Verma,Lucknow,INV-10292,2026-05-25,Chips,Snacks & Beverages,2,29
+C048,Nikhil Verma,Lucknow,INV-10292,2026-05-25,Soft Drink,Snacks & Beverages,3,43
+C048,Nikhil Verma,Lucknow,INV-10292,2026-05-25,Butter,Dairy,3,56
+C048,Nikhil Verma,Lucknow,INV-10293,2026-06-08,Cheese,Dairy,2,114
+C048,Nikhil Verma,Lucknow,INV-10293,2026-06-08,Biscuits,Snacks & Beverages,3,36
+C048,Nikhil Verma,Lucknow,INV-10293,2026-06-08,Brown Bread,Bakery,3,56
+C048,Nikhil Verma,Lucknow,INV-10294,2026-06-23,Namkeen,Snacks & Beverages,3,58
+C048,Nikhil Verma,Lucknow,INV-10294,2026-06-23,Chocolate,Snacks & Beverages,3,77
+C048,Nikhil Verma,Lucknow,INV-10295,2026-07-22,Instant Noodles,Snacks & Beverages,2,28
+C048,Nikhil Verma,Lucknow,INV-10295,2026-07-22,Chips,Snacks & Beverages,2,31
+C048,Nikhil Verma,Lucknow,INV-10295,2026-07-22,Soft Drink,Snacks & Beverages,2,44
+C048,Nikhil Verma,Lucknow,INV-10295,2026-07-22,Cookies,Bakery,3,95
+C048,Nikhil Verma,Lucknow,INV-10296,2026-08-14,Biscuits,Snacks & Beverages,2,37
+C048,Nikhil Verma,Lucknow,INV-10296,2026-08-14,Milk,Dairy,3,32
+C048,Nikhil Verma,Lucknow,INV-10296,2026-08-14,Bread,Bakery,3,42
+C048,Nikhil Verma,Lucknow,INV-10296,2026-08-14,Butter,Dairy,2,61
+C048,Nikhil Verma,Lucknow,INV-10297,2026-09-03,Chips,Snacks & Beverages,2,31
+C048,Nikhil Verma,Lucknow,INV-10297,2026-09-03,Soft Drink,Snacks & Beverages,2,44
+C048,Nikhil Verma,Lucknow,INV-10297,2026-09-03,Instant Noodles,Snacks & Beverages,3,30
+C048,Nikhil Verma,Lucknow,INV-10298,2026-09-18,Shampoo,Personal Care,2,183
+C048,Nikhil Verma,Lucknow,INV-10298,2026-09-18,Conditioner,Personal Care,2,209
+C048,Nikhil Verma,Lucknow,INV-10298,2026-09-18,Cookies,Bakery,3,90
+C048,Nikhil Verma,Lucknow,INV-10299,2026-10-06,Chips,Snacks & Beverages,3,32
+C048,Nikhil Verma,Lucknow,INV-10299,2026-10-06,Soft Drink,Snacks & Beverages,2,48
+C048,Nikhil Verma,Lucknow,INV-10299,2026-10-06,Tea,Snacks & Beverages,2,138
+C048,Nikhil Verma,Lucknow,INV-10299,2026-10-06,Biscuits,Snacks & Beverages,2,33
+C048,Nikhil Verma,Lucknow,INV-10299,2026-10-06,Milk,Dairy,2,32
+C048,Nikhil Verma,Lucknow,INV-10300,2026-11-01,Buns,Bakery,3,37
+C048,Nikhil Verma,Lucknow,INV-10300,2026-11-01,Greek Yogurt,Dairy,2,74
+C048,Nikhil Verma,Lucknow,INV-10300,2026-11-01,Chips,Snacks & Beverages,3,30
+C048,Nikhil Verma,Lucknow,INV-10300,2026-11-01,Coffee,Snacks & Beverages,3,225
+C048,Nikhil Verma,Lucknow,INV-10301,2026-11-16,Chocolate,Snacks & Beverages,2,81
+C048,Nikhil Verma,Lucknow,INV-10301,2026-11-16,Curd,Dairy,2,34
+C049,Neha Kapoor,Delhi,INV-10302,2026-10-01,Instant Noodles,Snacks & Beverages,1,28
+C049,Neha Kapoor,Delhi,INV-10302,2026-10-01,Soft Drink,Snacks & Beverages,1,46
+C049,Neha Kapoor,Delhi,INV-10302,2026-10-01,Sugar,Staples,2,48
+C049,Neha Kapoor,Delhi,INV-10302,2026-10-01,Atta (5kg),Staples,1,275
+C049,Neha Kapoor,Delhi,INV-10303,2026-10-26,Potato,Fruits & Vegetables,1,32
+C049,Neha Kapoor,Delhi,INV-10303,2026-10-26,Chocolate,Snacks & Beverages,1,85
+C049,Neha Kapoor,Delhi,INV-10303,2026-10-26,Namkeen,Snacks & Beverages,2,51
+C050,Shreya Mishra,Hyderabad,INV-10304,2026-04-26,Tomato,Fruits & Vegetables,2,36
+C050,Shreya Mishra,Hyderabad,INV-10304,2026-04-26,Fruit Juice,Snacks & Beverages,3,113
+C050,Shreya Mishra,Hyderabad,INV-10304,2026-04-26,Curd,Dairy,3,37
+C050,Shreya Mishra,Hyderabad,INV-10304,2026-04-26,Cookies,Bakery,2,93
+C051,Aarav Sharma,Pune,INV-10305,2026-06-10,Butter,Dairy,2,58
+C051,Aarav Sharma,Pune,INV-10305,2026-06-10,Greek Yogurt,Dairy,2,75
+C051,Aarav Sharma,Pune,INV-10305,2026-06-10,Toothpaste,Personal Care,1,96
+C051,Aarav Sharma,Pune,INV-10305,2026-06-10,Spinach,Fruits & Vegetables,2,27
+C051,Aarav Sharma,Pune,INV-10305,2026-06-10,Avocado,Fruits & Vegetables,1,123
+C052,Sneha Bose,Pune,INV-10306,2026-10-25,Chips,Snacks & Beverages,1,32
+C052,Sneha Bose,Pune,INV-10306,2026-10-25,Soft Drink,Snacks & Beverages,1,44
+C052,Sneha Bose,Pune,INV-10306,2026-10-25,Coffee,Snacks & Beverages,3,206
+C052,Sneha Bose,Pune,INV-10306,2026-10-25,Brown Bread,Bakery,3,56
+C052,Sneha Bose,Pune,INV-10306,2026-10-25,Cooking Oil,Staples,1,193
+C052,Sneha Bose,Pune,INV-10307,2026-11-08,Pasta,Staples,1,95
+C052,Sneha Bose,Pune,INV-10307,2026-11-08,Pasta Sauce,Staples,1,150
+C052,Sneha Bose,Pune,INV-10307,2026-11-08,Cheese,Dairy,1,112
+C052,Sneha Bose,Pune,INV-10307,2026-11-08,Milk,Dairy,3,33
+C052,Sneha Bose,Pune,INV-10307,2026-11-08,Instant Noodles,Snacks & Beverages,3,28
+C053,Sneha Sharma,Mumbai,INV-10308,2026-01-15,Rice (5kg),Staples,1,396
+C053,Sneha Sharma,Mumbai,INV-10308,2026-01-15,Toor Dal,Staples,1,158
+C053,Sneha Sharma,Mumbai,INV-10309,2026-03-08,Avocado,Fruits & Vegetables,2,125
+C053,Sneha Sharma,Mumbai,INV-10309,2026-03-08,Tomato,Fruits & Vegetables,1,34
+C053,Sneha Sharma,Mumbai,INV-10309,2026-03-08,Buns,Bakery,2,39
+C053,Sneha Sharma,Mumbai,INV-10309,2026-03-08,Toor Dal,Staples,1,158
+C054,Diya Singh,Jaipur,INV-10310,2025-12-21,Fruit Juice,Snacks & Beverages,2,105
+C054,Diya Singh,Jaipur,INV-10310,2025-12-21,Tomato,Fruits & Vegetables,2,36
+C054,Diya Singh,Jaipur,INV-10310,2025-12-21,Soap,Personal Care,1,45
+C054,Diya Singh,Jaipur,INV-10310,2025-12-21,Rice (5kg),Staples,1,398
+C054,Diya Singh,Jaipur,INV-10310,2025-12-21,Toor Dal,Staples,1,164
+C054,Diya Singh,Jaipur,INV-10311,2026-01-08,Atta (5kg),Staples,2,276
+C054,Diya Singh,Jaipur,INV-10311,2026-01-08,Brown Bread,Bakery,1,51
+C054,Diya Singh,Jaipur,INV-10311,2026-01-08,Pasta,Staples,2,102
+C054,Diya Singh,Jaipur,INV-10311,2026-01-08,Pasta Sauce,Staples,2,149
+C054,Diya Singh,Jaipur,INV-10311,2026-01-08,Cheese,Dairy,1,111
+C054,Diya Singh,Jaipur,INV-10312,2026-01-28,Cooking Oil,Staples,2,195
+C054,Diya Singh,Jaipur,INV-10312,2026-01-28,Shampoo,Personal Care,1,175
+C054,Diya Singh,Jaipur,INV-10312,2026-01-28,Eggs (12),Dairy,2,79
+C054,Diya Singh,Jaipur,INV-10313,2026-02-24,Butter,Dairy,2,60
+C054,Diya Singh,Jaipur,INV-10313,2026-02-24,Cheese,Dairy,2,117
+C054,Diya Singh,Jaipur,INV-10313,2026-02-24,Pasta,Staples,1,98
+C054,Diya Singh,Jaipur,INV-10313,2026-02-24,Pasta Sauce,Staples,1,141
+C054,Diya Singh,Jaipur,INV-10313,2026-02-24,Potato,Fruits & Vegetables,1,32
+C054,Diya Singh,Jaipur,INV-10314,2026-03-28,Butter,Dairy,1,58
+C054,Diya Singh,Jaipur,INV-10314,2026-03-28,Rice (5kg),Staples,2,384
+C054,Diya Singh,Jaipur,INV-10315,2026-04-12,Potato,Fruits & Vegetables,1,28
+C054,Diya Singh,Jaipur,INV-10315,2026-04-12,Atta (5kg),Staples,1,279
+C054,Diya Singh,Jaipur,INV-10315,2026-04-12,Bread,Bakery,1,47
+C054,Diya Singh,Jaipur,INV-10315,2026-04-12,Milk,Dairy,1,33
+C054,Diya Singh,Jaipur,INV-10315,2026-04-12,Tomato,Fruits & Vegetables,1,36
+C054,Diya Singh,Jaipur,INV-10316,2026-05-08,Brown Bread,Bakery,1,51
+C054,Diya Singh,Jaipur,INV-10316,2026-05-08,Oats,Staples,1,167
+C054,Diya Singh,Jaipur,INV-10316,2026-05-08,Banana,Fruits & Vegetables,1,48
+C054,Diya Singh,Jaipur,INV-10316,2026-05-08,Butter,Dairy,1,56
+C054,Diya Singh,Jaipur,INV-10316,2026-05-08,Milk,Dairy,1,32
+C055,Meera Yadav,Jaipur,INV-10317,2026-02-08,Sugar,Staples,2,46
+C055,Meera Yadav,Jaipur,INV-10317,2026-02-08,Cookies,Bakery,3,91
+C055,Meera Yadav,Jaipur,INV-10317,2026-02-08,Potato,Fruits & Vegetables,3,30
+C055,Meera Yadav,Jaipur,INV-10317,2026-02-08,Onion,Fruits & Vegetables,2,37
+C055,Meera Yadav,Jaipur,INV-10317,2026-02-08,Tomato,Fruits & Vegetables,2,37
+C055,Meera Yadav,Jaipur,INV-10318,2026-02-27,Paneer,Dairy,3,85
+C055,Meera Yadav,Jaipur,INV-10318,2026-02-27,Spinach,Fruits & Vegetables,2,24
+C055,Meera Yadav,Jaipur,INV-10318,2026-02-27,Rice (5kg),Staples,3,390
+C055,Meera Yadav,Jaipur,INV-10318,2026-02-27,Toor Dal,Staples,3,160
+C055,Meera Yadav,Jaipur,INV-10319,2026-03-19,Spinach,Fruits & Vegetables,3,23
+C055,Meera Yadav,Jaipur,INV-10319,2026-03-19,Soft Drink,Snacks & Beverages,2,47
+C055,Meera Yadav,Jaipur,INV-10319,2026-03-19,Instant Noodles,Snacks & Beverages,3,26
+C055,Meera Yadav,Jaipur,INV-10320,2026-04-17,Banana,Fruits & Vegetables,2,51
+C055,Meera Yadav,Jaipur,INV-10320,2026-04-17,Avocado,Fruits & Vegetables,2,129
+C055,Meera Yadav,Jaipur,INV-10320,2026-04-17,Soft Drink,Snacks & Beverages,2,43
+C055,Meera Yadav,Jaipur,INV-10320,2026-04-17,Chips,Snacks & Beverages,3,31
+C055,Meera Yadav,Jaipur,INV-10321,2026-05-04,Toothpaste,Personal Care,2,102
+C055,Meera Yadav,Jaipur,INV-10321,2026-05-04,Cookies,Bakery,3,84
+C055,Meera Yadav,Jaipur,INV-10321,2026-05-04,Tomato,Fruits & Vegetables,3,38
+C055,Meera Yadav,Jaipur,INV-10321,2026-05-04,Onion,Fruits & Vegetables,2,37
+C055,Meera Yadav,Jaipur,INV-10321,2026-05-04,Potato,Fruits & Vegetables,2,30
+C055,Meera Yadav,Jaipur,INV-10322,2026-05-27,Apple,Fruits & Vegetables,2,165
+C055,Meera Yadav,Jaipur,INV-10322,2026-05-27,Greek Yogurt,Dairy,2,70
+C055,Meera Yadav,Jaipur,INV-10322,2026-05-27,Spinach,Fruits & Vegetables,2,25
+C055,Meera Yadav,Jaipur,INV-10323,2026-06-24,Potato,Fruits & Vegetables,2,32
+C055,Meera Yadav,Jaipur,INV-10323,2026-06-24,Onion,Fruits & Vegetables,3,43
+C055,Meera Yadav,Jaipur,INV-10323,2026-06-24,Tomato,Fruits & Vegetables,2,36
+C055,Meera Yadav,Jaipur,INV-10324,2026-07-17,Greek Yogurt,Dairy,3,74
+C055,Meera Yadav,Jaipur,INV-10324,2026-07-17,Curd,Dairy,3,35
+C055,Meera Yadav,Jaipur,INV-10325,2026-08-09,Butter,Dairy,2,56
+C055,Meera Yadav,Jaipur,INV-10325,2026-08-09,Apple,Fruits & Vegetables,2,155
+C055,Meera Yadav,Jaipur,INV-10325,2026-08-09,Pasta,Staples,2,92
+C055,Meera Yadav,Jaipur,INV-10325,2026-08-09,Pasta Sauce,Staples,2,156
+C055,Meera Yadav,Jaipur,INV-10325,2026-08-09,Avocado,Fruits & Vegetables,3,114
+C055,Meera Yadav,Jaipur,INV-10326,2026-09-01,Atta (5kg),Staples,3,277
+C055,Meera Yadav,Jaipur,INV-10326,2026-09-01,Pasta,Staples,3,97
+C055,Meera Yadav,Jaipur,INV-10326,2026-09-01,Pasta Sauce,Staples,2,162
+C055,Meera Yadav,Jaipur,INV-10327,2026-09-18,Greek Yogurt,Dairy,2,74
+C055,Meera Yadav,Jaipur,INV-10327,2026-09-18,Banana,Fruits & Vegetables,3,52
+C055,Meera Yadav,Jaipur,INV-10327,2026-09-18,Paneer,Dairy,3,96
+C055,Meera Yadav,Jaipur,INV-10328,2026-10-04,Butter,Dairy,3,60
+C055,Meera Yadav,Jaipur,INV-10328,2026-10-04,Bread,Bakery,3,45
+C055,Meera Yadav,Jaipur,INV-10328,2026-10-04,Oats,Staples,2,189
+C055,Meera Yadav,Jaipur,INV-10328,2026-10-04,Banana,Fruits & Vegetables,3,53
+C055,Meera Yadav,Jaipur,INV-10329,2026-10-18,Milk,Dairy,3,34
+C055,Meera Yadav,Jaipur,INV-10329,2026-10-18,Cheese,Dairy,2,115
+C055,Meera Yadav,Jaipur,INV-10330,2026-11-09,Avocado,Fruits & Vegetables,2,117
+C055,Meera Yadav,Jaipur,INV-10330,2026-11-09,Apple,Fruits & Vegetables,2,166
+C055,Meera Yadav,Jaipur,INV-10330,2026-11-09,Tomato,Fruits & Vegetables,3,34
+C056,Aditya Joshi,Jaipur,INV-10331,2026-10-17,Bread,Bakery,2,42
+C056,Aditya Joshi,Jaipur,INV-10331,2026-10-17,Milk,Dairy,1,30
+C056,Aditya Joshi,Jaipur,INV-10331,2026-10-17,Butter,Dairy,2,60
+C056,Aditya Joshi,Jaipur,INV-10331,2026-10-17,Buns,Bakery,1,38
+C056,Aditya Joshi,Jaipur,INV-10331,2026-10-17,Tea,Snacks & Beverages,1,131
+C056,Aditya Joshi,Jaipur,INV-10331,2026-10-17,Biscuits,Snacks & Beverages,1,34
+C056,Aditya Joshi,Jaipur,INV-10332,2026-11-09,Coffee,Snacks & Beverages,1,225
+C056,Aditya Joshi,Jaipur,INV-10332,2026-11-09,Chips,Snacks & Beverages,1,32
+C056,Aditya Joshi,Jaipur,INV-10332,2026-11-09,Soft Drink,Snacks & Beverages,2,46
+C057,Vivaan Khan,Jaipur,INV-10333,2026-05-09,Fruit Juice,Snacks & Beverages,2,112
+C057,Vivaan Khan,Jaipur,INV-10333,2026-05-09,Bread,Bakery,1,48
+C057,Vivaan Khan,Jaipur,INV-10333,2026-05-09,Butter,Dairy,2,59
+C057,Vivaan Khan,Jaipur,INV-10333,2026-05-09,Spinach,Fruits & Vegetables,1,25
+C057,Vivaan Khan,Jaipur,INV-10333,2026-05-09,Soft Drink,Snacks & Beverages,2,42
+C057,Vivaan Khan,Jaipur,INV-10333,2026-05-09,Chips,Snacks & Beverages,1,30
+C058,Kavya Das,Bengaluru,INV-10334,2026-04-14,Butter,Dairy,2,59
+C058,Kavya Das,Bengaluru,INV-10334,2026-04-14,Eggs (12),Dairy,1,90
+C059,Ishaan Pandey,Lucknow,INV-10335,2026-10-11,Toothpaste,Personal Care,1,98
+C059,Ishaan Pandey,Lucknow,INV-10335,2026-10-11,Spinach,Fruits & Vegetables,3,24
+C059,Ishaan Pandey,Lucknow,INV-10335,2026-10-11,Chips,Snacks & Beverages,1,32
+C059,Ishaan Pandey,Lucknow,INV-10335,2026-10-11,Tomato,Fruits & Vegetables,1,39
+C059,Ishaan Pandey,Lucknow,INV-10336,2026-10-26,Apple,Fruits & Vegetables,1,155
+C059,Ishaan Pandey,Lucknow,INV-10336,2026-10-26,Paneer,Dairy,3,96
+C059,Ishaan Pandey,Lucknow,INV-10337,2026-11-11,Avocado,Fruits & Vegetables,1,121
+C059,Ishaan Pandey,Lucknow,INV-10337,2026-11-11,Spinach,Fruits & Vegetables,3,25
+C059,Ishaan Pandey,Lucknow,INV-10337,2026-11-11,Oats,Staples,1,173
+C059,Ishaan Pandey,Lucknow,INV-10337,2026-11-11,Banana,Fruits & Vegetables,1,52
+C060,Nikhil Khan,Jaipur,INV-10338,2026-01-24,Fruit Juice,Snacks & Beverages,1,109
+C060,Nikhil Khan,Jaipur,INV-10338,2026-01-24,Coffee,Snacks & Beverages,1,234
+C060,Nikhil Khan,Jaipur,INV-10338,2026-01-24,Cake Slice,Bakery,2,57
+C060,Nikhil Khan,Jaipur,INV-10338,2026-01-24,Chips,Snacks & Beverages,2,32
+C060,Nikhil Khan,Jaipur,INV-10339,2026-04-21,Tomato,Fruits & Vegetables,2,35
+C060,Nikhil Khan,Jaipur,INV-10339,2026-04-21,Tea,Snacks & Beverages,2,146
+C060,Nikhil Khan,Jaipur,INV-10339,2026-04-21,Biscuits,Snacks & Beverages,2,33
+C060,Nikhil Khan,Jaipur,INV-10340,2026-07-06,Fruit Juice,Snacks & Beverages,1,112
+C060,Nikhil Khan,Jaipur,INV-10340,2026-07-06,Tea,Snacks & Beverages,1,147
+C060,Nikhil Khan,Jaipur,INV-10340,2026-07-06,Biscuits,Snacks & Beverages,2,34
+C060,Nikhil Khan,Jaipur,INV-10340,2026-07-06,Milk,Dairy,2,30
+C060,Nikhil Khan,Jaipur,INV-10340,2026-07-06,Soft Drink,Snacks & Beverages,1,44
+C060,Nikhil Khan,Jaipur,INV-10340,2026-07-06,Instant Noodles,Snacks & Beverages,1,30
+C061,Ananya Mehta,Bengaluru,INV-10341,2025-12-19,Greek Yogurt,Dairy,1,70
+C061,Ananya Mehta,Bengaluru,INV-10341,2025-12-19,Banana,Fruits & Vegetables,1,50
+C061,Ananya Mehta,Bengaluru,INV-10341,2025-12-19,Potato,Fruits & Vegetables,1,31
+C061,Ananya Mehta,Bengaluru,INV-10342,2026-01-04,Spinach,Fruits & Vegetables,1,24
+C061,Ananya Mehta,Bengaluru,INV-10342,2026-01-04,Toor Dal,Staples,1,162
+C061,Ananya Mehta,Bengaluru,INV-10342,2026-01-04,Shampoo,Personal Care,3,180
+C061,Ananya Mehta,Bengaluru,INV-10342,2026-01-04,Avocado,Fruits & Vegetables,1,123
+C061,Ananya Mehta,Bengaluru,INV-10343,2026-01-19,Cookies,Bakery,3,84
+C061,Ananya Mehta,Bengaluru,INV-10343,2026-01-19,Brown Bread,Bakery,1,54
+C061,Ananya Mehta,Bengaluru,INV-10343,2026-01-19,Paneer,Dairy,3,88
+C061,Ananya Mehta,Bengaluru,INV-10343,2026-01-19,Butter,Dairy,3,60
+C061,Ananya Mehta,Bengaluru,INV-10343,2026-01-19,Milk,Dairy,1,34
+C061,Ananya Mehta,Bengaluru,INV-10344,2026-02-10,Greek Yogurt,Dairy,3,72
+C061,Ananya Mehta,Bengaluru,INV-10344,2026-02-10,Toor Dal,Staples,1,165
+C061,Ananya Mehta,Bengaluru,INV-10344,2026-02-10,Tomato,Fruits & Vegetables,1,34
+C061,Ananya Mehta,Bengaluru,INV-10344,2026-02-10,Potato,Fruits & Vegetables,1,32
+C061,Ananya Mehta,Bengaluru,INV-10344,2026-02-10,Cookies,Bakery,1,84
+C061,Ananya Mehta,Bengaluru,INV-10345,2026-03-09,Greek Yogurt,Dairy,1,68
+C061,Ananya Mehta,Bengaluru,INV-10345,2026-03-09,Rice (5kg),Staples,3,409
+C061,Ananya Mehta,Bengaluru,INV-10345,2026-03-09,Toor Dal,Staples,1,168
+C061,Ananya Mehta,Bengaluru,INV-10345,2026-03-09,Bread,Bakery,3,45
+C061,Ananya Mehta,Bengaluru,INV-10345,2026-03-09,Milk,Dairy,1,33
+C061,Ananya Mehta,Bengaluru,INV-10345,2026-03-09,Butter,Dairy,3,54
+C061,Ananya Mehta,Bengaluru,INV-10346,2026-04-02,Spinach,Fruits & Vegetables,1,26
+C061,Ananya Mehta,Bengaluru,INV-10346,2026-04-02,Namkeen,Snacks & Beverages,3,59
+C061,Ananya Mehta,Bengaluru,INV-10346,2026-04-02,Sugar,Staples,1,45
+C061,Ananya Mehta,Bengaluru,INV-10346,2026-04-02,Tomato,Fruits & Vegetables,1,33
+C061,Ananya Mehta,Bengaluru,INV-10347,2026-04-21,Potato,Fruits & Vegetables,3,30
+C061,Ananya Mehta,Bengaluru,INV-10347,2026-04-21,Oats,Staples,3,189
+C061,Ananya Mehta,Bengaluru,INV-10347,2026-04-21,Banana,Fruits & Vegetables,1,47
+C061,Ananya Mehta,Bengaluru,INV-10347,2026-04-21,Greek Yogurt,Dairy,1,68
+C061,Ananya Mehta,Bengaluru,INV-10348,2026-05-19,Banana,Fruits & Vegetables,1,51
+C061,Ananya Mehta,Bengaluru,INV-10348,2026-05-19,Brown Bread,Bakery,1,53
+C061,Ananya Mehta,Bengaluru,INV-10348,2026-05-19,Instant Noodles,Snacks & Beverages,1,28
+C061,Ananya Mehta,Bengaluru,INV-10348,2026-05-19,Potato,Fruits & Vegetables,1,32
+C061,Ananya Mehta,Bengaluru,INV-10348,2026-05-19,Onion,Fruits & Vegetables,1,39
+C061,Ananya Mehta,Bengaluru,INV-10348,2026-05-19,Tomato,Fruits & Vegetables,1,35
+C061,Ananya Mehta,Bengaluru,INV-10349,2026-06-08,Cheese,Dairy,3,117
+C061,Ananya Mehta,Bengaluru,INV-10349,2026-06-08,Biscuits,Snacks & Beverages,1,36
+C061,Ananya Mehta,Bengaluru,INV-10349,2026-06-08,Tea,Snacks & Beverages,3,137
+C061,Ananya Mehta,Bengaluru,INV-10349,2026-06-08,Toothpaste,Personal Care,1,89
+C061,Ananya Mehta,Bengaluru,INV-10349,2026-06-08,Pasta,Staples,1,96
+C061,Ananya Mehta,Bengaluru,INV-10350,2026-06-30,Toor Dal,Staples,1,154
+C061,Ananya Mehta,Bengaluru,INV-10350,2026-06-30,Curd,Dairy,1,36
+C061,Ananya Mehta,Bengaluru,INV-10350,2026-06-30,Pasta Sauce,Staples,1,156
+C061,Ananya Mehta,Bengaluru,INV-10350,2026-06-30,Conditioner,Personal Care,1,227
+C061,Ananya Mehta,Bengaluru,INV-10351,2026-07-24,Toor Dal,Staples,1,172
+C061,Ananya Mehta,Bengaluru,INV-10351,2026-07-24,Rice (5kg),Staples,1,390
+C061,Ananya Mehta,Bengaluru,INV-10351,2026-07-24,Toothpaste,Personal Care,1,100
+C061,Ananya Mehta,Bengaluru,INV-10351,2026-07-24,Greek Yogurt,Dairy,3,72
+C061,Ananya Mehta,Bengaluru,INV-10352,2026-08-17,Soft Drink,Snacks & Beverages,3,46
+C061,Ananya Mehta,Bengaluru,INV-10352,2026-08-17,Instant Noodles,Snacks & Beverages,1,26
+C061,Ananya Mehta,Bengaluru,INV-10353,2026-09-11,Brown Bread,Bakery,3,52
+C061,Ananya Mehta,Bengaluru,INV-10353,2026-09-11,Butter,Dairy,3,54
+C061,Ananya Mehta,Bengaluru,INV-10353,2026-09-11,Bread,Bakery,1,42
+C061,Ananya Mehta,Bengaluru,INV-10353,2026-09-11,Milk,Dairy,3,33
+C061,Ananya Mehta,Bengaluru,INV-10354,2026-10-08,Toor Dal,Staples,3,149
+C061,Ananya Mehta,Bengaluru,INV-10354,2026-10-08,Rice (5kg),Staples,3,373
+C061,Ananya Mehta,Bengaluru,INV-10355,2026-10-28,Curd,Dairy,3,35
+C061,Ananya Mehta,Bengaluru,INV-10355,2026-10-28,Atta (5kg),Staples,1,273
+C061,Ananya Mehta,Bengaluru,INV-10355,2026-10-28,Greek Yogurt,Dairy,3,70
+C061,Ananya Mehta,Bengaluru,INV-10355,2026-10-28,Banana,Fruits & Vegetables,1,53
+C061,Ananya Mehta,Bengaluru,INV-10356,2026-11-14,Paneer,Dairy,1,90
+C061,Ananya Mehta,Bengaluru,INV-10356,2026-11-14,Toothpaste,Personal Care,3,88
+C062,Ishaan Nair,Lucknow,INV-10357,2026-11-13,Namkeen,Snacks & Beverages,2,53
+C062,Ishaan Nair,Lucknow,INV-10357,2026-11-13,Chocolate,Snacks & Beverages,1,85
+C062,Ishaan Nair,Lucknow,INV-10357,2026-11-13,Cooking Oil,Staples,1,190
+C063,Vivaan Pandey,Pune,INV-10358,2026-10-14,Paneer,Dairy,3,93
+C063,Vivaan Pandey,Pune,INV-10358,2026-10-14,Atta (5kg),Staples,2,243
+C063,Vivaan Pandey,Pune,INV-10358,2026-10-14,Butter,Dairy,3,55
+C063,Vivaan Pandey,Pune,INV-10358,2026-10-14,Bread,Bakery,2,45
+C063,Vivaan Pandey,Pune,INV-10358,2026-10-14,Milk,Dairy,3,32
+C063,Vivaan Pandey,Pune,INV-10359,2026-11-07,Toor Dal,Staples,2,153
+C063,Vivaan Pandey,Pune,INV-10359,2026-11-07,Greek Yogurt,Dairy,3,67
+C063,Vivaan Pandey,Pune,INV-10360,2026-11-21,Cheese,Dairy,2,111
+C063,Vivaan Pandey,Pune,INV-10360,2026-11-21,Brown Bread,Bakery,3,56
+C064,Saanvi Gupta,Kolkata,INV-10361,2026-03-04,Brown Bread,Bakery,1,52
+C064,Saanvi Gupta,Kolkata,INV-10361,2026-03-04,Tea,Snacks & Beverages,1,147
+C064,Saanvi Gupta,Kolkata,INV-10361,2026-03-04,Milk,Dairy,1,34
+C064,Saanvi Gupta,Kolkata,INV-10362,2026-04-02,Bread,Bakery,2,47
+C064,Saanvi Gupta,Kolkata,INV-10362,2026-04-02,Milk,Dairy,1,34
+C064,Saanvi Gupta,Kolkata,INV-10362,2026-04-02,Butter,Dairy,1,55
+C064,Saanvi Gupta,Kolkata,INV-10362,2026-04-02,Chips,Snacks & Beverages,1,30
+C064,Saanvi Gupta,Kolkata,INV-10362,2026-04-02,Soft Drink,Snacks & Beverages,1,43
+C064,Saanvi Gupta,Kolkata,INV-10363,2026-04-28,Soft Drink,Snacks & Beverages,1,45
+C064,Saanvi Gupta,Kolkata,INV-10363,2026-04-28,Cookies,Bakery,1,86
+C064,Saanvi Gupta,Kolkata,INV-10364,2026-05-28,Chips,Snacks & Beverages,2,30
+C064,Saanvi Gupta,Kolkata,INV-10364,2026-05-28,Soft Drink,Snacks & Beverages,1,47
+C064,Saanvi Gupta,Kolkata,INV-10364,2026-05-28,Coffee,Snacks & Beverages,1,226
+C064,Saanvi Gupta,Kolkata,INV-10364,2026-05-28,Instant Noodles,Snacks & Beverages,1,28
+C064,Saanvi Gupta,Kolkata,INV-10364,2026-05-28,Namkeen,Snacks & Beverages,1,52
+C064,Saanvi Gupta,Kolkata,INV-10365,2026-06-19,Namkeen,Snacks & Beverages,1,55
+C064,Saanvi Gupta,Kolkata,INV-10365,2026-06-19,Tea,Snacks & Beverages,2,151
+C064,Saanvi Gupta,Kolkata,INV-10365,2026-06-19,Milk,Dairy,1,32
+C064,Saanvi Gupta,Kolkata,INV-10366,2026-07-17,Instant Noodles,Snacks & Beverages,1,29
+C064,Saanvi Gupta,Kolkata,INV-10366,2026-07-17,Soft Drink,Snacks & Beverages,1,43
+C064,Saanvi Gupta,Kolkata,INV-10366,2026-07-17,Chips,Snacks & Beverages,1,30
+C064,Saanvi Gupta,Kolkata,INV-10367,2026-08-15,Coffee,Snacks & Beverages,1,232
+C064,Saanvi Gupta,Kolkata,INV-10367,2026-08-15,Oats,Staples,2,174
+C064,Saanvi Gupta,Kolkata,INV-10367,2026-08-15,Greek Yogurt,Dairy,1,71
+C064,Saanvi Gupta,Kolkata,INV-10367,2026-08-15,Paneer,Dairy,1,86
+C064,Saanvi Gupta,Kolkata,INV-10368,2026-09-07,Fruit Juice,Snacks & Beverages,2,118
+C064,Saanvi Gupta,Kolkata,INV-10368,2026-09-07,Greek Yogurt,Dairy,1,67
+C064,Saanvi Gupta,Kolkata,INV-10368,2026-09-07,Brown Bread,Bakery,2,59
+C064,Saanvi Gupta,Kolkata,INV-10369,2026-10-01,Instant Noodles,Snacks & Beverages,2,26
+C064,Saanvi Gupta,Kolkata,INV-10369,2026-10-01,Fruit Juice,Snacks & Beverages,2,107
+C064,Saanvi Gupta,Kolkata,INV-10369,2026-10-01,Namkeen,Snacks & Beverages,2,56
+C064,Saanvi Gupta,Kolkata,INV-10370,2026-10-17,Sugar,Staples,2,50
+C064,Saanvi Gupta,Kolkata,INV-10370,2026-10-17,Rice (5kg),Staples,2,369
+C064,Saanvi Gupta,Kolkata,INV-10370,2026-10-17,Toor Dal,Staples,1,160
+C064,Saanvi Gupta,Kolkata,INV-10371,2026-11-10,Greek Yogurt,Dairy,1,65
+C064,Saanvi Gupta,Kolkata,INV-10371,2026-11-10,Coffee,Snacks & Beverages,1,211
+C064,Saanvi Gupta,Kolkata,INV-10371,2026-11-10,Soap,Personal Care,2,48
+C064,Saanvi Gupta,Kolkata,INV-10371,2026-11-10,Cookies,Bakery,1,94
+C065,Meera Verma,Jaipur,INV-10372,2026-03-26,Rice (5kg),Staples,4,410
+C065,Meera Verma,Jaipur,INV-10372,2026-03-26,Toor Dal,Staples,2,167
+C065,Meera Verma,Jaipur,INV-10372,2026-03-26,Milk,Dairy,4,30
+C065,Meera Verma,Jaipur,INV-10372,2026-03-26,Avocado,Fruits & Vegetables,4,129
+C065,Meera Verma,Jaipur,INV-10373,2026-04-16,Toor Dal,Staples,2,151
+C065,Meera Verma,Jaipur,INV-10373,2026-04-16,Sugar,Staples,4,46
+C065,Meera Verma,Jaipur,INV-10373,2026-04-16,Brown Bread,Bakery,4,57
+C065,Meera Verma,Jaipur,INV-10373,2026-04-16,Potato,Fruits & Vegetables,4,28
+C065,Meera Verma,Jaipur,INV-10374,2026-05-02,Greek Yogurt,Dairy,4,71
+C065,Meera Verma,Jaipur,INV-10374,2026-05-02,Oats,Staples,2,191
+C065,Meera Verma,Jaipur,INV-10374,2026-05-02,Banana,Fruits & Vegetables,2,50
+C065,Meera Verma,Jaipur,INV-10374,2026-05-02,Chocolate,Snacks & Beverages,4,77
+C065,Meera Verma,Jaipur,INV-10375,2026-05-26,Pasta,Staples,2,89
+C065,Meera Verma,Jaipur,INV-10375,2026-05-26,Pasta Sauce,Staples,2,149
+C065,Meera Verma,Jaipur,INV-10375,2026-05-26,Cheese,Dairy,2,120
+C065,Meera Verma,Jaipur,INV-10375,2026-05-26,Milk,Dairy,4,34
+C065,Meera Verma,Jaipur,INV-10375,2026-05-26,Bread,Bakery,2,47
+C065,Meera Verma,Jaipur,INV-10376,2026-06-19,Rice (5kg),Staples,2,375
+C065,Meera Verma,Jaipur,INV-10376,2026-06-19,Toor Dal,Staples,4,149
+C065,Meera Verma,Jaipur,INV-10376,2026-06-19,Potato,Fruits & Vegetables,4,32
+C065,Meera Verma,Jaipur,INV-10376,2026-06-19,Spinach,Fruits & Vegetables,2,23
+C065,Meera Verma,Jaipur,INV-10376,2026-06-19,Pasta,Staples,4,101
+C065,Meera Verma,Jaipur,INV-10376,2026-06-19,Pasta Sauce,Staples,2,141
+C065,Meera Verma,Jaipur,INV-10377,2026-07-17,Soft Drink,Snacks & Beverages,4,47
+C065,Meera Verma,Jaipur,INV-10377,2026-07-17,Cookies,Bakery,2,89
+C065,Meera Verma,Jaipur,INV-10377,2026-07-17,Bread,Bakery,4,43
+C065,Meera Verma,Jaipur,INV-10378,2026-08-09,Sugar,Staples,2,48
+C065,Meera Verma,Jaipur,INV-10378,2026-08-09,Paneer,Dairy,4,94
+C065,Meera Verma,Jaipur,INV-10378,2026-08-09,Pasta Sauce,Staples,4,141
+C065,Meera Verma,Jaipur,INV-10378,2026-08-09,Cheese,Dairy,2,129
+C065,Meera Verma,Jaipur,INV-10378,2026-08-09,Curd,Dairy,4,33
+C065,Meera Verma,Jaipur,INV-10379,2026-08-27,Banana,Fruits & Vegetables,2,54
+C065,Meera Verma,Jaipur,INV-10379,2026-08-27,Chocolate,Snacks & Beverages,2,75
+C065,Meera Verma,Jaipur,INV-10379,2026-08-27,Curd,Dairy,2,36
+C065,Meera Verma,Jaipur,INV-10379,2026-08-27,Potato,Fruits & Vegetables,4,31
+C065,Meera Verma,Jaipur,INV-10379,2026-08-27,Apple,Fruits & Vegetables,2,163
+C065,Meera Verma,Jaipur,INV-10380,2026-09-18,Milk,Dairy,2,35
+C065,Meera Verma,Jaipur,INV-10380,2026-09-18,Avocado,Fruits & Vegetables,4,125
+C065,Meera Verma,Jaipur,INV-10380,2026-09-18,Potato,Fruits & Vegetables,2,31
+C065,Meera Verma,Jaipur,INV-10380,2026-09-18,Soap,Personal Care,2,44
+C065,Meera Verma,Jaipur,INV-10380,2026-09-18,Buns,Bakery,4,39
+C065,Meera Verma,Jaipur,INV-10381,2026-10-05,Buns,Bakery,2,40
+C065,Meera Verma,Jaipur,INV-10381,2026-10-05,Cheese,Dairy,4,126
+C065,Meera Verma,Jaipur,INV-10382,2026-10-28,Greek Yogurt,Dairy,4,68
+C065,Meera Verma,Jaipur,INV-10382,2026-10-28,Bread,Bakery,2,48
+C065,Meera Verma,Jaipur,INV-10382,2026-10-28,Milk,Dairy,2,31
+C065,Meera Verma,Jaipur,INV-10382,2026-10-28,Butter,Dairy,2,58
+C066,Vikram Kapoor,Kolkata,INV-10383,2026-03-11,Oats,Staples,2,178
+C066,Vikram Kapoor,Kolkata,INV-10383,2026-03-11,Banana,Fruits & Vegetables,1,54
+C066,Vikram Kapoor,Kolkata,INV-10383,2026-03-11,Greek Yogurt,Dairy,1,65
+C067,Karan Khan,Lucknow,INV-10384,2026-01-26,Curd,Dairy,3,33
+C067,Karan Khan,Lucknow,INV-10384,2026-01-26,Banana,Fruits & Vegetables,1,49
+C067,Karan Khan,Lucknow,INV-10384,2026-01-26,Apple,Fruits & Vegetables,3,165
+C067,Karan Khan,Lucknow,INV-10385,2026-04-29,Curd,Dairy,3,38
+C067,Karan Khan,Lucknow,INV-10385,2026-04-29,Tomato,Fruits & Vegetables,1,34
+C067,Karan Khan,Lucknow,INV-10385,2026-04-29,Onion,Fruits & Vegetables,1,41
+C067,Karan Khan,Lucknow,INV-10385,2026-04-29,Potato,Fruits & Vegetables,1,28
+C067,Karan Khan,Lucknow,INV-10385,2026-04-29,Sugar,Staples,1,47
+C068,Sneha Reddy,Jaipur,INV-10386,2026-03-21,Tea,Snacks & Beverages,1,132
+C068,Sneha Reddy,Jaipur,INV-10386,2026-03-21,Onion,Fruits & Vegetables,1,37
+C068,Sneha Reddy,Jaipur,INV-10386,2026-03-21,Tomato,Fruits & Vegetables,1,35
+C068,Sneha Reddy,Jaipur,INV-10386,2026-03-21,Pasta Sauce,Staples,1,151
+C068,Sneha Reddy,Jaipur,INV-10386,2026-03-21,Butter,Dairy,1,61
+C068,Sneha Reddy,Jaipur,INV-10386,2026-03-21,Milk,Dairy,2,32
+C068,Sneha Reddy,Jaipur,INV-10387,2026-04-05,Eggs (12),Dairy,1,85
+C068,Sneha Reddy,Jaipur,INV-10387,2026-04-05,Rice (5kg),Staples,2,405
+C068,Sneha Reddy,Jaipur,INV-10387,2026-04-05,Toor Dal,Staples,1,172
+C068,Sneha Reddy,Jaipur,INV-10388,2026-04-25,Buns,Bakery,1,41
+C068,Sneha Reddy,Jaipur,INV-10388,2026-04-25,Avocado,Fruits & Vegetables,1,127
+C068,Sneha Reddy,Jaipur,INV-10388,2026-04-25,Chips,Snacks & Beverages,1,30
+C068,Sneha Reddy,Jaipur,INV-10388,2026-04-25,Soft Drink,Snacks & Beverages,1,42
+C068,Sneha Reddy,Jaipur,INV-10388,2026-04-25,Cooking Oil,Staples,1,191
+C068,Sneha Reddy,Jaipur,INV-10389,2026-05-13,Potato,Fruits & Vegetables,1,29
+C068,Sneha Reddy,Jaipur,INV-10389,2026-05-13,Fruit Juice,Snacks & Beverages,2,103
+C068,Sneha Reddy,Jaipur,INV-10389,2026-05-13,Chocolate,Snacks & Beverages,2,81
+C068,Sneha Reddy,Jaipur,INV-10390,2026-06-03,Rice (5kg),Staples,1,395
+C068,Sneha Reddy,Jaipur,INV-10390,2026-06-03,Toor Dal,Staples,1,170
+C068,Sneha Reddy,Jaipur,INV-10390,2026-06-03,Milk,Dairy,1,33
+C068,Sneha Reddy,Jaipur,INV-10390,2026-06-03,Bread,Bakery,2,47
+C068,Sneha Reddy,Jaipur,INV-10390,2026-06-03,Butter,Dairy,1,54
+C068,Sneha Reddy,Jaipur,INV-10391,2026-06-22,Oats,Staples,2,190
+C068,Sneha Reddy,Jaipur,INV-10391,2026-06-22,Instant Noodles,Snacks & Beverages,2,30
+C068,Sneha Reddy,Jaipur,INV-10391,2026-06-22,Shampoo,Personal Care,2,178
+C068,Sneha Reddy,Jaipur,INV-10391,2026-06-22,Conditioner,Personal Care,1,200
+C068,Sneha Reddy,Jaipur,INV-10392,2026-07-06,Spinach,Fruits & Vegetables,2,23
+C068,Sneha Reddy,Jaipur,INV-10392,2026-07-06,Brown Bread,Bakery,2,56
+C068,Sneha Reddy,Jaipur,INV-10393,2026-07-25,Shampoo,Personal Care,2,186
+C068,Sneha Reddy,Jaipur,INV-10393,2026-07-25,Spinach,Fruits & Vegetables,2,25
+C068,Sneha Reddy,Jaipur,INV-10393,2026-07-25,Pasta,Staples,2,91
+C068,Sneha Reddy,Jaipur,INV-10393,2026-07-25,Pasta Sauce,Staples,2,160
+C068,Sneha Reddy,Jaipur,INV-10394,2026-08-11,Oats,Staples,2,179
+C068,Sneha Reddy,Jaipur,INV-10394,2026-08-11,Banana,Fruits & Vegetables,1,51
+C068,Sneha Reddy,Jaipur,INV-10394,2026-08-11,Greek Yogurt,Dairy,1,75
+C068,Sneha Reddy,Jaipur,INV-10394,2026-08-11,Biscuits,Snacks & Beverages,2,34
+C068,Sneha Reddy,Jaipur,INV-10394,2026-08-11,Spinach,Fruits & Vegetables,1,24
+C068,Sneha Reddy,Jaipur,INV-10395,2026-09-06,Cake Slice,Bakery,2,58
+C068,Sneha Reddy,Jaipur,INV-10395,2026-09-06,Buns,Bakery,1,39
+C068,Sneha Reddy,Jaipur,INV-10395,2026-09-06,Paneer,Dairy,2,92
+C068,Sneha Reddy,Jaipur,INV-10396,2026-09-20,Namkeen,Snacks & Beverages,2,56
+C068,Sneha Reddy,Jaipur,INV-10396,2026-09-20,Shampoo,Personal Care,1,188
+C068,Sneha Reddy,Jaipur,INV-10396,2026-09-20,Milk,Dairy,1,31
+C068,Sneha Reddy,Jaipur,INV-10396,2026-09-20,Tea,Snacks & Beverages,1,144
+C068,Sneha Reddy,Jaipur,INV-10396,2026-09-20,Biscuits,Snacks & Beverages,2,34
+C068,Sneha Reddy,Jaipur,INV-10397,2026-10-12,Soft Drink,Snacks & Beverages,2,42
+C068,Sneha Reddy,Jaipur,INV-10397,2026-10-12,Coffee,Snacks & Beverages,1,206
+C068,Sneha Reddy,Jaipur,INV-10397,2026-10-12,Chocolate,Snacks & Beverages,1,82
+C068,Sneha Reddy,Jaipur,INV-10397,2026-10-12,Rice (5kg),Staples,1,410
+C068,Sneha Reddy,Jaipur,INV-10397,2026-10-12,Toor Dal,Staples,1,148
+C068,Sneha Reddy,Jaipur,INV-10398,2026-10-27,Potato,Fruits & Vegetables,1,31
+C068,Sneha Reddy,Jaipur,INV-10398,2026-10-27,Rice (5kg),Staples,2,396
+C068,Sneha Reddy,Jaipur,INV-10398,2026-10-27,Cheese,Dairy,2,128
+C068,Sneha Reddy,Jaipur,INV-10398,2026-10-27,Pasta Sauce,Staples,1,150
+C068,Sneha Reddy,Jaipur,INV-10398,2026-10-27,Toor Dal,Staples,2,169
+C068,Sneha Reddy,Jaipur,INV-10399,2026-11-16,Banana,Fruits & Vegetables,1,48
+C068,Sneha Reddy,Jaipur,INV-10399,2026-11-16,Fruit Juice,Snacks & Beverages,1,104
+C068,Sneha Reddy,Jaipur,INV-10399,2026-11-16,Potato,Fruits & Vegetables,2,29
+C068,Sneha Reddy,Jaipur,INV-10399,2026-11-16,Onion,Fruits & Vegetables,1,41
+C069,Aditya Das,Lucknow,INV-10400,2026-05-15,Milk,Dairy,2,30
+C069,Aditya Das,Lucknow,INV-10400,2026-05-15,Oats,Staples,2,178
+C069,Aditya Das,Lucknow,INV-10400,2026-05-15,Banana,Fruits & Vegetables,2,52
+C069,Aditya Das,Lucknow,INV-10400,2026-05-15,Greek Yogurt,Dairy,2,65
+C070,Riya Reddy,Lucknow,INV-10401,2026-01-20,Fruit Juice,Snacks & Beverages,2,110
+C070,Riya Reddy,Lucknow,INV-10401,2026-01-20,Namkeen,Snacks & Beverages,2,51
+C070,Riya Reddy,Lucknow,INV-10401,2026-01-20,Greek Yogurt,Dairy,2,69
+C070,Riya Reddy,Lucknow,INV-10402,2026-02-04,Biscuits,Snacks & Beverages,1,33
+C070,Riya Reddy,Lucknow,INV-10402,2026-02-04,Namkeen,Snacks & Beverages,2,59
+C070,Riya Reddy,Lucknow,INV-10403,2026-02-26,Biscuits,Snacks & Beverages,2,36
+C070,Riya Reddy,Lucknow,INV-10403,2026-02-26,Cookies,Bakery,1,92
+C070,Riya Reddy,Lucknow,INV-10403,2026-02-26,Namkeen,Snacks & Beverages,2,53
+C070,Riya Reddy,Lucknow,INV-10403,2026-02-26,Tomato,Fruits & Vegetables,2,36
+C070,Riya Reddy,Lucknow,INV-10403,2026-02-26,Coffee,Snacks & Beverages,1,227
+C070,Riya Reddy,Lucknow,INV-10404,2026-03-16,Soft Drink,Snacks & Beverages,2,43
+C070,Riya Reddy,Lucknow,INV-10404,2026-03-16,Coffee,Snacks & Beverages,2,226
+C070,Riya Reddy,Lucknow,INV-10405,2026-04-14,Buns,Bakery,1,41
+C070,Riya Reddy,Lucknow,INV-10405,2026-04-14,Butter,Dairy,2,57
+C070,Riya Reddy,Lucknow,INV-10405,2026-04-14,Oats,Staples,1,184
+C070,Riya Reddy,Lucknow,INV-10405,2026-04-14,Spinach,Fruits & Vegetables,1,25
+C070,Riya Reddy,Lucknow,INV-10406,2026-05-07,Biscuits,Snacks & Beverages,1,34
+C070,Riya Reddy,Lucknow,INV-10406,2026-05-07,Chocolate,Snacks & Beverages,2,74
+C070,Riya Reddy,Lucknow,INV-10407,2026-05-28,Cooking Oil,Staples,1,186
+C070,Riya Reddy,Lucknow,INV-10407,2026-05-28,Instant Noodles,Snacks & Beverages,1,27
+C070,Riya Reddy,Lucknow,INV-10407,2026-05-28,Soft Drink,Snacks & Beverages,2,44
+C070,Riya Reddy,Lucknow,INV-10407,2026-05-28,Conditioner,Personal Care,1,214
+C070,Riya Reddy,Lucknow,INV-10408,2026-06-25,Chips,Snacks & Beverages,2,32
+C070,Riya Reddy,Lucknow,INV-10408,2026-06-25,Soft Drink,Snacks & Beverages,1,42
+C070,Riya Reddy,Lucknow,INV-10408,2026-06-25,Namkeen,Snacks & Beverages,2,56
+C070,Riya Reddy,Lucknow,INV-10408,2026-06-25,Fruit Juice,Snacks & Beverages,2,115
+C070,Riya Reddy,Lucknow,INV-10408,2026-06-25,Cookies,Bakery,2,85
+C071,Vivaan Joshi,Hyderabad,INV-10409,2026-01-28,Eggs (12),Dairy,2,86
+C071,Vivaan Joshi,Hyderabad,INV-10409,2026-01-28,Fruit Juice,Snacks & Beverages,1,110
+C071,Vivaan Joshi,Hyderabad,INV-10410,2026-02-14,Spinach,Fruits & Vegetables,1,24
+C071,Vivaan Joshi,Hyderabad,INV-10410,2026-02-14,Banana,Fruits & Vegetables,1,51
+C071,Vivaan Joshi,Hyderabad,INV-10410,2026-02-14,Avocado,Fruits & Vegetables,2,122
+C071,Vivaan Joshi,Hyderabad,INV-10410,2026-02-14,Milk,Dairy,2,33
+C071,Vivaan Joshi,Hyderabad,INV-10411,2026-03-09,Bread,Bakery,2,45
+C071,Vivaan Joshi,Hyderabad,INV-10411,2026-03-09,Milk,Dairy,1,32
+C071,Vivaan Joshi,Hyderabad,INV-10411,2026-03-09,Butter,Dairy,1,55
+C071,Vivaan Joshi,Hyderabad,INV-10411,2026-03-09,Avocado,Fruits & Vegetables,1,112
+C071,Vivaan Joshi,Hyderabad,INV-10412,2026-04-06,Eggs (12),Dairy,2,78
+C071,Vivaan Joshi,Hyderabad,INV-10412,2026-04-06,Tomato,Fruits & Vegetables,2,39
+C071,Vivaan Joshi,Hyderabad,INV-10412,2026-04-06,Onion,Fruits & Vegetables,1,41
+C071,Vivaan Joshi,Hyderabad,INV-10412,2026-04-06,Potato,Fruits & Vegetables,1,32
+C071,Vivaan Joshi,Hyderabad,INV-10413,2026-05-02,Butter,Dairy,1,57
+C071,Vivaan Joshi,Hyderabad,INV-10413,2026-05-02,Tomato,Fruits & Vegetables,2,37
+C071,Vivaan Joshi,Hyderabad,INV-10413,2026-05-02,Apple,Fruits & Vegetables,1,171
+C071,Vivaan Joshi,Hyderabad,INV-10413,2026-05-02,Avocado,Fruits & Vegetables,1,117
+C071,Vivaan Joshi,Hyderabad,INV-10413,2026-05-02,Cake Slice,Bakery,1,64
+C071,Vivaan Joshi,Hyderabad,INV-10414,2026-05-18,Toor Dal,Staples,2,166
+C071,Vivaan Joshi,Hyderabad,INV-10414,2026-05-18,Cooking Oil,Staples,2,194
+C071,Vivaan Joshi,Hyderabad,INV-10414,2026-05-18,Greek Yogurt,Dairy,2,71
+C071,Vivaan Joshi,Hyderabad,INV-10414,2026-05-18,Buns,Bakery,2,39
+C071,Vivaan Joshi,Hyderabad,INV-10414,2026-05-18,Spinach,Fruits & Vegetables,1,25
+C071,Vivaan Joshi,Hyderabad,INV-10415,2026-06-04,Milk,Dairy,2,32
+C071,Vivaan Joshi,Hyderabad,INV-10415,2026-06-04,Rice (5kg),Staples,2,383
+C071,Vivaan Joshi,Hyderabad,INV-10416,2026-06-21,Chips,Snacks & Beverages,1,29
+C071,Vivaan Joshi,Hyderabad,INV-10416,2026-06-21,Banana,Fruits & Vegetables,2,48
+C071,Vivaan Joshi,Hyderabad,INV-10416,2026-06-21,Cake Slice,Bakery,2,58
+C071,Vivaan Joshi,Hyderabad,INV-10416,2026-06-21,Buns,Bakery,1,38
+C071,Vivaan Joshi,Hyderabad,INV-10417,2026-07-11,Milk,Dairy,1,32
+C071,Vivaan Joshi,Hyderabad,INV-10417,2026-07-11,Eggs (12),Dairy,1,87
+C071,Vivaan Joshi,Hyderabad,INV-10417,2026-07-11,Atta (5kg),Staples,2,242
+C071,Vivaan Joshi,Hyderabad,INV-10417,2026-07-11,Rice (5kg),Staples,1,395
+C071,Vivaan Joshi,Hyderabad,INV-10417,2026-07-11,Toor Dal,Staples,1,162
+C071,Vivaan Joshi,Hyderabad,INV-10418,2026-07-26,Curd,Dairy,1,35
+C071,Vivaan Joshi,Hyderabad,INV-10418,2026-07-26,Eggs (12),Dairy,1,83
+C071,Vivaan Joshi,Hyderabad,INV-10418,2026-07-26,Milk,Dairy,2,31
+C071,Vivaan Joshi,Hyderabad,INV-10418,2026-07-26,Bread,Bakery,1,43
+C071,Vivaan Joshi,Hyderabad,INV-10418,2026-07-26,Butter,Dairy,1,54
+C071,Vivaan Joshi,Hyderabad,INV-10419,2026-08-23,Tomato,Fruits & Vegetables,1,37
+C071,Vivaan Joshi,Hyderabad,INV-10419,2026-08-23,Banana,Fruits & Vegetables,2,52
+C071,Vivaan Joshi,Hyderabad,INV-10419,2026-08-23,Biscuits,Snacks & Beverages,1,32
+C071,Vivaan Joshi,Hyderabad,INV-10419,2026-08-23,Fruit Juice,Snacks & Beverages,1,108
+C071,Vivaan Joshi,Hyderabad,INV-10419,2026-08-23,Spinach,Fruits & Vegetables,2,24
+C071,Vivaan Joshi,Hyderabad,INV-10420,2026-09-14,Cheese,Dairy,1,113
+C071,Vivaan Joshi,Hyderabad,INV-10420,2026-09-14,Spinach,Fruits & Vegetables,1,27
+C071,Vivaan Joshi,Hyderabad,INV-10420,2026-09-14,Milk,Dairy,2,31
+C071,Vivaan Joshi,Hyderabad,INV-10420,2026-09-14,Curd,Dairy,2,34
+C071,Vivaan Joshi,Hyderabad,INV-10420,2026-09-14,Potato,Fruits & Vegetables,1,32
+C071,Vivaan Joshi,Hyderabad,INV-10421,2026-10-14,Greek Yogurt,Dairy,2,70
+C071,Vivaan Joshi,Hyderabad,INV-10421,2026-10-14,Soap,Personal Care,1,47
+C071,Vivaan Joshi,Hyderabad,INV-10421,2026-10-14,Avocado,Fruits & Vegetables,1,122
+C071,Vivaan Joshi,Hyderabad,INV-10421,2026-10-14,Banana,Fruits & Vegetables,1,52
+C071,Vivaan Joshi,Hyderabad,INV-10422,2026-11-09,Curd,Dairy,1,38
+C071,Vivaan Joshi,Hyderabad,INV-10422,2026-11-09,Greek Yogurt,Dairy,2,73
+C071,Vivaan Joshi,Hyderabad,INV-10422,2026-11-09,Fruit Juice,Snacks & Beverages,1,118
+C071,Vivaan Joshi,Hyderabad,INV-10422,2026-11-09,Buns,Bakery,1,43
+C072,Neha Singh,Pune,INV-10423,2026-03-31,Cooking Oil,Staples,1,194
+C072,Neha Singh,Pune,INV-10423,2026-03-31,Tea,Snacks & Beverages,2,131
+C072,Neha Singh,Pune,INV-10423,2026-03-31,Biscuits,Snacks & Beverages,2,37
+C072,Neha Singh,Pune,INV-10423,2026-03-31,Milk,Dairy,1,32
+C072,Neha Singh,Pune,INV-10424,2026-04-17,Conditioner,Personal Care,2,221
+C072,Neha Singh,Pune,INV-10424,2026-04-17,Shampoo,Personal Care,1,203
+C072,Neha Singh,Pune,INV-10424,2026-04-17,Butter,Dairy,1,62
+C072,Neha Singh,Pune,INV-10424,2026-04-17,Spinach,Fruits & Vegetables,2,26
+C072,Neha Singh,Pune,INV-10424,2026-04-17,Curd,Dairy,1,37
+C072,Neha Singh,Pune,INV-10425,2026-05-11,Avocado,Fruits & Vegetables,2,117
+C072,Neha Singh,Pune,INV-10425,2026-05-11,Namkeen,Snacks & Beverages,2,52
+C072,Neha Singh,Pune,INV-10425,2026-05-11,Pasta Sauce,Staples,2,155
+C072,Neha Singh,Pune,INV-10425,2026-05-11,Butter,Dairy,2,56
+C072,Neha Singh,Pune,INV-10426,2026-05-31,Cooking Oil,Staples,2,194
+C072,Neha Singh,Pune,INV-10426,2026-05-31,Avocado,Fruits & Vegetables,2,117
+C072,Neha Singh,Pune,INV-10426,2026-05-31,Brown Bread,Bakery,1,55
+C072,Neha Singh,Pune,INV-10426,2026-05-31,Bread,Bakery,2,45
+C072,Neha Singh,Pune,INV-10426,2026-05-31,Milk,Dairy,2,32
+C072,Neha Singh,Pune,INV-10427,2026-06-24,Butter,Dairy,2,60
+C072,Neha Singh,Pune,INV-10427,2026-06-24,Tea,Snacks & Beverages,2,136
+C072,Neha Singh,Pune,INV-10427,2026-06-24,Biscuits,Snacks & Beverages,1,34
+C072,Neha Singh,Pune,INV-10427,2026-06-24,Milk,Dairy,1,31
+C072,Neha Singh,Pune,INV-10427,2026-06-24,Fruit Juice,Snacks & Beverages,2,116
+C072,Neha Singh,Pune,INV-10428,2026-07-23,Atta (5kg),Staples,1,245
+C072,Neha Singh,Pune,INV-10428,2026-07-23,Eggs (12),Dairy,1,90
+C072,Neha Singh,Pune,INV-10428,2026-07-23,Bread,Bakery,1,46
+C072,Neha Singh,Pune,INV-10428,2026-07-23,Butter,Dairy,1,58
+C072,Neha Singh,Pune,INV-10429,2026-08-09,Toothpaste,Personal Care,2,95
+C072,Neha Singh,Pune,INV-10429,2026-08-09,Cookies,Bakery,2,91
+C072,Neha Singh,Pune,INV-10429,2026-08-09,Cooking Oil,Staples,2,199
+C072,Neha Singh,Pune,INV-10430,2026-08-26,Rice (5kg),Staples,1,402
+C072,Neha Singh,Pune,INV-10430,2026-08-26,Toor Dal,Staples,1,152
+C072,Neha Singh,Pune,INV-10430,2026-08-26,Apple,Fruits & Vegetables,1,160
+C072,Neha Singh,Pune,INV-10430,2026-08-26,Instant Noodles,Snacks & Beverages,2,30
+C072,Neha Singh,Pune,INV-10430,2026-08-26,Butter,Dairy,1,60
+C072,Neha Singh,Pune,INV-10431,2026-09-24,Biscuits,Snacks & Beverages,1,35
+C072,Neha Singh,Pune,INV-10431,2026-09-24,Tea,Snacks & Beverages,1,150
+C072,Neha Singh,Pune,INV-10431,2026-09-24,Milk,Dairy,2,33
+C072,Neha Singh,Pune,INV-10431,2026-09-24,Cookies,Bakery,2,95
+C072,Neha Singh,Pune,INV-10431,2026-09-24,Soft Drink,Snacks & Beverages,2,45
+C072,Neha Singh,Pune,INV-10431,2026-09-24,Chips,Snacks & Beverages,1,32
+C072,Neha Singh,Pune,INV-10432,2026-10-14,Onion,Fruits & Vegetables,1,38
+C072,Neha Singh,Pune,INV-10432,2026-10-14,Tomato,Fruits & Vegetables,2,36
+C072,Neha Singh,Pune,INV-10433,2026-11-01,Chips,Snacks & Beverages,2,28
+C072,Neha Singh,Pune,INV-10433,2026-11-01,Soft Drink,Snacks & Beverages,2,48
+C072,Neha Singh,Pune,INV-10434,2026-11-17,Buns,Bakery,2,39
+C072,Neha Singh,Pune,INV-10434,2026-11-17,Soft Drink,Snacks & Beverages,2,47
+C072,Neha Singh,Pune,INV-10434,2026-11-17,Tomato,Fruits & Vegetables,2,34
+C073,Aman Patel,Jaipur,INV-10435,2026-03-23,Atta (5kg),Staples,1,280
+C073,Aman Patel,Jaipur,INV-10435,2026-03-23,Tea,Snacks & Beverages,2,145
+C073,Aman Patel,Jaipur,INV-10435,2026-03-23,Biscuits,Snacks & Beverages,1,33
+C073,Aman Patel,Jaipur,INV-10436,2026-04-16,Brown Bread,Bakery,2,52
+C073,Aman Patel,Jaipur,INV-10436,2026-04-16,Oats,Staples,2,183
+C073,Aman Patel,Jaipur,INV-10436,2026-04-16,Greek Yogurt,Dairy,1,72
+C073,Aman Patel,Jaipur,INV-10436,2026-04-16,Chips,Snacks & Beverages,2,29
+C073,Aman Patel,Jaipur,INV-10437,2026-05-04,Spinach,Fruits & Vegetables,2,26
+C073,Aman Patel,Jaipur,INV-10437,2026-05-04,Coffee,Snacks & Beverages,1,237
+C073,Aman Patel,Jaipur,INV-10437,2026-05-04,Chocolate,Snacks & Beverages,2,80
+C073,Aman Patel,Jaipur,INV-10437,2026-05-04,Milk,Dairy,2,34
+C073,Aman Patel,Jaipur,INV-10437,2026-05-04,Fruit Juice,Snacks & Beverages,2,103
+C073,Aman Patel,Jaipur,INV-10438,2026-06-03,Chips,Snacks & Beverages,2,31
+C073,Aman Patel,Jaipur,INV-10438,2026-06-03,Soft Drink,Snacks & Beverages,1,46
+C073,Aman Patel,Jaipur,INV-10438,2026-06-03,Instant Noodles,Snacks & Beverages,2,27
+C073,Aman Patel,Jaipur,INV-10439,2026-06-18,Chips,Snacks & Beverages,2,32
+C073,Aman Patel,Jaipur,INV-10439,2026-06-18,Soft Drink,Snacks & Beverages,2,47
+C073,Aman Patel,Jaipur,INV-10439,2026-06-18,Instant Noodles,Snacks & Beverages,2,29
+C073,Aman Patel,Jaipur,INV-10439,2026-06-18,Chocolate,Snacks & Beverages,2,80
+C073,Aman Patel,Jaipur,INV-10439,2026-06-18,Cake Slice,Bakery,1,64
+C073,Aman Patel,Jaipur,INV-10440,2026-07-12,Tea,Snacks & Beverages,1,130
+C073,Aman Patel,Jaipur,INV-10440,2026-07-12,Biscuits,Snacks & Beverages,2,33
+C073,Aman Patel,Jaipur,INV-10440,2026-07-12,Chocolate,Snacks & Beverages,1,85
+C073,Aman Patel,Jaipur,INV-10440,2026-07-12,Pasta,Staples,1,101
+C073,Aman Patel,Jaipur,INV-10440,2026-07-12,Cheese,Dairy,1,122
+C073,Aman Patel,Jaipur,INV-10441,2026-08-06,Tea,Snacks & Beverages,2,150
+C073,Aman Patel,Jaipur,INV-10441,2026-08-06,Milk,Dairy,1,33
+C073,Aman Patel,Jaipur,INV-10441,2026-08-06,Bread,Bakery,1,44
+C073,Aman Patel,Jaipur,INV-10441,2026-08-06,Butter,Dairy,2,55
+C073,Aman Patel,Jaipur,INV-10441,2026-08-06,Biscuits,Snacks & Beverages,1,36
+C073,Aman Patel,Jaipur,INV-10442,2026-08-28,Rice (5kg),Staples,2,408
+C073,Aman Patel,Jaipur,INV-10442,2026-08-28,Chocolate,Snacks & Beverages,1,78
+C073,Aman Patel,Jaipur,INV-10443,2026-09-25,Coffee,Snacks & Beverages,1,236
+C073,Aman Patel,Jaipur,INV-10443,2026-09-25,Eggs (12),Dairy,1,78
+C073,Aman Patel,Jaipur,INV-10443,2026-09-25,Cookies,Bakery,1,90
+C073,Aman Patel,Jaipur,INV-10443,2026-09-25,Chocolate,Snacks & Beverages,2,77
+C073,Aman Patel,Jaipur,INV-10443,2026-09-25,Instant Noodles,Snacks & Beverages,2,26
+C073,Aman Patel,Jaipur,INV-10443,2026-09-25,Soft Drink,Snacks & Beverages,1,43
+C073,Aman Patel,Jaipur,INV-10444,2026-10-13,Milk,Dairy,1,30
+C073,Aman Patel,Jaipur,INV-10444,2026-10-13,Chips,Snacks & Beverages,1,29
+C073,Aman Patel,Jaipur,INV-10444,2026-10-13,Soft Drink,Snacks & Beverages,1,42
+C073,Aman Patel,Jaipur,INV-10444,2026-10-13,Tea,Snacks & Beverages,1,140
+C073,Aman Patel,Jaipur,INV-10444,2026-10-13,Biscuits,Snacks & Beverages,1,35
+C073,Aman Patel,Jaipur,INV-10445,2026-11-03,Rice (5kg),Staples,1,393
+C073,Aman Patel,Jaipur,INV-10445,2026-11-03,Toor Dal,Staples,1,149
+C073,Aman Patel,Jaipur,INV-10446,2026-11-21,Tea,Snacks & Beverages,1,143
+C073,Aman Patel,Jaipur,INV-10446,2026-11-21,Biscuits,Snacks & Beverages,1,35
+C073,Aman Patel,Jaipur,INV-10446,2026-11-21,Milk,Dairy,1,30
+C074,Manav Singh,Lucknow,INV-10447,2026-05-25,Coffee,Snacks & Beverages,3,212
+C074,Manav Singh,Lucknow,INV-10447,2026-05-25,Cookies,Bakery,1,92
+C075,Kabir Kapoor,Lucknow,INV-10448,2026-01-04,Curd,Dairy,1,34
+C075,Kabir Kapoor,Lucknow,INV-10448,2026-01-04,Conditioner,Personal Care,1,201
+C075,Kabir Kapoor,Lucknow,INV-10448,2026-01-04,Potato,Fruits & Vegetables,2,28
+C075,Kabir Kapoor,Lucknow,INV-10448,2026-01-04,Onion,Fruits & Vegetables,2,39
+C076,Aditi Kapoor,Lucknow,INV-10449,2026-03-09,Namkeen,Snacks & Beverages,3,53
+C076,Aditi Kapoor,Lucknow,INV-10449,2026-03-09,Coffee,Snacks & Beverages,1,226
+C076,Aditi Kapoor,Lucknow,INV-10449,2026-03-09,Pasta Sauce,Staples,3,139
+C076,Aditi Kapoor,Lucknow,INV-10450,2026-06-22,Chips,Snacks & Beverages,1,31
+C076,Aditi Kapoor,Lucknow,INV-10450,2026-06-22,Soft Drink,Snacks & Beverages,3,43
+C076,Aditi Kapoor,Lucknow,INV-10450,2026-06-22,Toothpaste,Personal Care,1,97
+C077,Aditi Das,Bengaluru,INV-10451,2025-12-26,Tomato,Fruits & Vegetables,3,37
+C077,Aditi Das,Bengaluru,INV-10451,2025-12-26,Onion,Fruits & Vegetables,1,40
+C077,Aditi Das,Bengaluru,INV-10451,2025-12-26,Fruit Juice,Snacks & Beverages,3,103
+C077,Aditi Das,Bengaluru,INV-10451,2025-12-26,Avocado,Fruits & Vegetables,1,120
+C077,Aditi Das,Bengaluru,INV-10451,2025-12-26,Greek Yogurt,Dairy,3,73
+C077,Aditi Das,Bengaluru,INV-10451,2025-12-26,Oats,Staples,1,173
+C077,Aditi Das,Bengaluru,INV-10452,2026-02-15,Greek Yogurt,Dairy,1,76
+C077,Aditi Das,Bengaluru,INV-10452,2026-02-15,Oats,Staples,1,174
+C077,Aditi Das,Bengaluru,INV-10452,2026-02-15,Banana,Fruits & Vegetables,1,51
+C077,Aditi Das,Bengaluru,INV-10453,2026-04-13,Eggs (12),Dairy,3,84
+C077,Aditi Das,Bengaluru,INV-10453,2026-04-13,Oats,Staples,3,193
+C077,Aditi Das,Bengaluru,INV-10453,2026-04-13,Avocado,Fruits & Vegetables,3,112
+C078,Rahul Patel,Jaipur,INV-10454,2026-10-28,Chips,Snacks & Beverages,1,30
+C078,Rahul Patel,Jaipur,INV-10454,2026-10-28,Soft Drink,Snacks & Beverages,3,46
+C078,Rahul Patel,Jaipur,INV-10455,2026-11-10,Chips,Snacks & Beverages,1,31
+C078,Rahul Patel,Jaipur,INV-10455,2026-11-10,Fruit Juice,Snacks & Beverages,3,117
+C078,Rahul Patel,Jaipur,INV-10455,2026-11-10,Paneer,Dairy,1,93
+C079,Manav Reddy,Lucknow,INV-10456,2026-02-20,Biscuits,Snacks & Beverages,1,35
+C079,Manav Reddy,Lucknow,INV-10456,2026-02-20,Tea,Snacks & Beverages,1,150
+C079,Manav Reddy,Lucknow,INV-10456,2026-02-20,Spinach,Fruits & Vegetables,2,26
+C079,Manav Reddy,Lucknow,INV-10456,2026-02-20,Instant Noodles,Snacks & Beverages,2,30
+C079,Manav Reddy,Lucknow,INV-10457,2026-03-14,Biscuits,Snacks & Beverages,1,36
+C079,Manav Reddy,Lucknow,INV-10457,2026-03-14,Chocolate,Snacks & Beverages,2,79
+C079,Manav Reddy,Lucknow,INV-10457,2026-03-14,Milk,Dairy,2,30
+C079,Manav Reddy,Lucknow,INV-10457,2026-03-14,Chips,Snacks & Beverages,1,28
+C079,Manav Reddy,Lucknow,INV-10458,2026-04-09,Cookies,Bakery,2,84
+C079,Manav Reddy,Lucknow,INV-10458,2026-04-09,Onion,Fruits & Vegetables,2,42
+C079,Manav Reddy,Lucknow,INV-10458,2026-04-09,Potato,Fruits & Vegetables,1,29
+C079,Manav Reddy,Lucknow,INV-10458,2026-04-09,Namkeen,Snacks & Beverages,1,59
+C079,Manav Reddy,Lucknow,INV-10458,2026-04-09,Chips,Snacks & Beverages,1,32
+C079,Manav Reddy,Lucknow,INV-10458,2026-04-09,Soft Drink,Snacks & Beverages,1,45
+C079,Manav Reddy,Lucknow,INV-10459,2026-04-30,Pasta Sauce,Staples,1,154
+C079,Manav Reddy,Lucknow,INV-10459,2026-04-30,Pasta,Staples,1,102
+C079,Manav Reddy,Lucknow,INV-10459,2026-04-30,Cheese,Dairy,1,124
+C079,Manav Reddy,Lucknow,INV-10460,2026-05-17,Onion,Fruits & Vegetables,2,41
+C079,Manav Reddy,Lucknow,INV-10460,2026-05-17,Tomato,Fruits & Vegetables,1,37
+C079,Manav Reddy,Lucknow,INV-10460,2026-05-17,Potato,Fruits & Vegetables,1,28
+C079,Manav Reddy,Lucknow,INV-10461,2026-06-15,Oats,Staples,2,176
+C079,Manav Reddy,Lucknow,INV-10461,2026-06-15,Banana,Fruits & Vegetables,1,49
+C079,Manav Reddy,Lucknow,INV-10461,2026-06-15,Paneer,Dairy,2,85
+C079,Manav Reddy,Lucknow,INV-10461,2026-06-15,Tea,Snacks & Beverages,1,146
+C079,Manav Reddy,Lucknow,INV-10461,2026-06-15,Milk,Dairy,1,30
+C079,Manav Reddy,Lucknow,INV-10462,2026-07-01,Namkeen,Snacks & Beverages,2,54
+C079,Manav Reddy,Lucknow,INV-10462,2026-07-01,Fruit Juice,Snacks & Beverages,1,113
+C079,Manav Reddy,Lucknow,INV-10462,2026-07-01,Bread,Bakery,1,48
+C079,Manav Reddy,Lucknow,INV-10463,2026-07-17,Spinach,Fruits & Vegetables,2,25
+C079,Manav Reddy,Lucknow,INV-10463,2026-07-17,Tea,Snacks & Beverages,2,149
+C079,Manav Reddy,Lucknow,INV-10464,2026-08-14,Coffee,Snacks & Beverages,1,213
+C079,Manav Reddy,Lucknow,INV-10464,2026-08-14,Chips,Snacks & Beverages,2,29
+C079,Manav Reddy,Lucknow,INV-10465,2026-09-13,Chips,Snacks & Beverages,2,29
+C079,Manav Reddy,Lucknow,INV-10465,2026-09-13,Soft Drink,Snacks & Beverages,2,45
+C079,Manav Reddy,Lucknow,INV-10465,2026-09-13,Instant Noodles,Snacks & Beverages,2,27
+C079,Manav Reddy,Lucknow,INV-10465,2026-09-13,Pasta Sauce,Staples,2,149
+C079,Manav Reddy,Lucknow,INV-10465,2026-09-13,Cheese,Dairy,1,117
+C079,Manav Reddy,Lucknow,INV-10466,2026-10-06,Chips,Snacks & Beverages,2,29
+C079,Manav Reddy,Lucknow,INV-10466,2026-10-06,Toor Dal,Staples,1,164
+C079,Manav Reddy,Lucknow,INV-10466,2026-10-06,Coffee,Snacks & Beverages,2,219
+C079,Manav Reddy,Lucknow,INV-10467,2026-10-23,Coffee,Snacks & Beverages,2,237
+C079,Manav Reddy,Lucknow,INV-10467,2026-10-23,Namkeen,Snacks & Beverages,1,57
+C079,Manav Reddy,Lucknow,INV-10468,2026-11-11,Butter,Dairy,2,57
+C079,Manav Reddy,Lucknow,INV-10468,2026-11-11,Milk,Dairy,1,30
+C079,Manav Reddy,Lucknow,INV-10468,2026-11-11,Fruit Juice,Snacks & Beverages,1,110
+C079,Manav Reddy,Lucknow,INV-10468,2026-11-11,Namkeen,Snacks & Beverages,1,55
+C080,Kavya Bose,Pune,INV-10469,2026-05-21,Avocado,Fruits & Vegetables,1,121
+C080,Kavya Bose,Pune,INV-10469,2026-05-21,Tomato,Fruits & Vegetables,2,35
+C080,Kavya Bose,Pune,INV-10469,2026-05-21,Paneer,Dairy,2,87
+C081,Priya Das,Mumbai,INV-10470,2026-03-11,Bread,Bakery,2,46
+C081,Priya Das,Mumbai,INV-10470,2026-03-11,Milk,Dairy,1,31
+C081,Priya Das,Mumbai,INV-10470,2026-03-11,Butter,Dairy,1,60
+C082,Kabir Mishra,Jaipur,INV-10471,2025-12-30,Biscuits,Snacks & Beverages,1,33
+C082,Kabir Mishra,Jaipur,INV-10471,2025-12-30,Soap,Personal Care,1,46
+C083,Vikram Mishra,Lucknow,INV-10472,2026-02-11,Sugar,Staples,1,51
+C083,Vikram Mishra,Lucknow,INV-10472,2026-02-11,Toothpaste,Personal Care,1,96
+C083,Vikram Mishra,Lucknow,INV-10472,2026-02-11,Soft Drink,Snacks & Beverages,1,46
+C084,Harsh Nair,Mumbai,INV-10473,2026-02-09,Soap,Personal Care,3,48
+C084,Harsh Nair,Mumbai,INV-10473,2026-02-09,Oats,Staples,1,189
+C084,Harsh Nair,Mumbai,INV-10473,2026-02-09,Curd,Dairy,3,35
+C084,Harsh Nair,Mumbai,INV-10473,2026-02-09,Onion,Fruits & Vegetables,1,42
+C084,Harsh Nair,Mumbai,INV-10473,2026-02-09,Potato,Fruits & Vegetables,1,28
+C084,Harsh Nair,Mumbai,INV-10474,2026-03-01,Banana,Fruits & Vegetables,3,47
+C084,Harsh Nair,Mumbai,INV-10474,2026-03-01,Curd,Dairy,1,37
+C084,Harsh Nair,Mumbai,INV-10474,2026-03-01,Apple,Fruits & Vegetables,1,155
+C084,Harsh Nair,Mumbai,INV-10475,2026-03-30,Chips,Snacks & Beverages,3,31
+C084,Harsh Nair,Mumbai,INV-10475,2026-03-30,Tomato,Fruits & Vegetables,3,35
+C084,Harsh Nair,Mumbai,INV-10475,2026-03-30,Onion,Fruits & Vegetables,1,42
+C084,Harsh Nair,Mumbai,INV-10475,2026-03-30,Potato,Fruits & Vegetables,3,28
+C084,Harsh Nair,Mumbai,INV-10476,2026-04-27,Eggs (12),Dairy,3,88
+C084,Harsh Nair,Mumbai,INV-10476,2026-04-27,Pasta Sauce,Staples,1,158
+C084,Harsh Nair,Mumbai,INV-10476,2026-04-27,Cheese,Dairy,1,128
+C084,Harsh Nair,Mumbai,INV-10477,2026-05-28,Cooking Oil,Staples,1,175
+C084,Harsh Nair,Mumbai,INV-10477,2026-05-28,Spinach,Fruits & Vegetables,3,23
+C084,Harsh Nair,Mumbai,INV-10477,2026-05-28,Banana,Fruits & Vegetables,3,46
+C084,Harsh Nair,Mumbai,INV-10477,2026-05-28,Toothpaste,Personal Care,3,102
+C084,Harsh Nair,Mumbai,INV-10478,2026-06-11,Curd,Dairy,3,36
+C084,Harsh Nair,Mumbai,INV-10478,2026-06-11,Avocado,Fruits & Vegetables,3,117
+C084,Harsh Nair,Mumbai,INV-10479,2026-06-27,Paneer,Dairy,1,85
+C084,Harsh Nair,Mumbai,INV-10479,2026-06-27,Butter,Dairy,1,62
+C084,Harsh Nair,Mumbai,INV-10480,2026-07-27,Conditioner,Personal Care,1,216
+C084,Harsh Nair,Mumbai,INV-10480,2026-07-27,Avocado,Fruits & Vegetables,3,118
+C085,Kavya Singh,Jaipur,INV-10481,2026-01-09,Potato,Fruits & Vegetables,2,28
+C085,Kavya Singh,Jaipur,INV-10481,2026-01-09,Atta (5kg),Staples,2,244
+C085,Kavya Singh,Jaipur,INV-10481,2026-01-09,Spinach,Fruits & Vegetables,4,26
+C085,Kavya Singh,Jaipur,INV-10482,2026-02-08,Rice (5kg),Staples,4,371
+C085,Kavya Singh,Jaipur,INV-10482,2026-02-08,Toor Dal,Staples,2,160
+C085,Kavya Singh,Jaipur,INV-10482,2026-02-08,Spinach,Fruits & Vegetables,2,24
+C085,Kavya Singh,Jaipur,INV-10483,2026-02-28,Toor Dal,Staples,4,172
+C085,Kavya Singh,Jaipur,INV-10483,2026-02-28,Tea,Snacks & Beverages,4,147
+C085,Kavya Singh,Jaipur,INV-10483,2026-02-28,Biscuits,Snacks & Beverages,2,37
+C085,Kavya Singh,Jaipur,INV-10484,2026-03-24,Conditioner,Personal Care,2,211
+C085,Kavya Singh,Jaipur,INV-10484,2026-03-24,Atta (5kg),Staples,4,267
+C085,Kavya Singh,Jaipur,INV-10484,2026-03-24,Namkeen,Snacks & Beverages,2,59
+C085,Kavya Singh,Jaipur,INV-10484,2026-03-24,Cooking Oil,Staples,4,181
+C085,Kavya Singh,Jaipur,INV-10485,2026-04-22,Conditioner,Personal Care,2,201
+C085,Kavya Singh,Jaipur,INV-10485,2026-04-22,Eggs (12),Dairy,4,82
+C085,Kavya Singh,Jaipur,INV-10485,2026-04-22,Apple,Fruits & Vegetables,4,147
+C085,Kavya Singh,Jaipur,INV-10485,2026-04-22,Chips,Snacks & Beverages,2,32
+C085,Kavya Singh,Jaipur,INV-10485,2026-04-22,Milk,Dairy,2,34
+C085,Kavya Singh,Jaipur,INV-10486,2026-05-08,Greek Yogurt,Dairy,4,71
+C085,Kavya Singh,Jaipur,INV-10486,2026-05-08,Curd,Dairy,4,35
+C085,Kavya Singh,Jaipur,INV-10486,2026-05-08,Atta (5kg),Staples,2,251
+C085,Kavya Singh,Jaipur,INV-10487,2026-06-05,Spinach,Fruits & Vegetables,4,24
+C085,Kavya Singh,Jaipur,INV-10487,2026-06-05,Namkeen,Snacks & Beverages,4,58
+C085,Kavya Singh,Jaipur,INV-10487,2026-06-05,Pasta Sauce,Staples,4,147
+C085,Kavya Singh,Jaipur,INV-10487,2026-06-05,Butter,Dairy,4,57
+C085,Kavya Singh,Jaipur,INV-10488,2026-06-20,Cookies,Bakery,4,96
+C085,Kavya Singh,Jaipur,INV-10488,2026-06-20,Banana,Fruits & Vegetables,4,53
+C085,Kavya Singh,Jaipur,INV-10488,2026-06-20,Atta (5kg),Staples,4,269
+C085,Kavya Singh,Jaipur,INV-10488,2026-06-20,Rice (5kg),Staples,4,392
+C085,Kavya Singh,Jaipur,INV-10488,2026-06-20,Toor Dal,Staples,2,152
+C085,Kavya Singh,Jaipur,INV-10489,2026-07-06,Atta (5kg),Staples,4,259
+C085,Kavya Singh,Jaipur,INV-10489,2026-07-06,Sugar,Staples,2,45
+C085,Kavya Singh,Jaipur,INV-10489,2026-07-06,Avocado,Fruits & Vegetables,2,117
+C085,Kavya Singh,Jaipur,INV-10489,2026-07-06,Pasta Sauce,Staples,2,157
+C085,Kavya Singh,Jaipur,INV-10489,2026-07-06,Pasta,Staples,4,98
+C085,Kavya Singh,Jaipur,INV-10489,2026-07-06,Cheese,Dairy,2,120
+C085,Kavya Singh,Jaipur,INV-10490,2026-07-25,Sugar,Staples,4,50
+C085,Kavya Singh,Jaipur,INV-10490,2026-07-25,Atta (5kg),Staples,4,270
+C085,Kavya Singh,Jaipur,INV-10490,2026-07-25,Greek Yogurt,Dairy,2,73
+C085,Kavya Singh,Jaipur,INV-10491,2026-08-08,Atta (5kg),Staples,2,273
+C085,Kavya Singh,Jaipur,INV-10491,2026-08-08,Toor Dal,Staples,4,162
+C085,Kavya Singh,Jaipur,INV-10491,2026-08-08,Potato,Fruits & Vegetables,2,30
+C085,Kavya Singh,Jaipur,INV-10491,2026-08-08,Shampoo,Personal Care,4,186
+C085,Kavya Singh,Jaipur,INV-10491,2026-08-08,Conditioner,Personal Care,2,203
+C085,Kavya Singh,Jaipur,INV-10492,2026-08-25,Rice (5kg),Staples,4,407
+C085,Kavya Singh,Jaipur,INV-10492,2026-08-25,Toor Dal,Staples,2,159
+C085,Kavya Singh,Jaipur,INV-10492,2026-08-25,Oats,Staples,2,169
+C085,Kavya Singh,Jaipur,INV-10492,2026-08-25,Greek Yogurt,Dairy,4,71
+C085,Kavya Singh,Jaipur,INV-10493,2026-09-08,Cookies,Bakery,4,83
+C085,Kavya Singh,Jaipur,INV-10493,2026-09-08,Toothpaste,Personal Care,4,100
+C085,Kavya Singh,Jaipur,INV-10493,2026-09-08,Rice (5kg),Staples,4,390
+C085,Kavya Singh,Jaipur,INV-10493,2026-09-08,Toor Dal,Staples,2,166
+C085,Kavya Singh,Jaipur,INV-10494,2026-09-23,Cookies,Bakery,2,84
+C085,Kavya Singh,Jaipur,INV-10494,2026-09-23,Apple,Fruits & Vegetables,4,152
+C085,Kavya Singh,Jaipur,INV-10495,2026-10-08,Sugar,Staples,2,49
+C085,Kavya Singh,Jaipur,INV-10495,2026-10-08,Potato,Fruits & Vegetables,4,30
+C085,Kavya Singh,Jaipur,INV-10495,2026-10-08,Milk,Dairy,2,32
+C085,Kavya Singh,Jaipur,INV-10495,2026-10-08,Tea,Snacks & Beverages,4,140
+C085,Kavya Singh,Jaipur,INV-10495,2026-10-08,Biscuits,Snacks & Beverages,2,33
+C085,Kavya Singh,Jaipur,INV-10496,2026-11-07,Atta (5kg),Staples,2,246
+C085,Kavya Singh,Jaipur,INV-10496,2026-11-07,Pasta Sauce,Staples,2,149
+C085,Kavya Singh,Jaipur,INV-10496,2026-11-07,Pasta,Staples,4,91
+C085,Kavya Singh,Jaipur,INV-10497,2026-11-25,Butter,Dairy,4,54
+C085,Kavya Singh,Jaipur,INV-10497,2026-11-25,Tomato,Fruits & Vegetables,4,35
+C086,Arjun Gupta,Lucknow,INV-10498,2026-01-19,Buns,Bakery,3,42
+C086,Arjun Gupta,Lucknow,INV-10498,2026-01-19,Paneer,Dairy,1,92
+C086,Arjun Gupta,Lucknow,INV-10499,2026-04-19,Instant Noodles,Snacks & Beverages,1,29
+C086,Arjun Gupta,Lucknow,INV-10499,2026-04-19,Chocolate,Snacks & Beverages,1,83
+C087,Neha Sharma,Hyderabad,INV-10500,2026-02-07,Butter,Dairy,2,58
+C087,Neha Sharma,Hyderabad,INV-10500,2026-02-07,Avocado,Fruits & Vegetables,1,113
+C087,Neha Sharma,Hyderabad,INV-10500,2026-02-07,Pasta,Staples,2,98
+C087,Neha Sharma,Hyderabad,INV-10500,2026-02-07,Pasta Sauce,Staples,1,160
+C087,Neha Sharma,Hyderabad,INV-10500,2026-02-07,Cheese,Dairy,2,127
+C087,Neha Sharma,Hyderabad,INV-10501,2026-03-06,Avocado,Fruits & Vegetables,2,124
+C087,Neha Sharma,Hyderabad,INV-10501,2026-03-06,Cheese,Dairy,2,127
+C087,Neha Sharma,Hyderabad,INV-10501,2026-03-06,Pasta,Staples,1,90
+C087,Neha Sharma,Hyderabad,INV-10501,2026-03-06,Pasta Sauce,Staples,1,143
+C087,Neha Sharma,Hyderabad,INV-10502,2026-03-26,Coffee,Snacks & Beverages,2,232
+C087,Neha Sharma,Hyderabad,INV-10502,2026-03-26,Brown Bread,Bakery,2,58
+C087,Neha Sharma,Hyderabad,INV-10503,2026-04-16,Chocolate,Snacks & Beverages,2,79
+C087,Neha Sharma,Hyderabad,INV-10503,2026-04-16,Cheese,Dairy,1,121
+C087,Neha Sharma,Hyderabad,INV-10504,2026-05-12,Instant Noodles,Snacks & Beverages,1,27
+C087,Neha Sharma,Hyderabad,INV-10504,2026-05-12,Soft Drink,Snacks & Beverages,1,47
+C087,Neha Sharma,Hyderabad,INV-10505,2026-06-09,Milk,Dairy,1,32
+C087,Neha Sharma,Hyderabad,INV-10505,2026-06-09,Namkeen,Snacks & Beverages,1,55
+C088,Priya Joshi,Jaipur,INV-10506,2026-01-23,Curd,Dairy,2,35
+C088,Priya Joshi,Jaipur,INV-10506,2026-01-23,Potato,Fruits & Vegetables,1,30
+C088,Priya Joshi,Jaipur,INV-10506,2026-01-23,Onion,Fruits & Vegetables,2,37
+C088,Priya Joshi,Jaipur,INV-10506,2026-01-23,Greek Yogurt,Dairy,1,66
+C089,Nikhil Mehta,Bengaluru,INV-10507,2026-03-05,Cooking Oil,Staples,3,185
+C089,Nikhil Mehta,Bengaluru,INV-10507,2026-03-05,Chips,Snacks & Beverages,1,32
+C089,Nikhil Mehta,Bengaluru,INV-10507,2026-03-05,Pasta Sauce,Staples,3,156
+C089,Nikhil Mehta,Bengaluru,INV-10507,2026-03-05,Banana,Fruits & Vegetables,1,51
+C089,Nikhil Mehta,Bengaluru,INV-10507,2026-03-05,Soap,Personal Care,1,45
+C089,Nikhil Mehta,Bengaluru,INV-10508,2026-04-02,Cheese,Dairy,3,114
+C089,Nikhil Mehta,Bengaluru,INV-10508,2026-04-02,Pasta,Staples,1,93
+C089,Nikhil Mehta,Bengaluru,INV-10508,2026-04-02,Pasta Sauce,Staples,1,160
+C089,Nikhil Mehta,Bengaluru,INV-10508,2026-04-02,Banana,Fruits & Vegetables,1,49
+C089,Nikhil Mehta,Bengaluru,INV-10509,2026-04-25,Avocado,Fruits & Vegetables,1,112
+C089,Nikhil Mehta,Bengaluru,INV-10509,2026-04-25,Banana,Fruits & Vegetables,1,47
+C089,Nikhil Mehta,Bengaluru,INV-10509,2026-04-25,Oats,Staples,3,188
+C089,Nikhil Mehta,Bengaluru,INV-10509,2026-04-25,Curd,Dairy,1,34
+C089,Nikhil Mehta,Bengaluru,INV-10510,2026-05-18,Fruit Juice,Snacks & Beverages,3,111
+C089,Nikhil Mehta,Bengaluru,INV-10510,2026-05-18,Apple,Fruits & Vegetables,1,168
+C089,Nikhil Mehta,Bengaluru,INV-10510,2026-05-18,Onion,Fruits & Vegetables,3,38
+C089,Nikhil Mehta,Bengaluru,INV-10510,2026-05-18,Tomato,Fruits & Vegetables,1,35
+C089,Nikhil Mehta,Bengaluru,INV-10511,2026-06-05,Cake Slice,Bakery,3,62
+C089,Nikhil Mehta,Bengaluru,INV-10511,2026-06-05,Tomato,Fruits & Vegetables,3,35
+C089,Nikhil Mehta,Bengaluru,INV-10512,2026-06-29,Tomato,Fruits & Vegetables,3,34
+C089,Nikhil Mehta,Bengaluru,INV-10512,2026-06-29,Avocado,Fruits & Vegetables,1,125
+C089,Nikhil Mehta,Bengaluru,INV-10512,2026-06-29,Cake Slice,Bakery,3,62
+C089,Nikhil Mehta,Bengaluru,INV-10512,2026-06-29,Onion,Fruits & Vegetables,1,38
+C089,Nikhil Mehta,Bengaluru,INV-10513,2026-07-27,Greek Yogurt,Dairy,1,69
+C089,Nikhil Mehta,Bengaluru,INV-10513,2026-07-27,Potato,Fruits & Vegetables,3,31
+C089,Nikhil Mehta,Bengaluru,INV-10514,2026-08-23,Onion,Fruits & Vegetables,1,40
+C089,Nikhil Mehta,Bengaluru,INV-10514,2026-08-23,Tomato,Fruits & Vegetables,3,36
+C089,Nikhil Mehta,Bengaluru,INV-10514,2026-08-23,Soap,Personal Care,3,42
+C089,Nikhil Mehta,Bengaluru,INV-10515,2026-09-19,Cheese,Dairy,3,115
+C089,Nikhil Mehta,Bengaluru,INV-10515,2026-09-19,Curd,Dairy,3,34
+C089,Nikhil Mehta,Bengaluru,INV-10515,2026-09-19,Tomato,Fruits & Vegetables,1,37
+C089,Nikhil Mehta,Bengaluru,INV-10515,2026-09-19,Onion,Fruits & Vegetables,1,43
+C089,Nikhil Mehta,Bengaluru,INV-10515,2026-09-19,Potato,Fruits & Vegetables,1,31
+C089,Nikhil Mehta,Bengaluru,INV-10516,2026-10-18,Cooking Oil,Staples,1,186
+C089,Nikhil Mehta,Bengaluru,INV-10516,2026-10-18,Sugar,Staples,3,50
+C089,Nikhil Mehta,Bengaluru,INV-10516,2026-10-18,Pasta Sauce,Staples,3,150
+C089,Nikhil Mehta,Bengaluru,INV-10516,2026-10-18,Apple,Fruits & Vegetables,3,161
+C089,Nikhil Mehta,Bengaluru,INV-10517,2026-11-03,Pasta Sauce,Staples,3,153
+C089,Nikhil Mehta,Bengaluru,INV-10517,2026-11-03,Cake Slice,Bakery,3,62
+C089,Nikhil Mehta,Bengaluru,INV-10517,2026-11-03,Spinach,Fruits & Vegetables,3,26
+C090,Riya Patel,Mumbai,INV-10518,2025-12-14,Shampoo,Personal Care,1,197
+C090,Riya Patel,Mumbai,INV-10518,2025-12-14,Banana,Fruits & Vegetables,1,49
+C090,Riya Patel,Mumbai,INV-10519,2025-12-30,Rice (5kg),Staples,2,394
+C090,Riya Patel,Mumbai,INV-10519,2025-12-30,Toor Dal,Staples,1,159
+C090,Riya Patel,Mumbai,INV-10519,2025-12-30,Spinach,Fruits & Vegetables,1,26
+C090,Riya Patel,Mumbai,INV-10520,2026-01-17,Onion,Fruits & Vegetables,1,40
+C090,Riya Patel,Mumbai,INV-10520,2026-01-17,Potato,Fruits & Vegetables,1,31
+C090,Riya Patel,Mumbai,INV-10520,2026-01-17,Biscuits,Snacks & Beverages,1,34
+C090,Riya Patel,Mumbai,INV-10520,2026-01-17,Banana,Fruits & Vegetables,2,46
+C090,Riya Patel,Mumbai,INV-10521,2026-02-15,Banana,Fruits & Vegetables,1,47
+C090,Riya Patel,Mumbai,INV-10521,2026-02-15,Oats,Staples,1,191
+C090,Riya Patel,Mumbai,INV-10521,2026-02-15,Milk,Dairy,2,32
+C090,Riya Patel,Mumbai,INV-10521,2026-02-15,Bread,Bakery,1,48
+C090,Riya Patel,Mumbai,INV-10521,2026-02-15,Butter,Dairy,1,58
+C090,Riya Patel,Mumbai,INV-10521,2026-02-15,Tea,Snacks & Beverages,1,131
+C090,Riya Patel,Mumbai,INV-10522,2026-03-10,Cheese,Dairy,1,112
+C090,Riya Patel,Mumbai,INV-10522,2026-03-10,Butter,Dairy,1,60
+C090,Riya Patel,Mumbai,INV-10522,2026-03-10,Pasta,Staples,2,93
+C090,Riya Patel,Mumbai,INV-10522,2026-03-10,Pasta Sauce,Staples,1,147
+C090,Riya Patel,Mumbai,INV-10522,2026-03-10,Avocado,Fruits & Vegetables,1,118
+C090,Riya Patel,Mumbai,INV-10523,2026-03-28,Buns,Bakery,1,39
+C090,Riya Patel,Mumbai,INV-10523,2026-03-28,Milk,Dairy,1,30
+C090,Riya Patel,Mumbai,INV-10523,2026-03-28,Tomato,Fruits & Vegetables,2,35
+C090,Riya Patel,Mumbai,INV-10523,2026-03-28,Onion,Fruits & Vegetables,2,38
+C090,Riya Patel,Mumbai,INV-10524,2026-04-26,Chocolate,Snacks & Beverages,2,83
+C090,Riya Patel,Mumbai,INV-10524,2026-04-26,Biscuits,Snacks & Beverages,1,34
+C090,Riya Patel,Mumbai,INV-10525,2026-05-20,Cake Slice,Bakery,1,62
+C090,Riya Patel,Mumbai,INV-10525,2026-05-20,Toor Dal,Staples,1,171
+C090,Riya Patel,Mumbai,INV-10525,2026-05-20,Milk,Dairy,1,32
+C090,Riya Patel,Mumbai,INV-10525,2026-05-20,Bread,Bakery,1,44
+C090,Riya Patel,Mumbai,INV-10525,2026-05-20,Butter,Dairy,1,62
+C090,Riya Patel,Mumbai,INV-10525,2026-05-20,Tea,Snacks & Beverages,1,129
+C091,Aditi Gupta,Mumbai,INV-10526,2026-02-24,Soft Drink,Snacks & Beverages,1,42
+C091,Aditi Gupta,Mumbai,INV-10526,2026-02-24,Avocado,Fruits & Vegetables,2,127
+C091,Aditi Gupta,Mumbai,INV-10526,2026-02-24,Brown Bread,Bakery,2,52
+C091,Aditi Gupta,Mumbai,INV-10526,2026-02-24,Instant Noodles,Snacks & Beverages,1,26
+C092,Priya Joshi,Hyderabad,INV-10527,2025-12-21,Banana,Fruits & Vegetables,2,50
+C092,Priya Joshi,Hyderabad,INV-10527,2025-12-21,Oats,Staples,2,192
+C092,Priya Joshi,Hyderabad,INV-10527,2025-12-21,Potato,Fruits & Vegetables,4,31
+C092,Priya Joshi,Hyderabad,INV-10527,2025-12-21,Fruit Juice,Snacks & Beverages,2,118
+C092,Priya Joshi,Hyderabad,INV-10528,2026-01-13,Butter,Dairy,2,55
+C092,Priya Joshi,Hyderabad,INV-10528,2026-01-13,Pasta,Staples,2,93
+C092,Priya Joshi,Hyderabad,INV-10528,2026-01-13,Pasta Sauce,Staples,2,151
+C092,Priya Joshi,Hyderabad,INV-10528,2026-01-13,Cheese,Dairy,2,123
+C092,Priya Joshi,Hyderabad,INV-10529,2026-01-27,Atta (5kg),Staples,4,281
+C092,Priya Joshi,Hyderabad,INV-10529,2026-01-27,Paneer,Dairy,2,84
+C092,Priya Joshi,Hyderabad,INV-10529,2026-01-27,Butter,Dairy,4,57
+C092,Priya Joshi,Hyderabad,INV-10529,2026-01-27,Tomato,Fruits & Vegetables,4,34
+C092,Priya Joshi,Hyderabad,INV-10530,2026-02-15,Brown Bread,Bakery,2,59
+C092,Priya Joshi,Hyderabad,INV-10530,2026-02-15,Tomato,Fruits & Vegetables,2,37
+C092,Priya Joshi,Hyderabad,INV-10530,2026-02-15,Cooking Oil,Staples,4,177
+C092,Priya Joshi,Hyderabad,INV-10530,2026-02-15,Butter,Dairy,4,58
+C092,Priya Joshi,Hyderabad,INV-10530,2026-02-15,Paneer,Dairy,2,96
+C092,Priya Joshi,Hyderabad,INV-10531,2026-03-12,Apple,Fruits & Vegetables,2,158
+C092,Priya Joshi,Hyderabad,INV-10531,2026-03-12,Rice (5kg),Staples,4,367
+C092,Priya Joshi,Hyderabad,INV-10531,2026-03-12,Toor Dal,Staples,4,150
+C092,Priya Joshi,Hyderabad,INV-10532,2026-04-07,Fruit Juice,Snacks & Beverages,4,115
+C092,Priya Joshi,Hyderabad,INV-10532,2026-04-07,Potato,Fruits & Vegetables,4,29
+C092,Priya Joshi,Hyderabad,INV-10533,2026-05-06,Tomato,Fruits & Vegetables,4,35
+C092,Priya Joshi,Hyderabad,INV-10533,2026-05-06,Avocado,Fruits & Vegetables,4,128
+C092,Priya Joshi,Hyderabad,INV-10534,2026-06-02,Onion,Fruits & Vegetables,2,42
+C092,Priya Joshi,Hyderabad,INV-10534,2026-06-02,Tomato,Fruits & Vegetables,2,38
+C092,Priya Joshi,Hyderabad,INV-10534,2026-06-02,Potato,Fruits & Vegetables,2,28
+C092,Priya Joshi,Hyderabad,INV-10535,2026-06-29,Shampoo,Personal Care,2,187
+C092,Priya Joshi,Hyderabad,INV-10535,2026-06-29,Tomato,Fruits & Vegetables,4,34
+C092,Priya Joshi,Hyderabad,INV-10535,2026-06-29,Butter,Dairy,4,58
+C092,Priya Joshi,Hyderabad,INV-10535,2026-06-29,Tea,Snacks & Beverages,4,147
+C092,Priya Joshi,Hyderabad,INV-10535,2026-06-29,Milk,Dairy,2,32
+C092,Priya Joshi,Hyderabad,INV-10536,2026-07-19,Coffee,Snacks & Beverages,4,214
+C092,Priya Joshi,Hyderabad,INV-10536,2026-07-19,Brown Bread,Bakery,4,55
+C092,Priya Joshi,Hyderabad,INV-10537,2026-08-06,Milk,Dairy,4,32
+C092,Priya Joshi,Hyderabad,INV-10537,2026-08-06,Apple,Fruits & Vegetables,4,153
+C092,Priya Joshi,Hyderabad,INV-10538,2026-08-29,Soft Drink,Snacks & Beverages,2,49
+C092,Priya Joshi,Hyderabad,INV-10538,2026-08-29,Spinach,Fruits & Vegetables,4,26
+C092,Priya Joshi,Hyderabad,INV-10538,2026-08-29,Butter,Dairy,4,58
+C092,Priya Joshi,Hyderabad,INV-10539,2026-09-25,Apple,Fruits & Vegetables,4,156
+C092,Priya Joshi,Hyderabad,INV-10539,2026-09-25,Atta (5kg),Staples,2,243
+C092,Priya Joshi,Hyderabad,INV-10540,2026-10-23,Pasta,Staples,2,93
+C092,Priya Joshi,Hyderabad,INV-10540,2026-10-23,Pasta Sauce,Staples,2,155
+C092,Priya Joshi,Hyderabad,INV-10540,2026-10-23,Onion,Fruits & Vegetables,4,38
+C092,Priya Joshi,Hyderabad,INV-10540,2026-10-23,Potato,Fruits & Vegetables,2,31
+C092,Priya Joshi,Hyderabad,INV-10541,2026-11-08,Avocado,Fruits & Vegetables,4,128
+C092,Priya Joshi,Hyderabad,INV-10541,2026-11-08,Tomato,Fruits & Vegetables,2,37
+C092,Priya Joshi,Hyderabad,INV-10541,2026-11-08,Banana,Fruits & Vegetables,4,54
+C092,Priya Joshi,Hyderabad,INV-10541,2026-11-08,Toor Dal,Staples,4,171
+C093,Aditi Reddy,Delhi,INV-10542,2026-03-12,Curd,Dairy,1,37
+C093,Aditi Reddy,Delhi,INV-10542,2026-03-12,Chocolate,Snacks & Beverages,2,86
+C093,Aditi Reddy,Delhi,INV-10542,2026-03-12,Pasta Sauce,Staples,2,161
+C093,Aditi Reddy,Delhi,INV-10542,2026-03-12,Chips,Snacks & Beverages,1,28
+C093,Aditi Reddy,Delhi,INV-10542,2026-03-12,Soft Drink,Snacks & Beverages,1,46
+C094,Tanvi Khan,Bengaluru,INV-10543,2026-06-17,Greek Yogurt,Dairy,1,67
+C094,Tanvi Khan,Bengaluru,INV-10543,2026-06-17,Coffee,Snacks & Beverages,2,211
+C094,Tanvi Khan,Bengaluru,INV-10543,2026-06-17,Butter,Dairy,1,60
+C094,Tanvi Khan,Bengaluru,INV-10543,2026-06-17,Bread,Bakery,1,46
+C094,Tanvi Khan,Bengaluru,INV-10543,2026-06-17,Milk,Dairy,1,34
+C095,Aditi Yadav,Pune,INV-10544,2026-02-07,Instant Noodles,Snacks & Beverages,2,29
+C095,Aditi Yadav,Pune,INV-10544,2026-02-07,Fruit Juice,Snacks & Beverages,1,108
+C095,Aditi Yadav,Pune,INV-10544,2026-02-07,Bread,Bakery,1,43
+C095,Aditi Yadav,Pune,INV-10544,2026-02-07,Avocado,Fruits & Vegetables,2,127
+C095,Aditi Yadav,Pune,INV-10544,2026-02-07,Butter,Dairy,1,56
+C095,Aditi Yadav,Pune,INV-10545,2026-02-25,Cake Slice,Bakery,1,62
+C095,Aditi Yadav,Pune,INV-10545,2026-02-25,Cheese,Dairy,1,113
+C095,Aditi Yadav,Pune,INV-10546,2026-03-28,Butter,Dairy,2,59
+C095,Aditi Yadav,Pune,INV-10546,2026-03-28,Coffee,Snacks & Beverages,2,233
+C095,Aditi Yadav,Pune,INV-10546,2026-03-28,Chips,Snacks & Beverages,1,31
+C095,Aditi Yadav,Pune,INV-10546,2026-03-28,Soft Drink,Snacks & Beverages,1,45
+C095,Aditi Yadav,Pune,INV-10547,2026-04-26,Tea,Snacks & Beverages,1,133
+C095,Aditi Yadav,Pune,INV-10547,2026-04-26,Biscuits,Snacks & Beverages,2,38
+C095,Aditi Yadav,Pune,INV-10547,2026-04-26,Milk,Dairy,1,34
+C095,Aditi Yadav,Pune,INV-10547,2026-04-26,Sugar,Staples,1,47
+C095,Aditi Yadav,Pune,INV-10547,2026-04-26,Shampoo,Personal Care,1,190
+C095,Aditi Yadav,Pune,INV-10548,2026-05-21,Butter,Dairy,2,60
+C095,Aditi Yadav,Pune,INV-10548,2026-05-21,Fruit Juice,Snacks & Beverages,1,117
+C095,Aditi Yadav,Pune,INV-10549,2026-06-09,Oats,Staples,1,174
+C095,Aditi Yadav,Pune,INV-10549,2026-06-09,Banana,Fruits & Vegetables,2,48
+C095,Aditi Yadav,Pune,INV-10549,2026-06-09,Greek Yogurt,Dairy,1,74
+C095,Aditi Yadav,Pune,INV-10549,2026-06-09,Spinach,Fruits & Vegetables,1,25
+C095,Aditi Yadav,Pune,INV-10549,2026-06-09,Butter,Dairy,2,62
+C096,Meera Khan,Kolkata,INV-10550,2026-02-22,Brown Bread,Bakery,2,54
+C096,Meera Khan,Kolkata,INV-10550,2026-02-22,Chips,Snacks & Beverages,2,29
+C096,Meera Khan,Kolkata,INV-10550,2026-02-22,Rice (5kg),Staples,3,362
+C096,Meera Khan,Kolkata,INV-10550,2026-02-22,Toor Dal,Staples,2,164
+C096,Meera Khan,Kolkata,INV-10551,2026-03-12,Fruit Juice,Snacks & Beverages,2,107
+C096,Meera Khan,Kolkata,INV-10551,2026-03-12,Tea,Snacks & Beverages,2,140
+C096,Meera Khan,Kolkata,INV-10551,2026-03-12,Milk,Dairy,2,31
+C096,Meera Khan,Kolkata,INV-10552,2026-04-04,Brown Bread,Bakery,2,56
+C096,Meera Khan,Kolkata,INV-10552,2026-04-04,Soft Drink,Snacks & Beverages,3,45
+C096,Meera Khan,Kolkata,INV-10553,2026-04-30,Chocolate,Snacks & Beverages,3,76
+C096,Meera Khan,Kolkata,INV-10553,2026-04-30,Tea,Snacks & Beverages,3,131
+C096,Meera Khan,Kolkata,INV-10553,2026-04-30,Biscuits,Snacks & Beverages,2,36
+C096,Meera Khan,Kolkata,INV-10553,2026-04-30,Milk,Dairy,2,31
+C096,Meera Khan,Kolkata,INV-10553,2026-04-30,Fruit Juice,Snacks & Beverages,2,104
+C096,Meera Khan,Kolkata,INV-10554,2026-05-21,Instant Noodles,Snacks & Beverages,2,28
+C096,Meera Khan,Kolkata,INV-10554,2026-05-21,Fruit Juice,Snacks & Beverages,3,109
+C096,Meera Khan,Kolkata,INV-10554,2026-05-21,Tea,Snacks & Beverages,3,144
+C096,Meera Khan,Kolkata,INV-10554,2026-05-21,Biscuits,Snacks & Beverages,2,33
+C096,Meera Khan,Kolkata,INV-10554,2026-05-21,Milk,Dairy,3,32
+C096,Meera Khan,Kolkata,INV-10555,2026-06-16,Apple,Fruits & Vegetables,2,167
+C096,Meera Khan,Kolkata,INV-10555,2026-06-16,Cake Slice,Bakery,2,61
+C096,Meera Khan,Kolkata,INV-10555,2026-06-16,Namkeen,Snacks & Beverages,2,59
+C096,Meera Khan,Kolkata,INV-10556,2026-07-09,Namkeen,Snacks & Beverages,2,52
+C096,Meera Khan,Kolkata,INV-10556,2026-07-09,Coffee,Snacks & Beverages,2,205
+C096,Meera Khan,Kolkata,INV-10556,2026-07-09,Chips,Snacks & Beverages,3,32
+C096,Meera Khan,Kolkata,INV-10556,2026-07-09,Cake Slice,Bakery,2,62
+C096,Meera Khan,Kolkata,INV-10557,2026-07-27,Greek Yogurt,Dairy,2,69
+C096,Meera Khan,Kolkata,INV-10557,2026-07-27,Soft Drink,Snacks & Beverages,3,45
+C096,Meera Khan,Kolkata,INV-10557,2026-07-27,Chips,Snacks & Beverages,2,29
+C096,Meera Khan,Kolkata,INV-10558,2026-08-24,Chocolate,Snacks & Beverages,2,85
+C096,Meera Khan,Kolkata,INV-10558,2026-08-24,Coffee,Snacks & Beverages,2,237
+C096,Meera Khan,Kolkata,INV-10558,2026-08-24,Paneer,Dairy,3,94
+C096,Meera Khan,Kolkata,INV-10558,2026-08-24,Cooking Oil,Staples,3,205
+C096,Meera Khan,Kolkata,INV-10559,2026-09-08,Cake Slice,Bakery,3,61
+C096,Meera Khan,Kolkata,INV-10559,2026-09-08,Cookies,Bakery,2,97
+C096,Meera Khan,Kolkata,INV-10559,2026-09-08,Tea,Snacks & Beverages,2,143
+C096,Meera Khan,Kolkata,INV-10559,2026-09-08,Biscuits,Snacks & Beverages,2,32
+C096,Meera Khan,Kolkata,INV-10559,2026-09-08,Fruit Juice,Snacks & Beverages,2,115
+C096,Meera Khan,Kolkata,INV-10560,2026-10-07,Chips,Snacks & Beverages,2,31
+C096,Meera Khan,Kolkata,INV-10560,2026-10-07,Soft Drink,Snacks & Beverages,2,42
+C096,Meera Khan,Kolkata,INV-10560,2026-10-07,Bread,Bakery,3,45
+C096,Meera Khan,Kolkata,INV-10560,2026-10-07,Butter,Dairy,2,59
+C096,Meera Khan,Kolkata,INV-10561,2026-10-31,Shampoo,Personal Care,3,191
+C096,Meera Khan,Kolkata,INV-10561,2026-10-31,Buns,Bakery,3,38
+C096,Meera Khan,Kolkata,INV-10561,2026-10-31,Namkeen,Snacks & Beverages,2,52
+C096,Meera Khan,Kolkata,INV-10561,2026-10-31,Soft Drink,Snacks & Beverages,2,48
+C097,Neha Iyer,Hyderabad,INV-10562,2026-02-14,Spinach,Fruits & Vegetables,2,27
+C097,Neha Iyer,Hyderabad,INV-10562,2026-02-14,Toothpaste,Personal Care,1,95
+C097,Neha Iyer,Hyderabad,INV-10562,2026-02-14,Oats,Staples,2,171
+C097,Neha Iyer,Hyderabad,INV-10563,2026-03-10,Potato,Fruits & Vegetables,2,28
+C097,Neha Iyer,Hyderabad,INV-10563,2026-03-10,Cake Slice,Bakery,2,62
+C097,Neha Iyer,Hyderabad,INV-10563,2026-03-10,Oats,Staples,1,184
+C097,Neha Iyer,Hyderabad,INV-10563,2026-03-10,Banana,Fruits & Vegetables,1,46
+C097,Neha Iyer,Hyderabad,INV-10563,2026-03-10,Instant Noodles,Snacks & Beverages,1,29
+C097,Neha Iyer,Hyderabad,INV-10564,2026-04-02,Sugar,Staples,2,50
+C097,Neha Iyer,Hyderabad,INV-10564,2026-04-02,Oats,Staples,1,180
+C097,Neha Iyer,Hyderabad,INV-10564,2026-04-02,Banana,Fruits & Vegetables,2,53
+C097,Neha Iyer,Hyderabad,INV-10564,2026-04-02,Greek Yogurt,Dairy,2,70
+C097,Neha Iyer,Hyderabad,INV-10565,2026-04-24,Butter,Dairy,1,56
+C097,Neha Iyer,Hyderabad,INV-10565,2026-04-24,Potato,Fruits & Vegetables,1,31
+C097,Neha Iyer,Hyderabad,INV-10566,2026-05-16,Soap,Personal Care,1,42
+C097,Neha Iyer,Hyderabad,INV-10566,2026-05-16,Spinach,Fruits & Vegetables,2,23
+C097,Neha Iyer,Hyderabad,INV-10566,2026-05-16,Tomato,Fruits & Vegetables,2,37
+C097,Neha Iyer,Hyderabad,INV-10567,2026-06-15,Soap,Personal Care,1,46
+C097,Neha Iyer,Hyderabad,INV-10567,2026-06-15,Brown Bread,Bakery,2,56
+C097,Neha Iyer,Hyderabad,INV-10568,2026-07-13,Avocado,Fruits & Vegetables,1,114
+C097,Neha Iyer,Hyderabad,INV-10568,2026-07-13,Cake Slice,Bakery,2,65
+C097,Neha Iyer,Hyderabad,INV-10568,2026-07-13,Conditioner,Personal Care,2,207
+C097,Neha Iyer,Hyderabad,INV-10568,2026-07-13,Pasta Sauce,Staples,1,143
+C097,Neha Iyer,Hyderabad,INV-10568,2026-07-13,Pasta,Staples,2,93
+C097,Neha Iyer,Hyderabad,INV-10569,2026-08-11,Cake Slice,Bakery,2,58
+C097,Neha Iyer,Hyderabad,INV-10569,2026-08-11,Banana,Fruits & Vegetables,2,51
+C097,Neha Iyer,Hyderabad,INV-10569,2026-08-11,Spinach,Fruits & Vegetables,1,26
+C097,Neha Iyer,Hyderabad,INV-10569,2026-08-11,Sugar,Staples,1,50
+C097,Neha Iyer,Hyderabad,INV-10569,2026-08-11,Instant Noodles,Snacks & Beverages,2,29
+C097,Neha Iyer,Hyderabad,INV-10569,2026-08-11,Soft Drink,Snacks & Beverages,1,46
+C097,Neha Iyer,Hyderabad,INV-10570,2026-08-30,Curd,Dairy,1,32
+C097,Neha Iyer,Hyderabad,INV-10570,2026-08-30,Sugar,Staples,1,48
+C097,Neha Iyer,Hyderabad,INV-10570,2026-08-30,Atta (5kg),Staples,2,253
+C097,Neha Iyer,Hyderabad,INV-10571,2026-09-21,Greek Yogurt,Dairy,2,69
+C097,Neha Iyer,Hyderabad,INV-10571,2026-09-21,Avocado,Fruits & Vegetables,1,114
+C097,Neha Iyer,Hyderabad,INV-10572,2026-10-09,Butter,Dairy,2,61
+C097,Neha Iyer,Hyderabad,INV-10572,2026-10-09,Bread,Bakery,2,48
+C097,Neha Iyer,Hyderabad,INV-10572,2026-10-09,Pasta,Staples,1,88
+C097,Neha Iyer,Hyderabad,INV-10572,2026-10-09,Pasta Sauce,Staples,2,146
+C097,Neha Iyer,Hyderabad,INV-10572,2026-10-09,Cheese,Dairy,1,119
+C097,Neha Iyer,Hyderabad,INV-10573,2026-10-25,Greek Yogurt,Dairy,1,66
+C097,Neha Iyer,Hyderabad,INV-10573,2026-10-25,Apple,Fruits & Vegetables,1,152
+C097,Neha Iyer,Hyderabad,INV-10573,2026-10-25,Spinach,Fruits & Vegetables,1,23
+C097,Neha Iyer,Hyderabad,INV-10573,2026-10-25,Sugar,Staples,2,47
+C097,Neha Iyer,Hyderabad,INV-10573,2026-10-25,Banana,Fruits & Vegetables,1,52
+C097,Neha Iyer,Hyderabad,INV-10573,2026-10-25,Oats,Staples,2,167
+C098,Rohan Gupta,Delhi,INV-10574,2026-06-18,Soft Drink,Snacks & Beverages,1,44
+C098,Rohan Gupta,Delhi,INV-10574,2026-06-18,Chips,Snacks & Beverages,1,31
+C098,Rohan Gupta,Delhi,INV-10574,2026-06-18,Instant Noodles,Snacks & Beverages,1,28
+C098,Rohan Gupta,Delhi,INV-10574,2026-06-18,Tomato,Fruits & Vegetables,1,36
+C098,Rohan Gupta,Delhi,INV-10574,2026-06-18,Onion,Fruits & Vegetables,1,39
+C099,Aarav Mishra,Bengaluru,INV-10575,2026-03-22,Sugar,Staples,3,50
+C099,Aarav Mishra,Bengaluru,INV-10575,2026-03-22,Biscuits,Snacks & Beverages,3,36
+C099,Aarav Mishra,Bengaluru,INV-10576,2026-04-17,Cooking Oil,Staples,3,181
+C099,Aarav Mishra,Bengaluru,INV-10576,2026-04-17,Cake Slice,Bakery,1,62
+C099,Aarav Mishra,Bengaluru,INV-10576,2026-04-17,Potato,Fruits & Vegetables,1,31
+C099,Aarav Mishra,Bengaluru,INV-10576,2026-04-17,Onion,Fruits & Vegetables,3,43
+C099,Aarav Mishra,Bengaluru,INV-10576,2026-04-17,Tomato,Fruits & Vegetables,1,35
+C099,Aarav Mishra,Bengaluru,INV-10577,2026-05-02,Conditioner,Personal Care,3,211
+C099,Aarav Mishra,Bengaluru,INV-10577,2026-05-02,Oats,Staples,1,172
+C099,Aarav Mishra,Bengaluru,INV-10577,2026-05-02,Banana,Fruits & Vegetables,1,48
+C099,Aarav Mishra,Bengaluru,INV-10577,2026-05-02,Greek Yogurt,Dairy,3,71
+C099,Aarav Mishra,Bengaluru,INV-10577,2026-05-02,Shampoo,Personal Care,1,192
+C099,Aarav Mishra,Bengaluru,INV-10578,2026-05-28,Curd,Dairy,1,37
+C099,Aarav Mishra,Bengaluru,INV-10578,2026-05-28,Brown Bread,Bakery,1,57
+C099,Aarav Mishra,Bengaluru,INV-10579,2026-06-22,Eggs (12),Dairy,1,86
+C099,Aarav Mishra,Bengaluru,INV-10579,2026-06-22,Sugar,Staples,1,46
+C099,Aarav Mishra,Bengaluru,INV-10579,2026-06-22,Apple,Fruits & Vegetables,1,168
+C099,Aarav Mishra,Bengaluru,INV-10579,2026-06-22,Biscuits,Snacks & Beverages,1,35
+C099,Aarav Mishra,Bengaluru,INV-10579,2026-06-22,Milk,Dairy,1,31
+C099,Aarav Mishra,Bengaluru,INV-10580,2026-07-21,Toor Dal,Staples,3,165
+C099,Aarav Mishra,Bengaluru,INV-10580,2026-07-21,Rice (5kg),Staples,1,354
+C099,Aarav Mishra,Bengaluru,INV-10581,2026-08-14,Instant Noodles,Snacks & Beverages,1,30
+C099,Aarav Mishra,Bengaluru,INV-10581,2026-08-14,Soft Drink,Snacks & Beverages,3,42
+C099,Aarav Mishra,Bengaluru,INV-10581,2026-08-14,Tea,Snacks & Beverages,1,148
+C099,Aarav Mishra,Bengaluru,INV-10581,2026-08-14,Biscuits,Snacks & Beverages,1,34
+C099,Aarav Mishra,Bengaluru,INV-10582,2026-08-30,Biscuits,Snacks & Beverages,1,36
+C099,Aarav Mishra,Bengaluru,INV-10582,2026-08-30,Cake Slice,Bakery,1,59
+C099,Aarav Mishra,Bengaluru,INV-10583,2026-09-25,Biscuits,Snacks & Beverages,1,35
+C099,Aarav Mishra,Bengaluru,INV-10583,2026-09-25,Greek Yogurt,Dairy,3,68
+C099,Aarav Mishra,Bengaluru,INV-10583,2026-09-25,Oats,Staples,3,176
+C099,Aarav Mishra,Bengaluru,INV-10583,2026-09-25,Cheese,Dairy,3,124
+C099,Aarav Mishra,Bengaluru,INV-10583,2026-09-25,Pasta,Staples,1,90
+C099,Aarav Mishra,Bengaluru,INV-10583,2026-09-25,Pasta Sauce,Staples,1,146
+C099,Aarav Mishra,Bengaluru,INV-10584,2026-10-09,Curd,Dairy,3,37
+C099,Aarav Mishra,Bengaluru,INV-10584,2026-10-09,Atta (5kg),Staples,1,277
+C099,Aarav Mishra,Bengaluru,INV-10584,2026-10-09,Greek Yogurt,Dairy,3,66
+C099,Aarav Mishra,Bengaluru,INV-10584,2026-10-09,Cake Slice,Bakery,3,57
+C099,Aarav Mishra,Bengaluru,INV-10584,2026-10-09,Butter,Dairy,3,61
+C099,Aarav Mishra,Bengaluru,INV-10585,2026-11-07,Paneer,Dairy,1,87
+C099,Aarav Mishra,Bengaluru,INV-10585,2026-11-07,Curd,Dairy,3,36
+C099,Aarav Mishra,Bengaluru,INV-10585,2026-11-07,Toor Dal,Staples,1,158
+C100,Manav Bose,Hyderabad,INV-10586,2026-03-19,Milk,Dairy,2,31
+C100,Manav Bose,Hyderabad,INV-10586,2026-03-19,Pasta,Staples,4,99
+C100,Manav Bose,Hyderabad,INV-10586,2026-03-19,Pasta Sauce,Staples,2,148
+C100,Manav Bose,Hyderabad,INV-10586,2026-03-19,Cheese,Dairy,2,115
+C100,Manav Bose,Hyderabad,INV-10587,2026-04-15,Greek Yogurt,Dairy,4,67
+C100,Manav Bose,Hyderabad,INV-10587,2026-04-15,Oats,Staples,4,179
+C100,Manav Bose,Hyderabad,INV-10587,2026-04-15,Cookies,Bakery,4,94
+C100,Manav Bose,Hyderabad,INV-10587,2026-04-15,Paneer,Dairy,4,85
+C100,Manav Bose,Hyderabad,INV-10588,2026-05-13,Apple,Fruits & Vegetables,2,171
+C100,Manav Bose,Hyderabad,INV-10588,2026-05-13,Paneer,Dairy,2,95
+C100,Manav Bose,Hyderabad,INV-10588,2026-05-13,Banana,Fruits & Vegetables,4,52
+C100,Manav Bose,Hyderabad,INV-10588,2026-05-13,Oats,Staples,2,180
+C100,Manav Bose,Hyderabad,INV-10588,2026-05-13,Greek Yogurt,Dairy,4,71
+C100,Manav Bose,Hyderabad,INV-10589,2026-05-29,Pasta,Staples,4,95
+C100,Manav Bose,Hyderabad,INV-10589,2026-05-29,Cheese,Dairy,2,116
+C100,Manav Bose,Hyderabad,INV-10589,2026-05-29,Tomato,Fruits & Vegetables,2,38
+C100,Manav Bose,Hyderabad,INV-10589,2026-05-29,Cooking Oil,Staples,4,192
+C100,Manav Bose,Hyderabad,INV-10589,2026-05-29,Fruit Juice,Snacks & Beverages,4,110
+C100,Manav Bose,Hyderabad,INV-10590,2026-06-16,Potato,Fruits & Vegetables,4,30
+C100,Manav Bose,Hyderabad,INV-10590,2026-06-16,Onion,Fruits & Vegetables,4,42
+C100,Manav Bose,Hyderabad,INV-10590,2026-06-16,Greek Yogurt,Dairy,4,69
+C100,Manav Bose,Hyderabad,INV-10590,2026-06-16,Apple,Fruits & Vegetables,2,148
+C100,Manav Bose,Hyderabad,INV-10590,2026-06-16,Avocado,Fruits & Vegetables,4,114
+C100,Manav Bose,Hyderabad,INV-10591,2026-07-09,Pasta,Staples,4,102
+C100,Manav Bose,Hyderabad,INV-10591,2026-07-09,Pasta Sauce,Staples,2,147
+C100,Manav Bose,Hyderabad,INV-10591,2026-07-09,Curd,Dairy,2,37
+C100,Manav Bose,Hyderabad,INV-10591,2026-07-09,Potato,Fruits & Vegetables,2,28
+C100,Manav Bose,Hyderabad,INV-10592,2026-07-24,Bread,Bakery,4,42
+C100,Manav Bose,Hyderabad,INV-10592,2026-07-24,Milk,Dairy,2,34
+C100,Manav Bose,Hyderabad,INV-10592,2026-07-24,Butter,Dairy,2,56
+C100,Manav Bose,Hyderabad,INV-10592,2026-07-24,Spinach,Fruits & Vegetables,4,25
+C100,Manav Bose,Hyderabad,INV-10592,2026-07-24,Toothpaste,Personal Care,2,90
+C100,Manav Bose,Hyderabad,INV-10593,2026-08-18,Banana,Fruits & Vegetables,2,50
+C100,Manav Bose,Hyderabad,INV-10593,2026-08-18,Greek Yogurt,Dairy,2,71
+C100,Manav Bose,Hyderabad,INV-10594,2026-09-06,Milk,Dairy,2,34
+C100,Manav Bose,Hyderabad,INV-10594,2026-09-06,Atta (5kg),Staples,4,269
+C100,Manav Bose,Hyderabad,INV-10594,2026-09-06,Pasta,Staples,4,89
+C100,Manav Bose,Hyderabad,INV-10595,2026-09-21,Eggs (12),Dairy,2,84
+C100,Manav Bose,Hyderabad,INV-10595,2026-09-21,Banana,Fruits & Vegetables,2,52
+C100,Manav Bose,Hyderabad,INV-10595,2026-09-21,Tomato,Fruits & Vegetables,2,36
+C100,Manav Bose,Hyderabad,INV-10596,2026-10-12,Apple,Fruits & Vegetables,4,166
+C100,Manav Bose,Hyderabad,INV-10596,2026-10-12,Namkeen,Snacks & Beverages,2,56
+C100,Manav Bose,Hyderabad,INV-10596,2026-10-12,Cooking Oil,Staples,4,198
+C100,Manav Bose,Hyderabad,INV-10596,2026-10-12,Spinach,Fruits & Vegetables,4,24
+C100,Manav Bose,Hyderabad,INV-10596,2026-10-12,Atta (5kg),Staples,2,249
+C100,Manav Bose,Hyderabad,INV-10597,2026-11-10,Sugar,Staples,2,50
+C100,Manav Bose,Hyderabad,INV-10597,2026-11-10,Avocado,Fruits & Vegetables,2,123
+C100,Manav Bose,Hyderabad,INV-10597,2026-11-10,Butter,Dairy,4,54
+C100,Manav Bose,Hyderabad,INV-10597,2026-11-10,Bread,Bakery,2,46

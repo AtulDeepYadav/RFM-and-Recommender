@@ -183,7 +183,8 @@ export function CFExplainer({ open, onClose }: { open: boolean; onClose: () => v
   return (
     <ExplainPlayer open={open} onClose={onClose} title="How collaborative filtering recommends" steps={steps} visual={(s) => (
       <div className="grid gap-5 p-5 md:grid-cols-[1.3fr_1fr]">
-        <table className="w-full border-separate" style={{ borderSpacing: 6 }}>
+        <table className="w-full table-fixed border-separate" style={{ borderSpacing: 6 }}>
+          <colgroup><col style={{ width: 96 }} />{CF_PRODUCTS.map((p) => <col key={p} />)}</colgroup>
           <thead>
             <tr><th />{CF_PRODUCTS.map((p, j) => <th key={p} className="text-xs font-semibold" style={{ color: s >= 1 && s <= 2 && (j === 0 || j === (s === 1 ? 1 : -1)) ? 'var(--accent)' : 'var(--muted)' }}>{p}</th>)}</tr>
           </thead>

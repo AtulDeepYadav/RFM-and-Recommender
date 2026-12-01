@@ -176,7 +176,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
       if (!r) return;
       const info: Record<string, { name?: string; city?: string }> = {};
       for (const c of cs) info[c.id] = { name: c.name, city: c.city };
-      const lines = makeLiveOrder(rndRef.current, cs.map((c) => c.id), h, r.products, r.apriori.rules, r.analysisDay - 1, info);
+      const lines = makeLiveOrder(rndRef.current, cs.map((c) => c.id), cs.map((c) => c.frequency * c.frequency + 1), h, r.products, r.apriori.rules, r.analysisDay - 1, info);
       addOrder(lines, 'live');
     }, tickMs);
     const refresh = window.setInterval(() => refreshModels(), 30000);
