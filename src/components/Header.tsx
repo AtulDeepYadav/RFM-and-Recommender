@@ -22,7 +22,7 @@ export default function Header() {
           </div>
           <div className="leading-tight">
             <div className="text-sm font-semibold">RFM &amp; Recommender</div>
-            <div className="muted text-[11px]">Group 5 · Big Data Analytics{datasetName ? ` · ${datasetName}` : ''}</div>
+            <div className="muted max-w-[260px] truncate text-[11px]" title={datasetName}>Group 5 · Big Data Analytics{datasetName ? ` · ${datasetName}` : ''}</div>
           </div>
         </div>
 
@@ -52,7 +52,7 @@ export default function Header() {
             ))}
           </div>
 
-          <button className="btn-ghost" disabled={status !== 'ready'} onClick={() => setLiveOn(!live.on)} title="Stream synthetic orders into the app">
+          <button className="btn-ghost whitespace-nowrap" disabled={status !== 'ready'} onClick={() => setLiveOn(!live.on)} title="Stream synthetic orders into the app">
             <span className="relative flex h-2.5 w-2.5">
               {live.on && <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-rose-500 opacity-70" />}
               <span className={`relative inline-flex h-2.5 w-2.5 rounded-full ${live.on ? 'bg-rose-500' : 'bg-slate-400'}`} />
